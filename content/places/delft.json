@@ -1,0 +1,97 @@
+{
+  "slug": "delft",
+  "nl": {
+    "seoTitle": "Autosleutel bijmaken Delft | Extra autosleutel",
+    "metaDescription": "Een tweede autosleutel laten maken in Delft? Van de TU-campus tot de binnenstad: geef de parkeerlocatie van je auto door en vraag een prijsopgave aan.",
+    "h1": "Autosleutel bijmaken in Delft",
+    "intro": "Wie in de Delftse binnenstad woont, heeft de auto soms een paar straten verderop staan. Voor het bijmaken van een autosleutel is die parkeerplek het vertrekpunt voor de afspraak.",
+    "sections": [
+      {
+        "id": "binnenstad",
+        "h2": "Afspreken bij je auto in de binnenstad",
+        "paragraphs": [
+          "Als je in de Delftse binnenstad aan een gracht woont en de auto in een parkeergarage staat, stuur dan de gegevens van die garage. Noteer de verdieping en het vak of de zone zodra je weet waar je geparkeerd staat. Spreek bij de auto af, zodat je de werkende sleutel daar bij de hand hebt.",
+          "Verplaats je de auto voor de afspraak naar een straat die voor jou handiger is, geef dan het nieuwe adres door. Vermeld het ook als je alleen via een bepaalde toegang bij de auto kunt komen. Zo kunnen we rekening houden met de route van de ingang naar de parkeerplek."
+        ]
+      },
+      {
+        "id": "tu-campus",
+        "h2": "Een tweede sleutel regelen rond de TU-campus",
+        "paragraphs": [
+          "Als jij met de auto naar de TU-campus gaat maar iemand anders thuis de reserve bewaart, bedenk dan vooraf wie bij de afspraak aanwezig is. Heb je nu maar één werkend exemplaar, houd dat dan bij de auto. Voor de controle vooraf vragen we om het kentekenbewijs en een geldig identiteitsbewijs.",
+          "Zet bij de aanvraag het adres van de campuslocatie waar de auto staat. Gebruik je een parkeerterrein bij een ander gebouw dan waar je werkt of college volgt, voeg dan de naam van dat parkeerterrein of de dichtstbijzijnde ingang toe. Dat voorkomt verwarring tussen het gebouw waar je bereikbaar bent en de plek waar de auto staat."
+        ]
+      },
+      {
+        "id": "gebruik",
+        "h2": "Een reserve die past bij het gebruik van je auto",
+        "paragraphs": [
+          "Deel je een auto met iemand die de sleutel op andere dagen nodig heeft, geef dan aan welke functies jullie op de extra sleutel willen gebruiken. Vertel of de huidige sleutel een metalen baard, een afstandsbediening of keyless-bediening heeft. Afhankelijk van het type kunnen we een sleutel slijpen of frezen en de bijbehorende elektronica programmeren.",
+          "Stuur voor een prijsopgave het merk, model, bouwjaar, kenteken of VIN en het sleuteltype. Geef ook de parkeerlocatie, het aantal werkende sleutels en het gewenste aantal reserves door. De prijs hangt samen met de auto, het sleuteltype en de locatie. Je kunt in Delft bij de auto afspreken of ermee naar Kapelstraat 9c in Bussum komen."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mijn auto staat in de Prinsenhofgarage. Is mijn woonadres voldoende voor de afspraak?",
+        "a": "Stuur de naam van de garage en de verdieping waar de auto staat. Voeg het vaknummer of de zone toe zodra die bekend is."
+      },
+      {
+        "q": "Ik werk bij de TU Delft en parkeer bij een ander gebouw. Welk adres telt?",
+        "a": "Gebruik het adres dat bij de parkeerplek hoort en vermeld het gebouw of de ingang die je vanaf de auto ziet."
+      },
+      {
+        "q": "Kan ik bij station Delft afspreken als mijn auto een straat verderop staat?",
+        "a": "Geef de plek van de auto door als ontmoetingspunt en ga daar met je werkende sleutel naartoe."
+      }
+    ],
+    "imageAlt": "Afbeelding van een autosleutel met metalen baard"
+  },
+  "en": {
+    "seoTitle": "Spare car key in Delft | Request a quote",
+    "metaDescription": "Arrange a spare car key in Delft around your campus day or your plans in the old town. Share the vehicle’s parking location and request a quote for a copy.",
+    "h1": "Spare car key in Delft",
+    "intro": "Perhaps your car stays near Delft station while you take the train, or it spends the day at the TU Delft campus. You can arrange to have an extra key made at whichever location lets you bring the car and its working key together.",
+    "sections": [
+      {
+        "id": "station",
+        "h2": "When you leave the car near Delft station",
+        "paragraphs": [
+          "A second key is useful if one person commutes by train and someone else collects the car later. Decide who will hold the spare and who will keep the main key before the next trip. When arranging the work, put the person who can bring the current key in touch with us.",
+          "If the car is parked near Delft station, use the address of the parking spot as the meeting point. For an indoor car park, note the facility name and the level and bay once you arrive. Before making a key, we check a valid ID and the Dutch vehicle registration certificate, known locally as the kentekenbewijs."
+        ]
+      },
+      {
+        "id": "campus",
+        "h2": "Give the parking address on campus",
+        "paragraphs": [
+          "When you spend the day at TU Delft, your department’s building may be a walk from the car. Send the name or street address of the lot where you expect to park, and add the entrance if there are several ways in. If you sometimes use a staff area, say whether reaching the vehicle involves going through a gate.",
+          "Tell us what you want the spare to do. If the present key opens the vehicle remotely or lets you start it while the key stays in your pocket, say so when you ask about duplicating it. The work can include cutting a blade and programming the chip, remote or keyless features, depending on the vehicle and key."
+        ]
+      },
+      {
+        "id": "old-town",
+        "h2": "Request a quote from Delft’s old town",
+        "paragraphs": [
+          "If you are staying near the Markt but leave your car farther out, give the car’s location and describe any access arrangements you already know about. You can arrange a visit there or bring the vehicle to us at Kapelstraat 9c in Bussum.",
+          "For the quote, send the make, model, year, registration plate number or VIN, type of key and number of working keys. Add how many extras you need and where the car will be. We base the quote on the car, key type and location."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "I live near the Markt and keep the car in a garage. Where should we meet?",
+        "a": "Tell us which garage you use and where inside it the car is parked. Include any instructions needed to reach that level."
+      },
+      {
+        "q": "My partner gets off the train at Delft and picks up the car. Can they bring the existing key?",
+        "a": "Yes, arrange for them to be with the vehicle and the working key, and make sure the documents for the ownership check are on hand."
+      },
+      {
+        "q": "Which campus details should I include if I use different TU Delft car parks?",
+        "a": "Name the lot you expect to use for the visit. If your parking plans change, send the updated location."
+      }
+    ],
+    "imageAlt": "Drawing of a car key and its blade"
+  }
+}

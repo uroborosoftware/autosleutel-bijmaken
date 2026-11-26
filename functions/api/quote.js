@@ -92,7 +92,7 @@ export async function onRequestPost({ request, env }) {
       body: JSON.stringify({
         from: MAIL_FROM,
         to: [MAIL_TO],
-        subject: 'Nieuwe prijsopgaveaanvraag | Autosleutel Kwijt',
+        subject: 'Nieuwe prijsopgaveaanvraag | Autosleutel Bijmaken',
         text: lines.join('\n'),
       }),
     });

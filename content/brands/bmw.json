@@ -1,0 +1,131 @@
+{
+  "slug": "bmw",
+  "nl": {
+    "seoTitle": "BMW sleutel bijmaken vóór verdere slijtage",
+    "metaDescription": "Is je werkende BMW-sleutel intensief gebruikt? Vraag een prijsopgave aan voor een reservesleutel en geef door hoe je jouw BMW opent, sluit en start.",
+    "h1": "BMW sleutel bijmaken",
+    "intro": "Gebruik je voor iedere rit dezelfde BMW-sleutel en merk je dat de behuizing of knoppen slijten? Zolang je sleutel werkt, kun je aan de hand daarvan beschrijven wat je op een reserve nodig hebt.",
+    "sections": [
+      {
+        "id": "gebruik-je-werkende-bmw-sleutel-als-uitgangspunt",
+        "h2": "Gebruik je werkende BMW-sleutel als uitgangspunt",
+        "paragraphs": [
+          "Doorloop eens hoe je de BMW gebruikt vanaf het moment dat je naar de auto loopt tot je de motor start. Let op of je voor de deur een knop indrukt en of je bij het starten de sleutel ergens in steekt of bij je houdt. Als je BMW de sleutel herkent terwijl die in je tas zit, vermeld dat dan bij de aanvraag. Beschrijf ook een eventueel metalen blad. De handelingen die je noemt, helpen ons samen met het model en bouwjaar te beoordelen welke sleuteluitvoering bij de auto hoort. Tel hoeveel sleutels nog werken en geef aan hoeveel extra exemplaren je wilt laten maken."
+        ]
+      },
+      {
+        "id": "welke-werkzaamheden-tellen-mee-voor-de-prijs",
+        "h2": "Welke werkzaamheden tellen mee voor de prijs?",
+        "paragraphs": [
+          "De prijs voor een extra BMW-sleutel is op aanvraag. Afhankelijk van je auto en sleutel beoordelen we of er een blad geslepen of gefreesd moet worden en welke functies programmering nodig hebben. Denk aan de transponder, de afstandsbediening of keyless bediening. De locatie speelt ook mee. Stuur het kenteken of VIN, de modelnaam, het bouwjaar, je beschrijving van de werkende sleutel en de aantallen mee. Vermeld waar de BMW staat of geef aan dat je naar ons adres in Bussum wilt komen. Vooraf controleren we het eigendom aan de hand van je kentekencard en een geldig identiteitsbewijs."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "1-serie",
+        "name": "1 Serie",
+        "text": "Wil je een reserve voor een BMW 1 Serie waarvan je de enige sleutel dagelijks gebruikt? Geef door of je een metalen blad gebruikt of vooral de afstandsbediening bedient."
+      },
+      {
+        "id": "3-serie",
+        "name": "3 Serie",
+        "text": "Voor een extra sleutel bij een BMW 3 Serie helpt het om te beschrijven hoe je de motor start. Noem zowel de reeks als het bouwjaar in je aanvraag."
+      },
+      {
+        "id": "5-serie",
+        "name": "5 Serie",
+        "text": "Gebruik je bij je BMW 5 Serie een knop op de sleutel om de bagageruimte te ontgrendelen? Vermeld die functie als je haar ook op de reserve wilt gebruiken."
+      },
+      {
+        "id": "x1",
+        "name": "X1",
+        "text": "Wil je voor je BMW X1 een extra exemplaar naast de sleutel die je elke dag gebruikt? Vertel of de sleutel bij instappen en starten in je tas blijft."
+      },
+      {
+        "id": "x3",
+        "name": "X3",
+        "text": "Heb je een BMW X3 met een werkende sleutel waarvan de knoppen slijtage vertonen? Beschrijf welke bediening nog werkt en hoeveel reserves je wilt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een tweede sleutel aanvragen als de knoppen van mijn BMW 1 Serie versleten zijn?",
+        "a": "Geef aan welke functies van de huidige sleutel nog werken. Met het bouwjaar en sleuteltype erbij kunnen we je aanvraag beoordelen."
+      },
+      {
+        "q": "Waarom willen jullie het bouwjaar van mijn BMW 3 Serie weten?",
+        "a": "Het bouwjaar helpt naast de exacte uitvoering en de gebruikte sleutel te bepalen welke werkzaamheden bij een reserve horen."
+      },
+      {
+        "q": "Wat geef ik door als mijn X1 start met de sleutel in mijn tas?",
+        "a": "Beschrijf dat als startfunctie en voeg toe hoe je de portieren ontgrendelt. Zo weten we voor welke functies je de extra sleutel wilt gebruiken."
+      }
+    ],
+    "imageAlt": "Autosleutel met drukknoppen naast een neutrale auto"
+  },
+  "en": {
+    "seoTitle": "Spare BMW key for everyday use",
+    "metaDescription": "Use the same BMW key for every trip? Ask for a quote for a spare while it still works, with your model, year, key details and the car’s location.",
+    "h1": "Spare BMW car key",
+    "intro": "If your BMW gets daily use and the buttons on your only working key are showing wear, describe what the key still does when you enquire. That gives us a starting point for assessing a spare.",
+    "sections": [
+      {
+        "id": "walk-through-the-functions-you-rely-on",
+        "h2": "Walk through the functions you rely on",
+        "paragraphs": [
+          "Think about the last time you drove your BMW. Did you press the remote to get in, release a blade, or leave the key in your bag from the moment you opened the door to the moment you started the car? Treat entry and ignition as separate steps in your description. Include any button you use for the boot. The model and year help us interpret those details, since the work involved depends on the vehicle and its key type. Let us know how many keys still operate the car and how many extra ones you want. Describe any functions you find harder to use on the current key."
+        ]
+      },
+      {
+        "id": "include-the-car-s-details-and-where-you-keep-it",
+        "h2": "Include the car’s details and where you keep it",
+        "paragraphs": [
+          "For a quote, send the BMW’s model and year with its registration number or VIN, the description of the key and your key counts. Depending on the vehicle and key, we assess whether cutting a blade or programming a transponder, remote or keyless functions is needed. The location of the BMW also affects the quote. You can arrange to bring it to Kapelstraat 9c in Bussum or ask about a visit to the car within our service area. At either location, we check a valid ID and the Dutch vehicle registration certificate, the kentekenbewijs, before we make the extra key."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "1-serie",
+        "name": "1 Series",
+        "text": "If wear is visible on your 1 Series key, tell us what still works. Include whether you use a blade in normal driving."
+      },
+      {
+        "id": "3-serie",
+        "name": "3 Series",
+        "text": "When you request a backup for your 3 Series, say how you start it with the current key. Include the vehicle year in your message."
+      },
+      {
+        "id": "5-serie",
+        "name": "5 Series",
+        "text": "For a second 5 Series key, list the functions you use on a typical drive. Include the boot button if it is part of your routine."
+      },
+      {
+        "id": "x1",
+        "name": "X1",
+        "text": "A spare X1 key request should say how you unlock the car as well as how you start it. Mention if you can do either with the key still in your bag."
+      },
+      {
+        "id": "x3",
+        "name": "X3",
+        "text": "Want a backup for an X3 that gets driven every day? Share how many working keys you have now and how many extras you would like."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How should I describe a worn BMW X3 remote?",
+        "a": "Say which buttons still respond and how the X3 starts with the current key. Add the model year so we can assess the spare for that vehicle."
+      },
+      {
+        "q": "Can I give you the VIN for my 3 Series when requesting a spare?",
+        "a": "Yes, include the VIN as the vehicle identifier in your quote request. Add the type of key and where the 3 Series is kept."
+      },
+      {
+        "q": "Should I include the boot function for a spare 5 Series key?",
+        "a": "If you regularly unlock the boot with the remote, describe that feature along with the door and ignition functions you want to use."
+      }
+    ],
+    "imageAlt": "Car key with buttons beside a plain car"
+  }
+}

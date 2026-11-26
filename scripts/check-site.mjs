@@ -3,7 +3,7 @@ import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
 const DIST = 'dist';
-const ORIGIN = 'https://auto-sleutelkwijt.nl';
+const ORIGIN = 'https://auto-sleutelbijmaken.nl';
 const errors = [], warns = [];
 const err = (m) => errors.push(m), warn = (m) => warns.push(m);
 

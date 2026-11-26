@@ -1,0 +1,125 @@
+{
+  "slug": "seat",
+  "nl": {
+    "seoTitle": "Een extra sleutel voor je SEAT aanvragen",
+    "metaDescription": "Een tweede sleutel voor je SEAT nodig? Beschrijf je huidige sleutel en vraag een prijsopgave aan voor een extra exemplaar voor de andere bestuurder.",
+    "h1": "SEAT sleutel bijmaken",
+    "intro": "Delen twee bestuurders een SEAT Ibiza of Leon? Met een eigen sleutel voor iedere bestuurder hoef je de sleutel bij een wissel niet telkens door te geven.",
+    "sections": [
+      {
+        "id": "huidige-sleutel",
+        "h2": "Welke bediening wil je op de tweede sleutel?",
+        "paragraphs": [
+          "Beschrijf voor de aanvraag hoe je de SEAT op slot doet en start. Klapt er een metalen blad uit de behuizing, gebruik je knoppen om de deuren te vergrendelen of herkent de auto de sleutel terwijl die in je tas zit? Bij een klapsleutel is het handig om het uitklapbare blad én de knoppen te noemen. Als de auto een startknop heeft, vermeld dan ook hoe je de deuren normaal ontgrendelt.",
+          "De modelnaam en het bouwjaar helpen om de uitvoering te bepalen. Een sleutelblad kan slijp- of freeswerk vragen. Daarnaast kan programmering nodig zijn voor de transponder, de afstandsbediening of keyless bediening. Voor de meeste SEAT-modellen kunnen we helpen. Stuur merk, model en bouwjaar om je uitvoering te laten beoordelen."
+        ]
+      },
+      {
+        "id": "prijsopgave",
+        "h2": "Van gedeelde sleutel naar prijsopgave",
+        "paragraphs": [
+          "Tel eerst hoeveel sleutels de auto op dit moment kunnen starten. Heb je één sleutel die beide bestuurders delen, geef dan door of je één extra exemplaar zoekt of ook een reserve thuis wilt bewaren. Vermeld per huidige sleutel welke bediening werkt als er verschillen zijn. Dat maakt duidelijk van welke sleutel we kunnen uitgaan en hoeveel exemplaren je nodig hebt.",
+          "Geef het kenteken of VIN door en vermeld waar de SEAT staat. Voor een afspraak kun je naar Bussum komen of de locatie van de auto binnen het werkgebied doorgeven. Vraag een prijsopgave aan voor de combinatie van auto, sleuteltype en locatie. Houd bij de afspraak de kentekencard en een geldig identiteitsbewijs bij de hand."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "ibiza",
+        "name": "Ibiza",
+        "text": "Wil je een SEAT Ibiza-sleutel bijmaken voor een tweede bestuurder, geef dan door of je huidige sleutel een uitklapbaar blad heeft. Vermeld welke knoppen de nieuwe bestuurder nodig heeft."
+      },
+      {
+        "id": "leon",
+        "name": "Leon",
+        "text": "Beschrijf bij je SEAT Leon of je de sleutel bij het starten uit je zak haalt. Geef ook aan hoe je de portieren vergrendelt om duidelijk te maken welke functies de reserve moet hebben."
+      },
+      {
+        "id": "arona",
+        "name": "Arona",
+        "text": "Vraag een extra SEAT Arona-sleutel aan met het bouwjaar en het aantal sleutels dat de auto nu kan starten. Zet erbij of de tweede bestuurder dezelfde manier van instappen wil gebruiken."
+      },
+      {
+        "id": "ateca",
+        "name": "Ateca",
+        "text": "Noteer voor een SEAT Ateca-reserve welke functies je gebruikt als je met de auto op pad gaat. Maak onderscheid tussen de knoppen op de sleutel en bediening waarbij de sleutel in je jas kan blijven."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hoe tel ik de sleutels als we samen één SEAT delen?",
+        "a": "Tel hoeveel exemplaren de auto nu kunnen starten. Delen jullie één exemplaar, geef dan één werkende sleutel op en vermeld hoeveel extra sleutels jullie willen."
+      },
+      {
+        "q": "Moet ik bij een SEAT-klapsleutel ook de knoppen beschrijven?",
+        "a": "Ja, noem zowel het uitklapbare blad als de afstandsbediening en geef aan welke bediening je wilt kunnen gebruiken."
+      },
+      {
+        "q": "Wat geef ik door als mijn SEAT een startknop heeft?",
+        "a": "Beschrijf naast het starten ook hoe je de deur ontgrendelt en vergrendelt. Vermeld het model en bouwjaar bij die uitleg."
+      }
+    ],
+    "imageAlt": "Uitklapbare autosleutel naast een neutrale auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Get an extra key for your SEAT",
+    "metaDescription": "Sharing a SEAT with another driver? Request a quote for an extra key and tell us whether you use a folding blade, remote buttons or keyless entry.",
+    "h1": "Spare SEAT car key",
+    "intro": "When you share a SEAT, an extra key lets the other driver take the car without arranging a handover first. Decide which features that driver needs before you ask for a quote.",
+    "sections": [
+      {
+        "id": "current-key",
+        "h2": "Describe how both drivers will use the car",
+        "paragraphs": [
+          "A useful description starts with three things: how you unlock the doors, what you do to start the car and what the key looks like. If a blade folds out of the fob, mention it along with the buttons. If you usually leave the key in your pocket, explain how you get into the car and start it. This gives us more to work with than the button layout alone.",
+          "SEAT model and year help narrow down the setup. Cutting a blade, programming the chip used to start the car and setting up remote or keyless functions are different parts of the job. We can assist with most SEAT models. Share the make, model and year so we can check yours."
+        ]
+      },
+      {
+        "id": "request-a-quote",
+        "h2": "Request a quote for the number of keys you need",
+        "paragraphs": [
+          "If two drivers use the same working key, count it once and say how many additional keys you want. If you already have more than one, tell us whether each starts the engine and supports the locking functions you use. A duplicate can be based on a working key or the vehicle, and these details help us assess the work.",
+          "Include the car’s Dutch registration number or VIN and where you keep it. Ask about service at the car within the service area or coming to the Bussum address. A quote takes into account your SEAT, the type of spare and the location. Before we make it, we need your Dutch vehicle registration certificate and valid ID."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "ibiza",
+        "name": "Ibiza",
+        "text": "For an extra SEAT Ibiza key, check whether the present key has a folding blade. Tell us which remote functions your second driver uses."
+      },
+      {
+        "id": "leon",
+        "name": "Leon",
+        "text": "If you need a spare SEAT Leon key, tell us how you start the car and whether you take the key out of your pocket. Add how you normally lock the doors."
+      },
+      {
+        "id": "arona",
+        "name": "Arona",
+        "text": "When enquiring about an Arona spare, include the year and the number of keys that start the car. Explain how the other driver wants to unlock it."
+      },
+      {
+        "id": "ateca",
+        "name": "Ateca",
+        "text": "For a spare SEAT Ateca key, describe whether you press buttons on the fob or keep it in your jacket when you get in. That helps define what you want from the spare."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do we count working keys for a shared SEAT?",
+        "a": "Count the physical keys that currently start the engine and state separately how many you would like made."
+      },
+      {
+        "q": "Should I describe the remote buttons on my folding SEAT key?",
+        "a": "Include both the blade and the buttons, then specify what you want the spare to do."
+      },
+      {
+        "q": "What should I report if my SEAT has a start button?",
+        "a": "Include the model and year and explain how you unlock and lock the car in everyday use."
+      }
+    ],
+    "imageAlt": "Illustration of a folding car key next to a generic car without a badge"
+  }
+}

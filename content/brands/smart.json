@@ -1,0 +1,115 @@
+{
+  "slug": "smart",
+  "nl": {
+    "seoTitle": "Een extra autosleutel voor je Smart",
+    "metaDescription": "Een reserve voor je Smart Fortwo of Forfour nodig? Geef door hoe je instapt en start en vraag een prijsopgave aan voor het bijmaken van een extra sleutel.",
+    "h1": "Smart sleutel bijmaken",
+    "intro": "Rijd je korte ritten met een Smart Fortwo of deel je een Forfour met iemand thuis? Een extra sleutel geeft je een vaste reserve en maakt het makkelijker om de auto afzonderlijk te gebruiken.",
+    "sections": [
+      {
+        "id": "huidige-sleutel",
+        "h2": "Begin met de manier waarop je de Smart start",
+        "paragraphs": [
+          "Bij een Smart is de modelnaam een beginpunt. Voeg het bouwjaar toe en beschrijf wat je met de huidige sleutel doet zodra je instapt. Gebruik je een blad in het contact, druk je op een startknop of kan de sleutel bij instappen en starten in je zak blijven? Beschrijf ook of je knoppen op de sleutel gebruikt. De manier van starten en ontgrendelen helpt bij het bepalen van het sleuteltype dat je nodig hebt.",
+          "Een extra sleutel kan slijp- of freeswerk aan het blad vragen. Afhankelijk van de uitvoering kan ook programmering nodig zijn voor de startonderbreker, afstandsbediening of keyless functies. We helpen bij de meeste Smart-modellen. Met merk, model en bouwjaar kunnen we je aanvraag voor een reserve beoordelen."
+        ]
+      },
+      {
+        "id": "prijsopgave",
+        "h2": "Geef door waar je Smart tussen de ritten staat",
+        "paragraphs": [
+          "Vermeld bij je aanvraag hoeveel sleutels je Smart op dit moment starten en hoeveel extra sleutels je wilt. Geef aan welke functies je op de reserve wilt gebruiken en voeg het kenteken of VIN toe. Voor de beoordeling maakt het uit welke werkende sleutel beschikbaar is en wat de reserve moet kunnen.",
+          "Staat je Smart doorgaans in een parkeergarage, geef dan bij een aanvraag op locatie de garage en zo mogelijk de verdieping door. Je kunt ook naar de Kapelstraat 9c in Bussum komen. De prijs is op aanvraag en volgt uit de auto, het sleuteltype en de locatie. Voor het bijmaken hebben we je kentekencard en een geldig identiteitsbewijs nodig."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "fortwo",
+        "name": "Fortwo",
+        "text": "Beschrijf bij een Smart Fortwo-reservesleutel of je een sleutelblad voor het starten gebruikt. Vermeld ook of je de deuren met knoppen op de huidige sleutel bedient."
+      },
+      {
+        "id": "forfour",
+        "name": "Forfour",
+        "text": "Voor een extra Smart Forfour-sleutel geef je aan hoeveel sleutels de auto kunnen starten. Zet erbij of de tweede bestuurder dezelfde afstandsbediening wil gebruiken."
+      },
+      {
+        "id": "roadster",
+        "name": "Roadster",
+        "text": "Wil je een Smart Roadster-sleutel bijmaken, beschrijf dan het metalen blad en de bediening van de sleutel die je nu gebruikt. Geef aan welke functies je op een extra exemplaar nodig hebt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wat vermeld ik als mijn Smart Fortwo-sleutel een blad en knoppen heeft?",
+        "a": "Beschrijf waar je het blad voor gebruikt en welke knoppen reageren. Laat weten welke functies je op de extra sleutel wilt hebben."
+      },
+      {
+        "q": "Welke sleutel tel ik mee als mijn Smart Forfour twee exemplaren heeft?",
+        "a": "Tel de exemplaren waarmee de auto start. Vermeld een sleutel die alleen de deuren bedient apart, met de functies die nog werken."
+      },
+      {
+        "q": "Hoe geef ik door waar mijn Smart geparkeerd staat?",
+        "a": "Vermeld het adres en bij een parkeergarage zo mogelijk ook de naam en verdieping. Geef aan als je liever met de auto naar Bussum komt."
+      }
+    ],
+    "imageAlt": "Compacte autosleutel naast een kleine auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "An extra key for your Smart",
+    "metaDescription": "Request a quote for a spare Smart key. Tell us whether you turn a key or press a start button, how you unlock the car and where you usually park it.",
+    "h1": "Spare Smart car key",
+    "intro": "A spare is worth arranging if you rely on the same Smart key for every trip around town. Before you enquire, check what the current key does from the moment you reach the car to the moment you set off.",
+    "sections": [
+      {
+        "id": "current-key",
+        "h2": "Describe the key from door to ignition",
+        "paragraphs": [
+          "Tell us whether you press the remote, use a metal blade or get in with the fob still in your pocket. Then explain whether you turn a key or use a start button. Include the Smart model and year, since the equipment can affect what a duplicate requires even where the cars carry the same name.",
+          "Your spare may need a cut blade, a programmed transponder to work with the immobiliser, or programming for remote or keyless use. List the controls you expect to use on the new key. Most Smart models are within the range we can help with. Send the make, model and year so we can check the setup on yours."
+        ]
+      },
+      {
+        "id": "request-a-quote",
+        "h2": "Include your parking location in the enquiry",
+        "paragraphs": [
+          "Tell us how many keys actually start your Smart and how many additional keys you would like. If only one starts it, describe that key before listing any other remotes. Add the registration number or VIN and tell us where the car is parked. These details help us work out what the spare involves.",
+          "If you request a visit to the car within the service area, include the garage name and level if applicable. You can also come to Kapelstraat 9c in Bussum. Quotes are based on your vehicle, the type of key and the location you choose. Bring the Dutch vehicle registration certificate and a valid ID for the ownership check."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "fortwo",
+        "name": "Fortwo",
+        "text": "For a Smart Fortwo spare, tell us how you get in and what you turn or press to set off. Include the year to help identify the key setup."
+      },
+      {
+        "id": "forfour",
+        "name": "Forfour",
+        "text": "If two people share a Smart Forfour, state how many working keys they have between them. Tell us how the next driver plans to unlock and start the car."
+      },
+      {
+        "id": "roadster",
+        "name": "Roadster",
+        "text": "When asking about a Smart Roadster duplicate, describe the blade and any buttons on the key you use today. Include the car’s year and the number of spares you want."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What should I include if my Fortwo key has a blade and buttons?",
+        "a": "Explain what you use the blade for and what the buttons control, then tell us which features you need on the spare."
+      },
+      {
+        "q": "How do I count the keys for a Forfour if one only locks the doors?",
+        "a": "Count the keys you can start the Forfour with and list the door-only remote separately."
+      },
+      {
+        "q": "What location details should I give if my Smart is in a car park?",
+        "a": "For a visit, give the car park name and level if you know them. If you plan to bring your Smart to Bussum, say so in the enquiry."
+      }
+    ],
+    "imageAlt": "Illustration of a compact car key beside a small car without badges"
+  }
+}

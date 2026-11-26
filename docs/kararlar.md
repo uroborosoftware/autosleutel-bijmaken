@@ -18,3 +18,13 @@
 - Kullanıcı isteğiyle marka logoları eklendi (Simple Icons yol verisi, src/data/brand-logos.json; tek renk). 33 markada logo var; Simple Icons setinde olmayan 14 markada (Mercedes-Benz, Alfa Romeo, Jaguar, Land Rover, Lexus vb.) baş harfler kalır. Bu, bedrijfsgegevens.md deki "logo izni yok" kararını değiştirir.
 - Şehirler, Werkgebied sayfasında ve ana sayfada fotoğraflı kartlar olarak gösteriliyor.
 - 11 ek marka logosu Wikimedia Commons tan alındı (kamu malı / CC0 olarak işaretli dosyalar; kaynak ve lisans: src/data/brand-logo-files.json, indirme: scripts/fetch-logos.mjs, orijinal SVG: assets-raw/logos). WebP e çevrildi (public/logos), Mercedes, SsangYong ve Daihatsu yalnız sembole kırpıldı. Alfa Romeo, Rover ve Saab için Commons ta uygun logo yok: baş harf.
+
+## Autosleutel Bijmaken (2026-11-26) — bu proje
+Bu proje autosleutel-kwijt'in kopyasıdır; yukarıdaki kararlar aksi yazılmadıkça geçerli.
+- **Niyet ayrımı.** Bu site yalnız "bijmaken" niyetini hedefler (reservesleutel, extra sleutel, kopiëren, kosten, [merk]/[plaats] bijmaken). Tüm metinler (pages.js, 114 kayıt, hukuki) sıfırdan yazıldı; kaynak sitenin cümleleri kullanılmaz. Kardeş siteye tek link: ana sayfa/diensten'de "Alle sleutels kwijt?" notu.
+- **İşletme bilgileri** kaynakla aynı (kullanıcı onayı 2026-11-26), domain auto-sleutelbijmaken.nl, e-posta yer tutucu info@auto-sleutelbijmaken.nl.
+- **Tasarım (Horizone Rental referansı, sonnet analizi).** Beyaz zemin, #101010 koyu yüzeyler, tek sıcak turuncu vurgu #e2600f (dekoratif; metin için #a8430a), Inter (başlık 500, sıkı harf aralığı), radius 6/10/16px + pill. Birincil buton koyu (#101010), hover turuncu. Ana sayfa sırası: hero+istatistik → marka kartları → anahtar tipleri → 3 adım → şehir kartları + pill linkler → logo marquee → neden biz + sayaçlar → CTA → FAQ. Referansta olup bizde olmayan tek etkileşim pill-link satırı; diğerleri (reveal, sayaç, marquee, FAQ, sabit sahne) mevcut motion sisteminden.
+- **Logo.** Özgün SVG: koyu yuvarlak kare içinde iki aynı anahtar (turuncu kopya arkada) = bijmaken.
+- **Form alanı** `reservesleutel` adı korundu (function uyumu); etiketi "werkende sleutel aanwezig?" anlamında.
+- **Görseller.** Aydınlık/gün ışığı tonları + turuncu vurgu, bijmaken sahneleri (iki anahtar, kesim makinesi, programlama). Şehir prompt'u: landmark yalnız gerçekten o yere aitse. Dosya adları kaynakla aynı (şablon uyumu), içerik yeni.
+- **keywords.csv.** Hacim sütunu boş: hacim verisi yok, uydurulmadı.

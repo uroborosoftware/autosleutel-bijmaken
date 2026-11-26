@@ -1,0 +1,121 @@
+{
+  "slug": "subaru",
+  "nl": {
+    "seoTitle": "Subaru sleutel bijmaken | Reservesleutel aanvragen",
+    "metaDescription": "Deel je een Subaru Forester, Outback, XV of Impreza? Vraag een prijsopgave aan voor een extra sleutel en vertel hoe jullie de auto nu starten.",
+    "h1": "Subaru sleutel bijmaken",
+    "intro": "Geven jij en een andere bestuurder de Subaru-sleutel steeds aan elkaar door? Bedenk welke functies jullie allebei nodig hebben, van openen met de knoppen tot starten zonder de sleutel uit je zak te halen.",
+    "sections": [
+      {
+        "id": "welke-functies-moet-de-tweede-subaru-sleutel-hebben",
+        "h2": "Welke functies moet de tweede Subaru-sleutel hebben?",
+        "paragraphs": [
+          "Zet eerst op een rij hoe je jouw Subaru gebruikt. Draai je een sleutel in het contact, dan kan de reserve een geslepen sleutelblad en een geprogrammeerde transponder nodig hebben. Gebruik je knoppen om de deuren te ontgrendelen, geef dan ook door of je die bediening op de extra sleutel wilt. Bij keyless gebruik helpt het om te beschrijven of je zowel opent als start met de sleutel op zak. Een modelnaam als Forester of Outback geeft een eerste aanwijzing, het bouwjaar en de huidige sleutel helpen de uitvoering verder te bepalen. Stuur die gegevens mee als je wilt weten wat we voor jouw Subaru kunnen bijmaken."
+        ]
+      },
+      {
+        "id": "een-sleutel-voor-iedere-bestuurder",
+        "h2": "Een sleutel voor iedere bestuurder",
+        "paragraphs": [
+          "Bespreek met de tweede bestuurder of jullie één extra sleutel willen of er meer nodig hebben. Controleer bij bestaande sleutels welke de Subaru kunnen starten en meld het aantal werkende exemplaren. Geef bij je aanvraag ook het kenteken of VIN en de standplaats van de auto op. Samen met model, bouwjaar en sleuteltype helpt dat ons de werkzaamheden en de prijs op aanvraag te bepalen. Staat de Subaru in ons werkgebied, dan kunnen we naar die locatie komen. Je kunt ook naar ons adres in Bussum komen. Neem voor het bijmaken je kentekencard en geldig identiteitsbewijs mee."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "forester",
+        "name": "Forester",
+        "text": "Wil je voor je Forester een extra sleutel met afstandsbediening? Vertel of je met een sleutel in het contact start of een startknop gebruikt."
+      },
+      {
+        "id": "outback",
+        "name": "Outback",
+        "text": "Voor een tweede bestuurder van je Outback kun je navragen welk type reserve past. Vermeld of je de auto met de sleutel op zak ontgrendelt."
+      },
+      {
+        "id": "xv",
+        "name": "XV",
+        "text": "Vraag je een extra sleutel voor een Subaru XV aan, geef dan de modelnaam op zoals die op je voertuigdocumenten staat. Beschrijf ook hoe je de motor start."
+      },
+      {
+        "id": "impreza",
+        "name": "Impreza",
+        "text": "Geef bij een aanvraag voor je Impreza door of het sleutelblad en de knoppen in dezelfde behuizing zitten. Zo kunnen we de aanvraag voor slijpen en programmeren beter beoordelen."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Welke functies geef ik door voor een tweede Outback-sleutel?",
+        "a": "Vertel hoe je de deuren opent en hoe je de auto start. Meld ook of je de sleutel daarbij in je zak houdt."
+      },
+      {
+        "q": "Hoe beschrijf ik mijn Impreza-sleutel met knoppen?",
+        "a": "Geef aan welke knoppen werken en of je het blad in het contact draait."
+      },
+      {
+        "q": "Wat vermeld ik als één Forester-sleutel alleen de deuren ontgrendelt?",
+        "a": "Geef per sleutel aan of die de deuren bedient en of de motor ermee start. Zet erbij hoeveel reserves je wilt."
+      }
+    ],
+    "imageAlt": "Illustratie van een sleutel met drukknoppen naast een auto zonder logo"
+  },
+  "en": {
+    "seoTitle": "Spare Subaru car key | Get a quote",
+    "metaDescription": "Need a second key for your Subaru? Tell us the model, year and how your key works, then request a quote for a spare for another driver at home.",
+    "h1": "Spare Subaru car key",
+    "intro": "If two people drive your Subaru, decide which key functions both of you need in everyday use. Tell us whether the spare is for a regular driver or to keep at home.",
+    "sections": [
+      {
+        "id": "check-how-your-subaru-recognises-the-key",
+        "h2": "Check how your Subaru recognises the key",
+        "paragraphs": [
+          "When you use a metal blade in the ignition, describe the blade and any buttons on the housing. Making a spare can involve cutting the blade and programming a chip called a transponder so the car recognises the key at start-up. If you use a push button to start your Subaru, tell us whether the key stays in your pocket when you enter as well. That helps us assess the keyless functions you need. Send the make, model and year so we can check which type of spare suits your Subaru. Include details from your own car, especially if you are comparing keys advertised for a Forester or an Impreza."
+        ]
+      },
+      {
+        "id": "request-a-quote-for-your-household",
+        "h2": "Request a quote for your household",
+        "paragraphs": [
+          "Count the keys that start your Subaru and say how many extras you would like. If one of you uses a key whose buttons work differently, include that detail in the request. We also need the vehicle registration number or VIN and the location of the car. The price varies with the vehicle, the type of key and where the work takes place. Choose a visit within our service area or come to Bussum with the vehicle. Have your Dutch vehicle registration certificate (kentekenbewijs) and valid ID ready for the ownership check before we make a key."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "forester",
+        "name": "Forester",
+        "text": "Requesting another Forester key for someone at home? Say whether they need remote locking as well as the ability to start the car."
+      },
+      {
+        "id": "outback",
+        "name": "Outback",
+        "text": "If you unlock your Outback without taking the key out, mention that in your spare key request. Add whether you start the engine with a button."
+      },
+      {
+        "id": "xv",
+        "name": "XV",
+        "text": "Use the model details on your registration certificate when you request a spare for an XV. Describe the key you actually carry, including whether it has a blade."
+      },
+      {
+        "id": "impreza",
+        "name": "Impreza",
+        "text": "For an Impreza spare, let us know whether the existing key has an integrated remote. Report how many keys still start your car."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What should I report if my Subaru has push-button start?",
+        "a": "Say which Subaru you have and whether you also enter the car with the key in your pocket."
+      },
+      {
+        "q": "What if both of our Forester keys start the car but only one remote works?",
+        "a": "Describe them as two keys that start the vehicle, with a working remote on one. Tell us whether you want remote buttons on the spare."
+      },
+      {
+        "q": "Which version details should I use for an imported Subaru XV?",
+        "a": "Use the model and year from your vehicle paperwork and provide the registration number or VIN for the quote."
+      }
+    ],
+    "imageAlt": "Car key with remote buttons next to an unbranded vehicle"
+  }
+}

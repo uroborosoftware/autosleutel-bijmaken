@@ -27,7 +27,7 @@ if (crumbs) ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList
 const navItems = ['diensten', 'over', 'werkgebied', 'merken', 'contact'];
 const legalLinks = ['privacy', 'cookies', 'terms'];
 const legalNames = { nl: { privacy: 'Privacyverklaring', cookies: 'Cookieverklaring', terms: 'Algemene voorwaarden' }, en: { privacy: 'Privacy policy', cookies: 'Cookie policy', terms: 'Terms and conditions' } };
-const waText = encodeURIComponent(lang === 'nl' ? 'Hallo, ik ben mijn autosleutel kwijt. Merk/model/bouwjaar: ' : 'Hi, I lost my car key. Make/model/year: ');
+const waText = encodeURIComponent(lang === 'nl' ? 'Hallo, ik wil een extra autosleutel laten maken. Merk/model/bouwjaar: ' : 'Hi, I\'d like a spare car key made. Make/model/year: ');
 ---
 <!doctype html>
 <html lang={s.htmlLang} data-ga={biz.ga4}>
@@ -61,7 +61,7 @@ const waText = encodeURIComponent(lang === 'nl' ? 'Hallo, ik ben mijn autosleute
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Manrope:wght@500..800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" />
   {ld.map(o => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
 </head>
 <body data-page={page}>
@@ -114,7 +114,7 @@ const waText = encodeURIComponent(lang === 'nl' ? 'Hallo, ik ben mijn autosleute
           </ul>
         </div>
       </div>
-      <p class="ftr-big" aria-hidden="true">Autosleutel Kwijt</p>
+      <p class="ftr-big" aria-hidden="true">Autosleutel Bijmaken</p>
       <div class="ftr-bottom">
         <span>© {new Date().getFullYear()} {s.footer.legal} · {s.footer.kvk} {biz.kvk}</span>
         <span style="max-width:70ch">{s.footer.disclaimer}</span>

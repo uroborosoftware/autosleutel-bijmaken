@@ -1,0 +1,91 @@
+{
+    "slug":  "hilversum",
+    "nl":  {
+               "seoTitle":  "Autosleutel bijmaken in Hilversum",
+               "metaDescription":  "Een extra autosleutel nodig in Hilversum? Geef door waar de auto in het centrum of in Hilversum Noord staat en vraag een prijsopgave aan voor een reserve.",
+               "h1":  "Autosleutel bijmaken in Hilversum",
+               "intro":  "Wie in Hilversum de auto deelt tussen huis en werk, kan met één sleutel al snel vastzitten aan een overdracht. Staat de auto meestal bij het Media Park of juist in het centrum? Kies de plek waar zowel de auto als de werkende sleutel beschikbaar is.",
+               "sections":  [
+                                {
+                                    "id":  "sleutel-delen",
+                                    "h2":  "Een eigen sleutel voor beide bestuurders",
+                                    "paragraphs":  [
+                                                       "Vertrekt de ene bestuurder vanaf het Media Park en neemt de ander de auto later over? Bedenk wie de reservesleutel gaat gebruiken en of die dezelfde functies nodig heeft als de huidige sleutel. Bekijk of het sleutelblad uitklapt, welke knoppen erop zitten en of je de auto gebruikt met de sleutel in je jaszak. Bij het bijmaken kan een sleutelblad worden gefreesd en kunnen we de transponder, afstandsbediening of keyless functie programmeren, afhankelijk van de uitvoering. Noteer ook hoeveel sleutels nog werken. Soms ligt er thuis een tweede exemplaar dat niet meer start en dus voor het plannen van de aanvraag geen werkende reserve is."
+                                                   ]
+                                },
+                                {
+                                    "id":  "parkeerplek-hilversum",
+                                    "h2":  "Van stationsomgeving tot woonstraat",
+                                    "paragraphs":  [
+                                                       "Een afspraak bij Hilversum station vraagt om andere aanwijzingen dan een bezoek aan een oprit in Hilversum Noord. Geef bij het station aan aan welke kant je auto staat en vermeld de naam van de garage of het parkeerterrein als die bekend is. Voeg in een garage zo mogelijk de verdieping en het vaknummer toe. Staat de auto gewoon bij huis, noteer dan het straatadres en geef aan of je vanaf de straat bij de auto kunt komen. Kies bij wisselend gebruik een parkeerplek waar jij de auto en de sleutel tegelijk kunt laten zien. Zo kunnen we met je afstemmen waar we afspreken."
+                                                   ]
+                                },
+                                {
+                                    "id":  "offerte-hilversum",
+                                    "h2":  "De gegevens voor een prijsopgave",
+                                    "paragraphs":  [
+                                                       "Stuur merk, model, bouwjaar en kenteken of VIN mee. Vermeld welk sleuteltype je gebruikt, hoeveel werkende exemplaren je hebt en hoeveel extra sleutels je wilt. Zet de locatie van de auto erbij, bijvoorbeeld bij je woning of op het werk. De prijs hangt af van de auto, de sleutel en de locatie. Wil je de afspraak combineren met een rit naar Bussum, dan kun je ook naar Kapelstraat 9c, 1404 HT Bussum komen. Houd voor beide opties je kentekencard en een geldig identiteitsbewijs bij de hand. We controleren die voordat we de reservesleutel maken."
+                                                   ]
+                                }
+                            ],
+               "faq":  [
+                           {
+                               "q":  "Ik werk bij het Media Park. Kan de auto daar blijven staan?",
+                               "a":  "We kunnen naar de auto komen. Geef aan op welk terrein je staat en hoe we de parkeerplek kunnen bereiken."
+                           },
+                           {
+                               "q":  "Wat geef ik door als mijn auto bij Hilversum station staat?",
+                               "a":  "Noem de kant van het station en vermeld zo mogelijk de garage of het terrein en je parkeerplek."
+                           },
+                           {
+                               "q":  "Kan ik vanuit Hilversum de werkende sleutel meenemen naar Bussum?",
+                               "a":  "Je kunt een bezoek aan Kapelstraat 9c afspreken. Stem vooraf af hoe je de auto bij de afspraak beschikbaar maakt."
+                           }
+                       ],
+               "imageAlt":  "Autosleutel met uitklapbaar sleutelblad"
+           },
+    "en":  {
+               "seoTitle":  "Spare car key in Hilversum",
+               "metaDescription":  "Need another car key in Hilversum? Tell us where you park near the town centre or Media Park and request a quote for a spare for your vehicle.",
+               "h1":  "Spare car key in Hilversum",
+               "intro":  "If you only received one key with a used car in Hilversum, decide where it makes sense to have a spare made. A car parked at home in Hilversum Noord during the day may be easier to arrange around than one that moves between the station and your workplace.",
+               "sections":  [
+                                {
+                                    "id":  "used-car-key",
+                                    "h2":  "Check what came with the car",
+                                    "paragraphs":  [
+                                                       "Before you request a spare for a car you bought with one key, check which functions the working key has. Try the remote buttons during normal use and note whether you start the car with an ignition key or a start button. If the seller included another fob, report whether it actually starts the car. A spare can involve cutting a blade and programming the transponder, which is the chip the car recognises when starting. Remote or keyless programming can also be part of the job, depending on the vehicle. Tell us which functions you use so we can assess the type of key you need. List missing functions separately when you count the working keys."
+                                                   ]
+                                },
+                                {
+                                    "id":  "hilversum-meeting-point",
+                                    "h2":  "Pick a meeting point in Hilversum",
+                                    "paragraphs":  [
+                                                       "Think about where the car is usually parked during your working day. If you commute through Hilversum station and leave it in a car park, give the car park name and the entrance you normally use. A level or bay number helps once the car is parked. At an office near Media Park, give the street address and mention any gate or reception that controls vehicle access. If the car moves between those locations, choose where you can have both the car and working key on hand. You can also arrange to bring the vehicle to Kapelstraat 9c in Bussum."
+                                                   ]
+                                },
+                                {
+                                    "id":  "hilversum-vehicle-details",
+                                    "h2":  "Use your registration details for the enquiry",
+                                    "paragraphs":  [
+                                                       "Send the make, model and year together with the registration number or VIN. Add the key style and counts for the working keys you have and the spares you need. Include the actual address where you would prefer to meet in Hilversum, since that may differ from the address used to register the car. The quote depends on the vehicle, key type and location. At the appointment, have your Dutch vehicle registration certificate, called a kentekenbewijs, and valid identification ready. We check both before making the spare."
+                                                   ]
+                                }
+                            ],
+               "faq":  [
+                           {
+                               "q":  "Can you meet me at my office near Media Park?",
+                               "a":  "Tell us the office address and whether a gate or reception controls access to the parking area so we can arrange where to meet."
+                           },
+                           {
+                               "q":  "What should I put on the form if I park near Hilversum station?",
+                               "a":  "Enter the actual car park and add the entrance or level if you know it."
+                           },
+                           {
+                               "q":  "Can I bring the car to Bussum after collecting it in Hilversum?",
+                               "a":  "Contact us to arrange a visit to Kapelstraat 9c and bring the working key along with the vehicle."
+                           }
+                       ],
+               "imageAlt":  "Illustration of a car key with a folding blade"
+           }
+}

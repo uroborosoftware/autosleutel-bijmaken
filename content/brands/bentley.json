@@ -1,0 +1,111 @@
+{
+  "slug": "bentley",
+  "nl": {
+    "seoTitle": "Bentley sleutel bijmaken op afspraak",
+    "metaDescription": "Een reservesleutel voor je Bentley laten maken? Geef de gegevens van de auto en de huidige sleutel door en vraag een prijsopgave aan voor jouw locatie.",
+    "h1": "Bentley sleutel bijmaken",
+    "intro": "Staat je Bentley meestal op een vaste plek tussen ritten? Geef die standplaats door wanneer je een werkende reservesleutel wilt laten maken.",
+    "sections": [
+      {
+        "id": "een-reservesleutel-aanvragen-op-de-standplaats",
+        "h2": "Een reservesleutel aanvragen op de standplaats",
+        "paragraphs": [
+          "Bepaal waar de Bentley staat wanneer je de extra sleutel wilt laten maken. Staat hij in een gedeelde stalling, geef dan bij de aanvraag het adres en een herkenbare plek door. Bij een garage op eigen terrein kun je aangeven waar de auto bereikbaar is. Binnen ons werkgebied kunnen we naar de auto komen. Wie liever zelf rijdt, kan de Bentley naar Kapelstraat 9c in Bussum brengen. De locatie maakt deel uit van de prijsopgave, samen met de auto en het type sleutel. Leg voor de afspraak de kentekencard en een geldig identiteitsbewijs klaar. We controleren die documenten voordat we een reservesleutel maken."
+        ]
+      },
+      {
+        "id": "beschrijf-de-sleutel-die-bij-de-bentley-hoort",
+        "h2": "Beschrijf de sleutel die bij de Bentley hoort",
+        "paragraphs": [
+          "Noteer het Bentley-model, het bouwjaar en het kenteken of VIN voor een prijsopgave. Vertel hoe je de portieren opent en wat je doet om te starten. Bedien je daarvoor de afstandsbediening, gebruik je een metalen blad of herkent de auto de sleutel wanneer je die bij je draagt? Afhankelijk van de uitvoering kan bijmaken bestaan uit het frezen van een blad en het programmeren van een transponder, afstandsbediening of smart key. Met het model, bouwjaar en sleuteltype kunnen we beoordelen welk werk van toepassing is. Geef ook aan hoeveel bruikbare sleutels er zijn en hoeveel reserves je bij de Bentley wilt bewaren."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "continental-gt",
+        "name": "Continental GT",
+        "text": "Vraag je een reserve aan voor een Continental GT die je af en toe rijdt? Controleer welke functies van de huidige sleutel je op zo’n rit gebruikt en vermeld die bij de aanvraag."
+      },
+      {
+        "id": "bentayga",
+        "name": "Bentayga",
+        "text": "Geef voor een extra Bentayga-sleutel door of je bij het instappen een knop indrukt of de sleutel bij je houdt. Voeg toe hoe je de motor start."
+      },
+      {
+        "id": "flying-spur",
+        "name": "Flying Spur",
+        "text": "Als de Flying Spur op een andere plek staat dan je woonadres, noteer dan de standplaats bij je aanvraag. Vermeld het VIN of kenteken en hoeveel sleutels bij de auto werken."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een bezoek aanvragen voor mijn gestalde Continental GT?",
+        "a": "Geef door op welk adres de Continental GT staat. Als de stalling binnen ons werkgebied ligt, kun je service bij de auto aanvragen."
+      },
+      {
+        "q": "Hoe omschrijf ik de sleutel van mijn Bentayga als ik het type niet ken?",
+        "a": "Vertel welke handelingen je uitvoert bij het ontgrendelen en starten. Voeg het bouwjaar toe, zodat we die informatie bij jouw uitvoering kunnen bekijken."
+      },
+      {
+        "q": "Welke papieren houd ik bij mijn Flying Spur klaar?",
+        "a": "Zorg dat je de kentekencard van de Flying Spur en een geldig identiteitsbewijs kunt tonen vóór het bijmaken."
+      }
+    ],
+    "imageAlt": "Sleutelbehuizing naast een geparkeerde auto zonder merkteken"
+  },
+  "en": {
+    "seoTitle": "Bentley spare key at the car’s location",
+    "metaDescription": "Planning a spare key for your Bentley? Ask for a quote with the model, year and working key details, and tell us where the vehicle is kept between trips.",
+    "h1": "Spare Bentley car key",
+    "intro": "A spare key can be part of getting your Bentley ready for its next outing. If the car stays in a garage or storage facility between drives, start your enquiry with that location.",
+    "sections": [
+      {
+        "id": "plan-around-where-the-bentley-is-kept",
+        "h2": "Plan around where the Bentley is kept",
+        "paragraphs": [
+          "Give the address where the Bentley will be when you want the spare made. For a shared garage, include enough detail to identify the parking space. You can ask us to come to the vehicle within our service area. If you would prefer to bring it in yourself, our address is Kapelstraat 9c in Bussum. Have your valid ID and Dutch vehicle registration certificate ready for the ownership check before any key is made. The registration certificate is called the kentekenbewijs in Dutch. If you keep those documents somewhere other than the garage, remember to bring them when you meet us there."
+        ]
+      },
+      {
+        "id": "put-together-the-details-for-your-quote",
+        "h2": "Put together the details for your quote",
+        "paragraphs": [
+          "Tell us which Bentley you drive and its model year, along with the VIN or registration number. Check whether you carry the key for passive entry or press a remote button, and describe any blade you use. The combination of car and key type determines what we need to assess, including blade cutting or programming a transponder, remote or smart key. Count the keys that work with the Bentley today and tell us how many extra ones you would like. We quote on request based on the vehicle, the key and the location you give us. Include those details when you get in touch."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "continental-gt",
+        "name": "Continental GT",
+        "text": "If your Continental GT spends time in storage, give its location when you ask about a backup key. Include the year and how you usually unlock and start it."
+      },
+      {
+        "id": "bentayga",
+        "name": "Bentayga",
+        "text": "For your Bentayga, explain whether you press the remote to get in or enter with the key still in your pocket. Add the number of spares you are considering."
+      },
+      {
+        "id": "flying-spur",
+        "name": "Flying Spur",
+        "text": "Request a Flying Spur spare using the car’s own registration number or VIN. If you keep a working key elsewhere, include it in the count of keys you already have."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How should I describe a shared garage for my Continental GT?",
+        "a": "Send the garage address and the bay or floor where the car is parked. That identifies the vehicle’s location for your request."
+      },
+      {
+        "q": "What if I only use the buttons on my Bentayga key occasionally?",
+        "a": "Mention the buttons you sometimes use and explain how you normally enter and start the vehicle. Both details help describe your working key."
+      },
+      {
+        "q": "Does the Flying Spur’s location belong in the quote request?",
+        "a": "Yes, give the address where you want the work done, or say if you plan to bring the Bentley to Bussum."
+      }
+    ],
+    "imageAlt": "Car key beside a parked car with no badge"
+  }
+}

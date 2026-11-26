@@ -1,0 +1,115 @@
+{
+  "slug": "saab",
+  "nl": {
+    "seoTitle": "Een tweede sleutel voor je Saab",
+    "metaDescription": "Oudere Saab met één werkende sleutel? Vraag een prijsopgave aan voor een reserve en geef door hoe je de auto start en wat voor sleutel je gebruikt.",
+    "h1": "Saab sleutel bijmaken",
+    "intro": "Heb je bij de aankoop van een oudere Saab één werkende sleutel meegekregen? Met een reserve kun je de auto blijven gebruiken wanneer de sleutel die je dagelijks gebruikt niet voorhanden is.",
+    "sections": [
+      {
+        "id": "huidige-sleutel",
+        "h2": "Bijmaken met de sleutel die je hebt",
+        "paragraphs": [
+          "Leg bij je aanvraag uit hoe je de Saab nu gebruikt. Steek je een sleutel in het contact, bedien je de centrale vergrendeling met knoppen of gebruik je een losse afstandsbediening? Vermeld bij een mechanische sleutel ook of je dezelfde sleutel gebruikt voor het portier en het contact. Die informatie helpt om te bepalen welke functies de reserve moet overnemen.",
+          "Het model en bouwjaar geven richting aan die beoordeling. Afhankelijk van de uitvoering moet het sleutelblad worden geslepen of gefreesd en moet de transponder voor het starten worden geprogrammeerd. Voor een reserve met knoppen kan ook de afstandsbediening programmeerwerk vragen. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+        ]
+      },
+      {
+        "id": "prijsopgave",
+        "h2": "Een prijsopgave voor je oudere Saab",
+        "paragraphs": [
+          "Geef aan hoeveel sleutels je hebt waarmee je de Saab nu kunt starten, en hoeveel reserves je wilt. Is er maar één werkend exemplaar, vermeld dan ook welke functies je daarmee nog gebruikt. Zo is duidelijk welke sleutel als uitgangspunt kan dienen en welke functies je op de reserve wilt kunnen gebruiken.",
+          "Stuur het kenteken of VIN mee en vermeld waar de auto staat. Zeg erbij of je naar Bussum wilt komen of een afspraak bij de auto in het werkgebied wilt. De prijs is op aanvraag en hangt af van de auto, de benodigde sleutel en de locatie. Leg vóór het bijmaken je kentekenbewijs en een geldig identiteitsbewijs klaar."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "9-3",
+        "name": "9-3",
+        "text": "Geef voor een Saab 9-3-reservesleutel door of de knoppen op de sleutel zitten of op een losse afstandsbediening. Vermeld ook of je een reserve met dezelfde bediening wilt."
+      },
+      {
+        "id": "9-5",
+        "name": "9-5",
+        "text": "Noteer bij je aanvraag voor een Saab 9-5 het bouwjaar en beschrijf hoe je de auto start. Voeg toe hoeveel sleutels nu voor het starten werken."
+      },
+      {
+        "id": "900",
+        "name": "900",
+        "text": "Wil je een sleutel voor een Saab 900 bijmaken, vermeld dan of het sleutelblad op zowel het portier als het contact past. Geef ook aan of je losse knoppenbediening gebruikt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een Saab-reserve aanvragen als ik alleen de huidige contactsleutel gebruik?",
+        "a": "Ja, beschrijf die sleutel en geef aan of je ook een aparte afstandsbediening hebt. Met het bouwjaar kunnen we beoordelen wat het bijmaken vraagt."
+      },
+      {
+        "q": "Wat meld ik als mijn Saab-sleutel nog start maar de knoppen niet reageren?",
+        "a": "Noem de sleutel als werkend voor het starten en beschrijf apart wat de knoppen doen. Geef aan welke bediening je op de reserve wilt."
+      },
+      {
+        "q": "Welk document houd ik klaar voor een oudere Saab?",
+        "a": "Zorg voor het kentekenbewijs van die Saab en je geldige identiteitsbewijs voor de eigendomscontrole."
+      }
+    ],
+    "imageAlt": "Autosleutel met vast blad naast een auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "A second key for your Saab",
+    "metaDescription": "Need a spare for an older Saab? Request a quote with your model, year and the details of the working key you use to start and lock the car today.",
+    "h1": "Spare Saab car key",
+    "intro": "If your used Saab came with one working key, getting a spare gives you another key to keep at home or hand to a second driver. Tell us how you use the current key so we can assess what the duplicate needs to do.",
+    "sections": [
+      {
+        "id": "current-key",
+        "h2": "Work out which functions you want",
+        "paragraphs": [
+          "Start with the way you drive the car. If you put a key into the ignition, say whether that same key also works in the door. If a separate remote handles locking, describe it alongside the key itself. This is particularly helpful when you are dealing with an older Saab and are unsure how to describe what came with the car.",
+          "The model and year help identify the work involved. A blade may need cutting, and a transponder may need programming before a duplicate can start the engine. If you want remote locking on the spare, include that in your enquiry. We help with most models; send us the make, model and year for a quick check."
+        ]
+      },
+      {
+        "id": "request-a-quote",
+        "h2": "Ask for a quote with the car details",
+        "paragraphs": [
+          "Count the keys that currently start your Saab and tell us how many copies you want. If only one works, describe what it can do and whether you want the spare to handle the same tasks. The available working key or the vehicle can form the basis for the job, depending on the setup.",
+          "Give us the registration number or VIN and the location of the vehicle. You can enquire about a visit within the service area or bring the car to Bussum. Prices are on request and depend on the vehicle, key type and location. Have your Dutch vehicle registration certificate and valid ID ready for the ownership check before the key is made."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "9-3",
+        "name": "9-3",
+        "text": "When requesting a Saab 9-3 spare, describe the key and any separate remote supplied with the car. Mention which functions you want on the duplicate."
+      },
+      {
+        "id": "9-5",
+        "name": "9-5",
+        "text": "For a spare Saab 9-5 key, include the vehicle year and explain how you start the car. Count the keys you can currently drive with."
+      },
+      {
+        "id": "900",
+        "name": "900",
+        "text": "If you want a copy of your Saab 900 key, say where the existing blade works on the car. Tell us if you use a separate remote for locking."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I ask about a Saab spare if I only use the ignition key?",
+        "a": "Yes. Include the year and describe any separate remote you have so we can assess the requested copy."
+      },
+      {
+        "q": "How should I describe a Saab key that starts the car but has unresponsive buttons?",
+        "a": "List it as a working key for starting and explain the button issue separately. Say whether you want remote locking on the spare."
+      },
+      {
+        "q": "What paperwork should I bring for an older Saab?",
+        "a": "Bring the registration certificate for the Saab and your valid ID so ownership can be checked."
+      }
+    ],
+    "imageAlt": "Illustration of a fixed-blade car key beside an unbadged car"
+  }
+}

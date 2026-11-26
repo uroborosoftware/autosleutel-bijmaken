@@ -1,0 +1,125 @@
+{
+  "slug": "ford",
+  "nl": {
+    "seoTitle": "Ford sleutel bijmaken | Extra sleutel aanvragen",
+    "metaDescription": "Laat een extra Ford sleutel maken voor een tweede bestuurder of als reserve. Stuur je model, bouwjaar en sleutelgegevens mee voor een prijsopgave.",
+    "h1": "Ford sleutel bijmaken",
+    "intro": "Wissel je de enige sleutel van je Ford telkens met een tweede bestuurder? Een eigen sleutel voor ieder voorkomt dat je de overdracht van de auto om de sleutel heen moet plannen.",
+    "sections": [
+      {
+        "id": "twee-bestuurders",
+        "h2": "Een extra Ford sleutel voor woon-werk en thuis",
+        "paragraphs": [
+          "Rijdt de ene bestuurder met de Fiesta naar het werk en haalt de ander er later de kinderen mee op? Bedenk dan welke functies beide bestuurders van hun sleutel verwachten. Als je met de huidige sleutel de auto op afstand vergrendelt of met een startknop wegrijdt, meld dat in je aanvraag. Laat ook weten of je een metalen sleutel gebruikt die je uit de behuizing klapt.",
+          "Voor een extra Ford sleutel kan het nodig zijn een sleutelblad te slijpen en de transponder voor de startblokkering te programmeren. Voor afstandsbediening of keyless gebruik kan programmeerwerk bij die functies horen. De uitvoering van de sleutel, het Ford-model en het bouwjaar bepalen samen wat voor jouw auto moet worden bekeken."
+        ]
+      },
+      {
+        "id": "gegevens-voor-aanvraag",
+        "h2": "Van werkende sleutel naar prijsopgave",
+        "paragraphs": [
+          "Controleer hoeveel exemplaren je Ford daadwerkelijk starten. Een oude sleutel in de keukenla telt alleen mee als werkende sleutel als je hem nog kunt gebruiken om te starten. Vermeld eventuele verschillen tussen de sleutels en geef aan hoeveel nieuwe exemplaren je nodig hebt. Zet in dezelfde aanvraag de modelnaam, het bouwjaar en het kenteken of VIN, zodat duidelijk is om welke auto het gaat.",
+          "Voor een prijsopgave op aanvraag hebben we ook het sleuteltype en de locatie van je Ford nodig. De auto, het type sleutel en de plek van de afspraak be\u00efnvloeden het bedrag. Bij de meeste Ford-modellen kunnen we je helpen. Met merk, model en bouwjaar kunnen we snel beoordelen welke opties je hebt."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "fiesta",
+        "name": "Fiesta",
+        "text": "Krijgt je Fiesta er een vaste bestuurder bij? Noteer of het metalen blad uitklapt en welke functies de tweede sleutel moet overnemen."
+      },
+      {
+        "id": "focus",
+        "name": "Focus",
+        "text": "Als je de Focus voor werk en priv\u00e9 deelt, kun je een extra sleutel aanvragen voor degene die de auto het vaakst overneemt. Geef door of die bestuurder dezelfde afstandsbediening wil gebruiken."
+      },
+      {
+        "id": "puma",
+        "name": "Puma",
+        "text": "Bij een extra sleutel voor je Ford Puma is het nuttig om te melden hoe je de auto ontgrendelt en start. Voeg het bouwjaar en kenteken of VIN toe om de uitvoering te kunnen beoordelen."
+      },
+      {
+        "id": "kuga",
+        "name": "Kuga",
+        "text": "Wil je voor een vakantie een tweede sleutel voor je Kuga meenemen? Beschrijf de huidige sleutel zoals je die bij vertrek gebruikt, inclusief eventuele keyless functies."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wat geef ik door als mijn Ford met de ene sleutel anders opent dan met de andere?",
+        "a": "Geef per sleutel aan hoe je de auto ontgrendelt en of je ermee kunt starten. Vermeld welke functies op het extra exemplaar gewenst zijn."
+      },
+      {
+        "q": "Heeft het zin om de startknop van mijn Puma in de aanvraag te noemen?",
+        "a": "Ja, geef aan dat je een startknop gebruikt en vertel hoe je de deuren ontgrendelt. Daarmee beschrijf je het gebruik van je huidige sleutel concreter."
+      },
+      {
+        "q": "Kan ik mijn extra Focus sleutel in Bussum laten maken?",
+        "a": "Je kunt met je Focus naar Kapelstraat 9c in Bussum komen. Neem de werkende sleutel, kentekencard en een geldig identiteitsbewijs mee."
+      }
+    ],
+    "imageAlt": "Autosleutel met knoppen naast een auto zonder merklogo"
+  },
+  "en": {
+    "seoTitle": "Spare Ford car key | Get a quote for an extra key",
+    "metaDescription": "Share a Ford with another driver? Request a quote for a second key and tell us the model, year, key features and where the car is parked in the Netherlands.",
+    "h1": "Spare Ford car key",
+    "intro": "When two people use the same Ford on different schedules, one key means arranging every handover. A second working key lets each driver keep one with them.",
+    "sections": [
+      {
+        "id": "driver-handover",
+        "h2": "Choose the features your second driver needs",
+        "paragraphs": [
+          "Start with a description of what happens when you leave home in your Ford. You might press a button on the key to unlock the doors, then turn a blade in the ignition. If you leave the key in your pocket to start the car, mention that instead. This is especially helpful if your household has driven several Fords and the keys look similar from the outside.",
+          "The model and year help identify the system in your particular car. Cutting a blade is one part of making some Ford keys. Programming can be needed for the immobiliser chip, remote buttons or keyless functions, depending on the car and the type of spare you request. Tell us how many keys can start your Ford now and how many extra ones you want to use."
+        ]
+      },
+      {
+        "id": "ford-quote",
+        "h2": "Include the car\u2019s location in your quote request",
+        "paragraphs": [
+          "Tell us where your Ford is normally parked during the part of the day when it is available. We can come to the vehicle within our service area, or you can bring the car to Kapelstraat 9c in Bussum. The quote takes account of the Ford itself, the key type and the location you choose.",
+          "We can assist with most Ford models and can quickly check yours with the make, model and year. Add the registration number or VIN and a description of the working key. For the ownership check, have valid ID and your Dutch vehicle registration certificate, called a kentekenbewijs, available before we make the spare."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "fiesta",
+        "name": "Fiesta",
+        "text": "If a second driver will take the Fiesta to work, ask which remote functions they use. Include the key\u2019s blade style when you describe it to us."
+      },
+      {
+        "id": "focus",
+        "name": "Focus",
+        "text": "For an extra Focus key, tell us whether both drivers need their own set of buttons for locking. Mention any difference between the keys that currently start the car."
+      },
+      {
+        "id": "puma",
+        "name": "Puma",
+        "text": "When enquiring about a spare Puma key, explain whether you use a start button. Describe how you unlock the car as well, since unlocking and starting are separate functions."
+      },
+      {
+        "id": "kuga",
+        "name": "Kuga",
+        "text": "If you want to carry a backup key for your Kuga on trips, choose which features you need it to have. Your model year and a description of the current key help us assess the work."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I request two extra keys for our shared Ford?",
+        "a": "Put the number of extra keys you want in the enquiry and tell us how many working keys you already have. Include the details of the Ford you share."
+      },
+      {
+        "q": "Does my Fiesta\u2019s folding blade matter when asking for a quote?",
+        "a": "Mention that the blade folds and say whether you turn it to start the engine. Add whether the key casing has remote buttons."
+      },
+      {
+        "q": "What if our Focus is parked at work during the day?",
+        "a": "Give us the address where your Focus will be available and any details needed to find it. If the address is in our service area, we can come to the car."
+      }
+    ],
+    "imageAlt": "Remote car key next to an unbranded vehicle"
+  }
+}

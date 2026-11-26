@@ -1,0 +1,121 @@
+{
+    "slug":  "porsche",
+    "nl":  {
+               "seoTitle":  "Porsche sleutel bijmaken",
+               "metaDescription":  "Deel je een Porsche en wil je een tweede sleutel? Beschrijf hoe jullie de auto ontgrendelen en starten en vraag een prijsopgave aan voor een extra sleutel.",
+               "h1":  "Porsche sleutel bijmaken",
+               "intro":  "Rijd je je Porsche samen met een tweede bestuurder? Met een extra sleutel hoeft de een de sleutel niet meer aan de ander over te dragen.",
+               "sections":  [
+                                {
+                                    "id":  "welke-functies-gebruikt-de-tweede-bestuurder",
+                                    "h2":  "Welke functies gebruikt de tweede bestuurder?",
+                                    "paragraphs":  [
+                                                       "Loop de handelingen langs die jullie bij een rit uitvoeren. Druk je op een knop om de Porsche te ontgrendelen, laat je de sleutel in je jaszak of gebruik je een metalen blad? Beschrijf apart wat je doet om de motor te starten. Model en bouwjaar helpen ons te bepalen welke uitvoering je hebt. Voor een mechanisch onderdeel kan frezen nodig zijn. Voor een transponder, afstandsbediening of keyless sleutel kan daar programmering bij komen. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+                                                   ]
+                                },
+                                {
+                                    "id":  "een-porsche-reserve-voor-wie-de-auto-deelt",
+                                    "h2":  "Een Porsche-reserve voor wie de auto deelt",
+                                    "paragraphs":  [
+                                                       "Bekijk of beide bestuurders dezelfde functies nodig hebben. Tel vervolgens hoeveel sleutels de Porsche nu daadwerkelijk kunnen starten en hoeveel je erbij wilt. Met die aantallen kunnen we de stappen voor het bijmaken beoordelen. Geef bij de aanvraag het kenteken of VIN door, samen met de plek waar je de auto meestal overdraagt. De prijsopgave hangt af van de auto, het sleuteltype en de gewenste locatie. We kunnen binnen ons werkgebied naar de Porsche komen. Je kunt ook met de auto naar Kapelstraat 9c in Bussum komen. Voor het bijmaken controleren we de kentekencard en een geldig identiteitsbewijs. Vermeld bij een gedeelde, afgesloten parkeerplek ook waar de auto precies bereikbaar is."
+                                                   ]
+                                }
+                            ],
+               "models":  [
+                              {
+                                  "id":  "911",
+                                  "name":  "911",
+                                  "text":  "Geef bij een gedeelde 911 aan welke functies de tweede bestuurder nodig heeft. Vertel hoe die de auto na de rit vergrendelt."
+                              },
+                              {
+                                  "id":  "cayenne",
+                                  "name":  "Cayenne",
+                                  "text":  "Vraag je een Cayenne-reserve aan, beschrijf dan wat je doet als je met volle handen bij de auto aankomt. Vermeld of je de sleutel dan tevoorschijn haalt."
+                              },
+                              {
+                                  "id":  "macan",
+                                  "name":  "Macan",
+                                  "text":  "Noteer voor je Macan hoe je de motor start. Voeg het bouwjaar toe zodat we de sleuteluitvoering kunnen beoordelen."
+                              },
+                              {
+                                  "id":  "boxster",
+                                  "name":  "Boxster",
+                                  "text":  "Beschrijf voor een extra Boxster-sleutel welke functies je op de huidige sleutel gebruikt. Vermeld of je op de reserve ook knoppen wilt."
+                              }
+                          ],
+               "faq":  [
+                           {
+                               "q":  "Welke sleutel is het uitgangspunt bij een gedeelde 911?",
+                               "a":  "Beschrijf de werkende sleutel waarmee jullie gewoonlijk rijden en vermeld eventuele verschillen met andere sleutels."
+                           },
+                           {
+                               "q":  "Mijn Macan herkent de sleutel in mijn jaszak. Hoe geef ik dat door?",
+                               "a":  "Schrijf op of je die tijdens het instappen, starten of beide in je jaszak houdt."
+                           },
+                           {
+                               "q":  "Waar kan ik terecht met mijn Cayenne?",
+                               "a":  "Geef de standplaats door als je een bezoek binnen ons werkgebied wilt, of kies voor Bussum."
+                           }
+                       ],
+               "imageAlt":  "Autosleutel afgebeeld naast een auto zonder merklogo"
+           },
+    "en":  {
+               "seoTitle":  "Spare Porsche car key",
+               "metaDescription":  "Need a second key for a Porsche you share? Describe how each driver gets in and starts the car, then request a quote for making an extra key at your location.",
+               "h1":  "Spare Porsche car key",
+               "intro":  "If two people regularly drive your Porsche, a second key saves you from arranging a handover. Check how each driver uses the key before and after a trip.",
+               "sections":  [
+                                {
+                                    "id":  "put-the-second-driver-s-routine-on-the-request",
+                                    "h2":  "Put the second driver\u0027s routine on the request",
+                                    "paragraphs":  [
+                                                       "Think through the usual routine when someone else takes the car. Does that driver put a blade in a lock, press a button or carry the key in a pocket? Include the steps for getting in, starting and locking the Porsche again. The model and year put those details into context. A spare with a blade may need cutting, and the job may also involve programming a transponder, remote or keyless key, depending on the setup. We help with most models; send us the make, model and year for a quick check."
+                                                   ]
+                                },
+                                {
+                                    "id":  "arrange-a-spare-around-where-you-share-the-car",
+                                    "h2":  "Arrange a spare around where you share the car",
+                                    "paragraphs":  [
+                                                       "Count the Porsche keys in working order and write down how many you would like to add. If you already have two that work differently, say which one you use most. The working count helps us assess the procedure for an additional key. Include the Dutch number plate or VIN and the address where the Porsche will be available. The quote depends on the car, key type and location. You can book a visit within our service area or bring the car to Kapelstraat 9c in Bussum. Before making the spare, we check your Dutch vehicle registration certificate and valid ID. Bring the working key you described so it is available with the car."
+                                                   ]
+                                }
+                            ],
+               "models":  [
+                              {
+                                  "id":  "911",
+                                  "name":  "911",
+                                  "text":  "A spare 911 key can be set aside for the other driver. Tell us how that person normally locks the car and starts it."
+                              },
+                              {
+                                  "id":  "cayenne",
+                                  "name":  "Cayenne",
+                                  "text":  "When requesting a Cayenne spare, say what you do with the existing key as you approach the car. Include the model year in your enquiry."
+                              },
+                              {
+                                  "id":  "macan",
+                                  "name":  "Macan",
+                                  "text":  "For an additional Macan key, describe the starting routine from the driver\u0027s seat. Say if the current key stays in your pocket."
+                              },
+                              {
+                                  "id":  "boxster",
+                                  "name":  "Boxster",
+                                  "text":  "If you need a backup for a Boxster, say whether you use buttons on the current key. Describe the blade too if there is one."
+                              }
+                          ],
+               "faq":  [
+                           {
+                               "q":  "What if my two Macan keys work differently?",
+                               "a":  "Describe each one and tell us which functions you need on the extra key."
+                           },
+                           {
+                               "q":  "Does the second driver need to describe how they lock the 911?",
+                               "a":  "Include that detail if you want the duplicate to work in the same way."
+                           },
+                           {
+                               "q":  "Can I bring my Cayenne to Bussum for a spare?",
+                               "a":  "Select the Bussum address as the location when you request a quote for your Cayenne."
+                           }
+                       ],
+               "imageAlt":  "Car key pictured beside an unbranded car"
+           }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "amsterdam",
+  "nl": {
+    "seoTitle": "Autosleutel bijmaken voor je auto in Amsterdam",
+    "metaDescription": "Een reserve voor je auto in Amsterdam laten maken? Stuur de autogegevens en je parkeerlocatie, van de grachtengordel tot Noord, en vraag een prijsopgave aan.",
+    "h1": "Autosleutel bijmaken in Amsterdam",
+    "intro": "In Amsterdam staat de auto soms in een parkeergarage of een andere straat dan waar je woont. Spreek voor het bijmaken van een reservesleutel af op de plek waar de auto en de werkende sleutel beschikbaar zijn.",
+    "sections": [
+      {
+        "id": "grachtengordel-en-noord",
+        "h2": "Maak je parkeerlocatie concreet",
+        "paragraphs": [
+          "Aan een gracht kan de naam alleen nog veel ruimte laten om te zoeken. Geef het dichtstbijzijnde huisnummer door en omschrijf aan welke kant de auto staat of bij welke brug je parkeert. Staat je auto onder een gebouw, noem dan de garage, de voertuiginrit en waar je de auto op de verdieping vindt. Voor een bezoek in Amsterdam-Noord helpt het om de wijknaam en het parkeeradres samen door te geven. Beschrijf bij een afgesloten terrein wie de toegang regelt. Als je doorgaans op wisselende plekken parkeert, geef dan de uiteindelijke plek door zodra je die weet. Geef een vaknummer mee als dat er is."
+        ]
+      },
+      {
+        "id": "reserve-voor-gedeelde-auto",
+        "h2": "Laat de reserve aansluiten op jullie gebruik",
+        "paragraphs": [
+          "Een gedeelde auto kan tussen bestuurders wisselen zonder dat ze elkaar bij de parkeerplek zien. Met een tweede sleutel kan de volgende bestuurder de auto zelfstandig meenemen. Loop bij je werkende sleutel na welke handelingen je normaal doet. Gebruik je de knoppen voor de deuren, een metalen baard voor het contact of een keyless systeem? Bij het bijmaken kan een mechanisch deel geslepen of gefreesd worden. Voor het herkennen van een transponder, afstandsbediening of keyless sleutel kan programmeren nodig zijn. Zet bij je aanvraag welke functies je op het extra exemplaar wilt gebruiken en hoeveel bestuurders er een eigen sleutel nodig hebben."
+        ]
+      },
+      {
+        "id": "prijsopgave-met-parkeeradres",
+        "h2": "Geef meteen de auto- en sleutelgegevens mee",
+        "paragraphs": [
+          "Vermeld merk, model en bouwjaar, plus het kenteken of VIN. Voeg het sleuteltype toe en noteer afzonderlijk hoeveel exemplaren nu werken en hoeveel je wilt laten bijmaken. Schrijf op waar de auto tijdens de afspraak staat, ook als je thuisadres in een ander stadsdeel ligt. Auto, sleuteltype en locatie bepalen de prijs op aanvraag. Je kunt een afspraak bij de auto in Amsterdam aanvragen of naar ons adres aan de Kapelstraat 9c in Bussum komen. Zorg dat degene die bij de auto is het kentekenbewijs en een geldig identiteitsbewijs kan tonen. Die documenten controleren we voordat we de reservesleutel maken."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hoe omschrijf ik mijn parkeerplek langs een Amsterdamse gracht?",
+        "a": "Geef de grachtnaam met een nabijgelegen huisnummer. Voeg de waterkant of een herkenbare brug toe als de auto vanaf het adres moeilijk te zien is."
+      },
+      {
+        "q": "Kan ik afspreken bij de auto in Amsterdam-Noord als ik zelf in het centrum woon?",
+        "a": "Ja, gebruik het parkeeradres in Noord bij je aanvraag en zorg dat de werkende sleutel bij de auto beschikbaar is."
+      },
+      {
+        "q": "De auto staat in een garage bij de Zuidas. Welke gegevens zijn handig?",
+        "a": "Vermeld de straat van de inrit, de naam van de garage en de verdieping. Zet erbij waar je kunt afspreken als de ingang voor voetgangers ergens anders zit."
+      }
+    ],
+    "imageAlt": "Illustratie van een autosleutel naast een losse sleutelring"
+  },
+  "en": {
+    "seoTitle": "Spare car key for a shared car in Amsterdam",
+    "metaDescription": "Request a spare car key quote in Amsterdam. Tell us whether your car is on a canal street, in a Zuidas garage or elsewhere, and share your key details.",
+    "h1": "Spare car key in Amsterdam",
+    "intro": "If you leave your car in Amsterdam during the working week, you can request a spare at the place where it is parked. A garage in Zuidas calls for different directions than a spot along a canal, so use the entrance or nearby address you use to reach the car.",
+    "sections": [
+      {
+        "id": "locating-the-car",
+        "h2": "Give directions from street level",
+        "paragraphs": [
+          "For a car in a Zuidas office garage, start with the street of the ramp, then add the facility name and level. Note any instructions visitors need to reach your parking space. Along a canal, a nearby house number and the side of the water are often more practical than the canal name by itself. If you park across the IJ in Noord when you are at work, give the Noord address for that visit. Tell us if the spot you use depends on availability, so you can share the exact location once you have parked for the appointment. Mention the closest bridge if it makes the spot easier to identify."
+        ]
+      },
+      {
+        "id": "working-key-and-spare",
+        "h2": "Use your existing key to describe the spare",
+        "paragraphs": [
+          "Take the working key you normally carry and check how the car responds to it. Look for remote buttons and a fixed, folding or concealed metal blade. If you unlock the doors with the fob in your bag, mention that when you get in touch. Cutting shapes the blade where the spare needs one. Programming can be part of the job for a transponder, remote or keyless fob. If you're ordering an extra after buying a car with one key, say whether you want it to cover the same everyday functions as the key the previous owner gave you."
+        ]
+      },
+      {
+        "id": "amsterdam-visit-or-bussum",
+        "h2": "Choose where to have the key made",
+        "paragraphs": [
+          "You can request a visit at the parked car in Amsterdam or take the car to our address at Kapelstraat 9c in Bussum. To get a quote, share the car's make, model, year and registration number or VIN, plus a description of the key type. Tell us the number of working keys and the number of spares you want, and include the parking address. The car, type of key and location affect the quote. Make sure you have valid identification and the Dutch vehicle registration certificate, known as the kentekenbewijs, for the ownership check before we make a key."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I arrange the spare while the car is parked at my office in Zuidas?",
+        "a": "You can request a visit there. Include the vehicle entrance and any directions or access details a visitor would need to get down to the car."
+      },
+      {
+        "q": "My car is in Noord but I live on a canal in the centre. Where do we meet?",
+        "a": "Use the Noord address if the car and its working key can be there together. Let us know whether to meet you at the car or at the entrance to the parking area."
+      },
+      {
+        "q": "What should I give as the address when I normally park on different canal streets?",
+        "a": "Give the street and nearest house number once you know where the car will be. Add the side of the canal and a nearby crossing if that helps identify the spot."
+      }
+    ],
+    "imageAlt": "Drawing of a car key beside a separate key ring"
+  }
+}

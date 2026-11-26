@@ -14,7 +14,7 @@ const batches = []; for (let i = 0; i < todo.length; i += size) batches.push(tod
 console.log(`${todo.length} records, ${batches.length} batches`);
 const run = b => new Promise(res => {
   const list = b.map(r => JSON.stringify(r)).join('\n');
-  const prompt = `Lees docs/content-template.md en docs/bedrijfsgegevens.md. Schrijf voor elk van de volgende ${kind === 'places' ? 'werkgebied' : 'merken'}-records één bestand content/${kind}/{slug}.json volgens het template (NL + EN, geldige JSON). Elke pagina moet inhoudelijk uniek zijn; herhaal geen zinnen tussen records. Houd je strikt aan de VERBODEN-lijst. Records:\n${list}\nSchrijf alleen die bestanden, verander niets anders.`;
+  const prompt = `Lees docs/content-template.md en docs/bedrijfsgegevens.md. Schrijf voor elk van de volgende ${kind === 'places' ? 'werkgebied' : 'merken'}-records één bestand content/${kind}/{slug}.json volgens het template (NL + EN, geldige JSON). Elke pagina moet inhoudelijk uniek zijn; herhaal geen zinnen tussen records. Houd je strikt aan de VERBODEN-lijst. Onderwerp is sleutel BIJMAKEN (reserve/extra sleutel), niet sleutel kwijt. Records:\n${list}\nSchrijf alleen die bestanden, verander niets anders.`;
   const p = spawn('codex', ['exec', '--skip-git-repo-check', '--sandbox', 'workspace-write', '-'], { shell: true, stdio: ['pipe', 'ignore', 'ignore'] });
   p.stdin.end(prompt);
   p.on('close', code => { console.log('batch done', code, b.map(r => r.slug).join(','), b.map(r => ok(r.slug) ? 'ok' : 'FAIL').join(',')); res(); });

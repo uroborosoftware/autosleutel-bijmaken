@@ -1,0 +1,93 @@
+{
+  "slug": "rotterdam",
+  "nl": {
+    "seoTitle": "Autosleutel bijmaken voor je auto in Rotterdam",
+    "metaDescription": "Een extra sleutel voor je auto of bedrijfswagen in Rotterdam? Laat hem bij de auto maken, ook op de Spaanse Polder. Stuur je gegevens voor een prijsopgave.",
+    "h1": "Autosleutel bijmaken in Rotterdam",
+    "intro": "Staat je bedrijfswagen tussen ritten door op de Spaanse Polder, of deel je een auto die in Rotterdam-Zuid geparkeerd staat? Laat een extra sleutel maken op de locatie waar je het voertuig en de huidige sleutel bij elkaar hebt.",
+    "sections": [
+      {
+        "id": "bedrijfswagen-delen",
+        "h2": "Een extra sleutel voor wisselende chauffeurs",
+        "paragraphs": [
+          "Op de Spaanse Polder kan dezelfde bedrijfswagen op verschillende momenten door verschillende chauffeurs worden gebruikt. Als er maar één sleutel in omloop is, moet je bij iedere wissel afspreken wie hem achterlaat en waar. Bepaal vooraf hoeveel extra sleutels bij jullie gebruik passen en welke sleutel bij welk voertuig hoort. Geef bij meerdere voertuigen per kenteken door hoeveel werkende sleutels er zijn. Zo is in de aanvraag duidelijk voor welke bedrijfswagen je een extra exemplaar wilt en kun je per voertuig ook aangeven welk soort sleutel de chauffeur nu gebruikt.",
+          "Gaat een wagen kort na een chauffeurswissel weer op pad, spreek dan met de planner af wanneer de bus op het terrein staat. Zorg dat de chauffeur de werkende sleutel op dat moment bij het voertuig kan afgeven."
+        ]
+      },
+      {
+        "id": "terrein-of-garage",
+        "h2": "Maak de parkeerplek vindbaar vanaf de straat",
+        "paragraphs": [
+          "Geef op een bedrijventerrein naast het adres ook aan bij welke loods of ingang de wagen staat. Parkeert de chauffeur de auto op een afgesloten terrein, bespreek dan vooraf hoe we bij de parkeerplek kunnen komen en wie ons daar ontmoet. Bij een garage rond de Kop van Zuid is een naam op straatniveau alleen het begin. Vermeld ook het niveau en het vak zodra die bekend zijn. Staat het voertuig in een rij met vergelijkbare wagens, gebruik dan het kenteken om aan te geven om welke auto of bus het gaat."
+        ]
+      },
+      {
+        "id": "sleutel-per-voertuig",
+        "h2": "Omschrijf de sleutel per auto of bus",
+        "paragraphs": [
+          "Stuur bij een aanvraag het merk, model en bouwjaar van ieder voertuig, met het kenteken of VIN en de Rotterdamse parkeerlocatie. Vermeld of je een afstandsbediening, een keyless sleutel of een sleutel met een vaste of uitklapbare baard gebruikt. Afhankelijk van de uitvoering kan het bijmaken bestaan uit frezen en programmeren. De prijsopgave hangt af van het voertuig, het sleuteltype en de locatie. Spreek binnen het bedrijf af wie bij de wagen aanwezig is met de werkende sleutel, het kentekenbewijs en een geldig identiteitsbewijs, zodat de eigendomscontrole vóór het maken kan plaatsvinden."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kunnen jullie bij onze loods op de Spaanse Polder een extra sleutel maken?",
+        "a": "We komen naar de locatie van de wagen. Zet het loodsnummer en de toegang tot het terrein bij het adres in je aanvraag."
+      },
+      {
+        "q": "Kan ik voor meerdere bedrijfswagens op hetzelfde terrein in Rotterdam een aanvraag doen?",
+        "a": "Zet per kenteken de voertuiggegevens, het sleuteltype en het gewenste aantal extra sleutels in je bericht."
+      },
+      {
+        "q": "Hoe geef ik een plek in een garage op de Kop van Zuid door?",
+        "a": "Stuur de naam van de garage en voeg de parkeerlaag en het vaknummer toe zodra je ze hebt."
+      }
+    ],
+    "imageAlt": "Illustratie van een autosleutel met drie knoppen"
+  },
+  "en": {
+    "seoTitle": "Spare car and van keys in Rotterdam",
+    "metaDescription": "Need a spare van key in Rotterdam? Arrange a visit where the vehicle is parked, including at your depot in the Spaanse Polder. Request a quote for your van.",
+    "h1": "Spare car key in Rotterdam",
+    "intro": "A spare van key can simplify shift changes when several drivers collect vehicles from a depot in Rotterdam’s Spaanse Polder. For a shared car kept on the Kop van Zuid, you can arrange the same service at the vehicle.",
+    "sections": [
+      {
+        "id": "keys-for-a-depot",
+        "h2": "Work out which drivers need a key",
+        "paragraphs": [
+          "If drivers take turns with a van at your Rotterdam depot, check how they pick up and hand back the current key. You might want a spare kept at the depot or an extra key for someone who regularly starts a shift when the other driver is away. If the request covers several vans, put each vehicle on its own line with its registration number. List the number of working keys and the number you want made for each vehicle. That gives the person booking the visit a list to match against the vehicles on site.",
+          "Before booking, check the dispatch schedule for each van on your list. If vehicles return to the same depot at different times, say which ones you can have on site together."
+        ]
+      },
+      {
+        "id": "rotterdam-access",
+        "h2": "Tell us how to reach the vehicle",
+        "paragraphs": [
+          "Industrial units in the Spaanse Polder can share access from the same street. Include the unit identifier if one is displayed and describe the gate you use to reach the vans. For a private yard, arrange for someone who can let us in and meet us by the vehicle. A garage on the Kop van Zuid calls for different details. Send the garage name and floor, then add the bay number or nearby column marking when the car is parked. If the car changes location, update the address before the appointment."
+        ]
+      },
+      {
+        "id": "vehicle-key-specification",
+        "h2": "Describe the key and confirm who will meet us",
+        "paragraphs": [
+          "When asking for a quote, add the make, model and year of each vehicle, its registration number or VIN, and the address where it will be parked. Describe whether the working key has a blade, remote buttons or keyless operation. The car or van, key type and location determine the quote. Making the extra key may involve cutting a blade and programming the electronics. If you manage the booking for someone else, coordinate who will have the working key, the Dutch vehicle registration certificate and valid ID ready for the ownership check before work begins."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can you visit a van behind a shared gate in the Spaanse Polder?",
+        "a": "We can come to the van’s location. When arranging the visit, describe the gate and say who can meet us there."
+      },
+      {
+        "q": "How should I list several vans at one Rotterdam depot?",
+        "a": "Group the working and requested keys by vehicle registration so it is clear which van each spare is for."
+      },
+      {
+        "q": "What if my shared car is below street level on the Kop van Zuid?",
+        "a": "Provide the garage name and tell us how to identify your level and parking bay from inside the garage."
+      }
+    ],
+    "imageAlt": "Illustration of a three-button car remote"
+  }
+}

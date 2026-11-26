@@ -1,0 +1,123 @@
+{
+  "slug": "mini",
+  "nl": {
+    "seoTitle": "MINI sleutel bijmaken",
+    "h1": "MINI sleutel bijmaken",
+    "metaDescription": "Wil je een reservesleutel voor je MINI omdat je de dagelijkse sleutel veel gebruikt? Geef het model en de sleutelfuncties door en vraag een prijsopgave aan.",
+    "intro": "Gebruik je voor de MINI steeds dezelfde sleutel en wil je een reserve achter de hand houden? Geef bij de aanvraag aan welke functies je huidige sleutel nog heeft en welke je op het extra exemplaar wilt.",
+    "sections": [
+      {
+        "id": "een-reserve-naast-je-dagelijkse-mini-sleutel",
+        "h2": "Een reserve naast je dagelijkse MINI-sleutel",
+        "paragraphs": [
+          "Kijk naar de sleutel die je elke dag meeneemt. Als een knop alleen werkt wanneer je harder drukt, meld dat dan en beschrijf hoe je de auto normaal ontgrendelt. Geef ook aan of je een metalen blad gebruikt, de sleutel ergens in de auto plaatst of kunt starten met de sleutel op zak. Heb je nog een ouder exemplaar dat gedeeltelijk werkt, beschrijf dan beide sleutels. Het bouwjaar en de uitvoering van de MINI helpen bij de beoordeling. Een reserve kan afhankelijk van het sleuteltype slijpwerk aan het blad en programmeerwerk voor de transponder, afstandsbediening of keyless bediening omvatten."
+        ]
+      },
+      {
+        "id": "het-juiste-model-en-de-locatie-doorgeven",
+        "h2": "Het juiste model en de locatie doorgeven",
+        "paragraphs": [
+          "Neem de modelnaam van je MINI over uit de voertuiggegevens en vermeld het bouwjaar. Gebruik het kenteken of VIN om de aanvraag aan de auto te koppelen. Tel hoeveel sleutels er bij de auto werken en geef door hoeveel extra sleutels je wilt bewaren. Als je een sleutel hebt waarvan alleen de startfunctie werkt, vermeld dat apart. Voor de prijsopgave kijken we naar de auto, het type sleutel en de locatie. Geef aan waar je MINI staat als je een afspraak in ons werkgebied wilt, of vermeld dat je met de auto naar Bussum komt. Leg de kentekencard en een geldig identiteitsbewijs klaar voor de controle vooraf.",
+          "Voor de meeste MINI-modellen helpen we met bijmaken. Stuur merk, model en bouwjaar mee om jouw MINI te laten controleren."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "mini-hatch",
+        "name": "MINI Hatch",
+        "text": "Rijd je met een MINI Hatch, vermeld dan of je een drie- of vijfdeursuitvoering hebt. Beschrijf daarnaast wat je doet om de motor te starten."
+      },
+      {
+        "id": "mini-cabrio",
+        "name": "MINI Cabrio",
+        "text": "Gebruik je de sleutel van de MINI Cabrio anders dan de knoppen in de auto? Zet in je aanvraag welke handelingen je op de reserve wilt kunnen uitvoeren."
+      },
+      {
+        "id": "mini-clubman",
+        "name": "MINI Clubman",
+        "text": "Geef voor je Clubman aan hoe je de achterdeuren ontgrendelt. Meld het als je daarbij een aparte knop op de sleutel gebruikt."
+      },
+      {
+        "id": "mini-countryman",
+        "name": "MINI Countryman",
+        "text": "Als je een Countryman met meerdere bestuurders deelt, controleer dan hoeveel sleutels nog alle gebruikelijke handelingen uitvoeren. Geef door hoeveel extra exemplaren jullie nodig hebben."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wat meld ik als een knop van mijn MINI-sleutel soms hapert?",
+        "a": "Beschrijf welke knop hapert en welke functies je van de reserve verwacht. Vermeld ook of de sleutel de MINI nog start."
+      },
+      {
+        "q": "Is Cooper genoeg als modelnaam op mijn aanvraag?",
+        "a": "Voeg toe welke MINI je rijdt, bijvoorbeeld een Hatch of Cabrio, en stuur ook het bouwjaar en kenteken of VIN."
+      },
+      {
+        "q": "Kan ik mijn deels werkende MINI-sleutel meetellen?",
+        "a": "Vermeld die sleutel apart en geef aan of je ermee kunt starten, ontgrendelen of beide. Zo is duidelijk welke exemplaren volledig werken."
+      }
+    ],
+    "imageAlt": "Illustratie van een reservesleutel bij een auto zonder logo"
+  },
+  "en": {
+    "seoTitle": "Spare MINI car key",
+    "h1": "Spare MINI car key",
+    "metaDescription": "Need another key for the MINI you drive every day? Share the model and year, describe how the current key works and request a quote for a spare.",
+    "intro": "If the MINI key you take everywhere is showing signs of wear, it may be a good time to arrange a spare. Make a note of the features you need for everyday driving.",
+    "sections": [
+      {
+        "id": "take-stock-of-the-mini-keys-you-use",
+        "h2": "Take stock of the MINI keys you use",
+        "paragraphs": [
+          "Gather the keys you have and note what each one still does. One may start the engine even if a remote button is unreliable. Describe that behaviour when you contact us, along with how you normally unlock and start your MINI. If the key has a blade, say when you use it. If you insert the whole key into a slot, or keep it with you when starting, include that detail too. The model and year guide the assessment of what needs to be cut or programmed. Depending on the key, the work may involve a blade, a transponder, a remote or a keyless function."
+        ]
+      },
+      {
+        "id": "use-the-full-model-description-for-the-quote",
+        "h2": "Use the full model description for the quote",
+        "paragraphs": [
+          "Check the car documents for the MINI model name and year. Add the registration number or VIN and mention the body style if it helps describe which car you have. Give the number of working keys, note any with limited functions, and say how many extras you need. The quote takes account of the vehicle, the key type and the location. Tell us where the MINI is parked if you want us to come out within our service area, or say that you plan to bring it to Bussum. We check the Dutch vehicle registration certificate and valid identification before making a spare.",
+          "We can help with a spare for most MINI models. Provide the make, model and year so we can assess your request."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "mini-hatch",
+        "name": "MINI Hatch",
+        "text": "For a Hatch spare, include whether you drive the three-door or five-door version. Tell us if the daily key has a blade and when you use it."
+      },
+      {
+        "id": "mini-cabrio",
+        "name": "MINI Cabrio",
+        "text": "Think through which key functions you use when taking your Cabrio out. Include them when you ask about a second key."
+      },
+      {
+        "id": "mini-clubman",
+        "name": "MINI Clubman",
+        "text": "Tell us how you use the current Clubman key to get to the luggage area. If the rear doors have a dedicated button on your key, include that detail."
+      },
+      {
+        "id": "mini-countryman",
+        "name": "MINI Countryman",
+        "text": "For a spare Countryman key, mention if one driver uses a feature that the other drivers rarely need. Say which features you want the spare to have."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I ask for a MINI spare if the current remote only works intermittently?",
+        "a": "Tell us which buttons are intermittent and whether the key still starts the car. We can use that information to assess the spare you need."
+      },
+      {
+        "q": "What should I enter for my MINI if I usually call it a Cooper?",
+        "a": "Give the full model and body style, along with the year and registration number or VIN, to identify the car in the request."
+      },
+      {
+        "q": "How should I describe a MINI key that still starts the car but only partly works?",
+        "a": "Mention it separately from any fully working keys and specify what you can still do with it."
+      }
+    ],
+    "imageAlt": "Spare key pictured next to a generic car without a badge"
+  }
+}

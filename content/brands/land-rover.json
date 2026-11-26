@@ -1,0 +1,135 @@
+{
+  "slug": "land-rover",
+  "nl": {
+    "seoTitle": "Land Rover sleutel bijmaken | Vraag een prijsopgave aan",
+    "metaDescription": "Een extra Land Rover-sleutel voor onderweg? Geef het model, bouwjaar en de manier van ontgrendelen door en vraag een prijsopgave aan voor jouw auto.",
+    "h1": "Land Rover sleutel bijmaken",
+    "intro": "Neem je je Land Rover mee voor een vakantie met twee bestuurders? Met een apart opgeborgen reservesleutel kan de tweede bestuurder de auto ook gebruiken als jullie onderweg verschillende plannen hebben.",
+    "sections": [
+      {
+        "id": "sleuteltype",
+        "h2": "Welke bediening wil je meenemen op reis?",
+        "paragraphs": [
+          "Bedenk voor je vertrek wie de Land Rover gebruikt en welke functies beide bestuurders nodig hebben. Misschien druk je bij het instappen op een knop van de afstandsbediening, of houd je de sleutel gewoon bij je. Geef ook aan hoe je de auto start. Model, bouwjaar en uitvoering helpen bij het bepalen van het sleuteltype, ook als de behuizing op die van een andere Land Rover lijkt.",
+          "Afhankelijk van je uitvoering kan het maken van een reserve bestaan uit het slijpen van een sleutelblad en het programmeren van de transponder, afstandsbediening of keyless functies. Heeft je sleutel een verborgen metalen blad, vermeld dat dan bij de aanvraag. Tel hoeveel van de bestaande sleutels de auto nog starten en omschrijf welke wel of geen afstandsbediening hebben. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+        ]
+      },
+      {
+        "id": "prijsopgave",
+        "h2": "Laat de prijs afstemmen op de auto en de locatie",
+        "paragraphs": [
+          "Stuur het kenteken of VIN en geef door welk type sleutel je gebruikt en hoeveel extra sleutels je nodig hebt. Zet erbij waar de Land Rover staat. De prijs is op aanvraag en hangt af van de auto, het type sleutel en de locatie waar de sleutel wordt gemaakt.",
+          "Staat de auto in ons werkgebied, dan kun je een bezoek op die locatie aanvragen. Je kunt ook langskomen in Bussum. Vóór het bijmaken controleren we je kentekencard en een geldig identiteitsbewijs."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "defender",
+        "name": "Defender",
+        "text": "Vermeld bij een extra Defender-sleutel of je nu een metalen blad bij het starten gebruikt. Bij uitvoeringen met andere bediening kun je beschrijven wat je doet om de auto te starten."
+      },
+      {
+        "id": "discovery",
+        "name": "Discovery",
+        "text": "Geef bij je aanvraag voor een Discovery aan of je de huidige sleutel ook gebruikt om de achterklep te bedienen. Vermeld welke functies je op het extra exemplaar wilt gebruiken."
+      },
+      {
+        "id": "discovery-sport",
+        "name": "Discovery Sport",
+        "text": "Vraag je een tweede Discovery Sport-sleutel aan voor een reisgenoot, zeg dan of je de huidige sleutel bij het instappen uit je tas haalt. Stuur ook het bouwjaar van de auto mee."
+      },
+      {
+        "id": "range-rover-evoque",
+        "name": "Range Rover Evoque",
+        "text": "Beschrijf voor een reserve bij je Range Rover Evoque hoe het ontgrendelen bij het portier werkt. Geef aan of daarbij een knop op de sleutel nodig is."
+      },
+      {
+        "id": "freelander",
+        "name": "Freelander",
+        "text": "Heb je voor je Freelander een werkende sleutel en wil je een exemplaar apart bewaren? Meld of de sleutel die je gebruikt een vast of uitklapbaar blad heeft."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik voor mijn Land Rover zowel het sleutelblad als de afstandsbediening laten bijmaken?",
+        "a": "Geef aan welke onderdelen je gebruikt en stuur de gegevens van de auto. Per uitvoering beoordelen we welk slijp- en programmeerwerk nodig is."
+      },
+      {
+        "q": "Wat moet ik bij een keyless Land Rover-sleutel beschrijven?",
+        "a": "Vertel of de auto ontgrendelt terwijl de sleutel in je zak blijft en hoe je de motor start. Vermeld ook of er een metalen blad in de behuizing zit."
+      },
+      {
+        "q": "Hoe vraag ik twee extra sleutels voor mijn Land Rover aan?",
+        "a": "Geef het gewenste aantal door, samen met hoeveel sleutels je nu kunt gebruiken. Beschrijf welke functies je op beide extra sleutels wilt."
+      }
+    ],
+    "imageAlt": "Illustratie van een autosleutel met knoppen naast een auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Spare Land Rover car key | Request a quote",
+    "metaDescription": "Request a quote for a spare Land Rover key before your trip. Share the model, year, current key features and the location where you keep the vehicle.",
+    "h1": "Spare Land Rover car key",
+    "intro": "Planning to share the driving on a trip in your Land Rover? Decide what the other driver needs from a spare key, from locking the car at a stop to starting it without taking the fob out of a bag.",
+    "sections": [
+      {
+        "id": "key-type",
+        "h2": "Check the fob and blade before you pack",
+        "paragraphs": [
+          "On a shared trip, both drivers may need to lock and start the Land Rover independently. Check whether your current key has a blade and whether you need to press a button on the fob to unlock the doors. If your car senses the key nearby, tell us what happens when you reach for the handle and what you do to start the engine. The model and year help identify which setup your car uses.",
+          "A spare may require blade cutting and programming, depending on whether your Land Rover uses a transponder, remote buttons or keyless operation. Include how many usable keys you have and describe any differences between them. If a key only works for certain functions, say which ones you can still use. We help with most models; send us the make, model and year for a quick check."
+        ]
+      },
+      {
+        "id": "quote",
+        "h2": "Arrange the spare at a location that suits your plans",
+        "paragraphs": [
+          "When you ask for a quote, include the plate number or VIN, key type and the number of extras you need. Specify where you would like the vehicle to be when the key is made. The quote depends on the car, key type and location.",
+          "You can bring your Land Rover to Bussum or request an appointment at the vehicle within our service area. Before we make the spare, we check your Dutch vehicle registration certificate and valid ID to verify ownership."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "defender",
+        "name": "Defender",
+        "text": "For a spare Defender key, mention whether you normally turn a blade or use a start button. This gives us a starting point alongside your vehicle details."
+      },
+      {
+        "id": "discovery",
+        "name": "Discovery",
+        "text": "If several people use your Discovery to carry luggage, tell us how you normally release the tailgate. Mention whether you need that function on the additional key."
+      },
+      {
+        "id": "discovery-sport",
+        "name": "Discovery Sport",
+        "text": "Write down how many keys can currently start the Discovery Sport before you request an extra. Include how the doors open with the working key."
+      },
+      {
+        "id": "range-rover-evoque",
+        "name": "Range Rover Evoque",
+        "text": "When asking about an Evoque spare, tell us whether you can enter the car with the fob in your bag. Include the model year so we can check the setup."
+      },
+      {
+        "id": "freelander",
+        "name": "Freelander",
+        "text": "For an additional Freelander key, describe the blade and any buttons on the one you carry. Say whether you want to keep the original for daily use or store it as the spare."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should I mention the metal insert inside my Land Rover fob?",
+        "a": "Yes, include it when describing your current setup. Indicate if you normally leave the insert in the fob when unlocking and starting the car."
+      },
+      {
+        "q": "Can I ask for a Land Rover spare with remote locking for my travelling companion?",
+        "a": "List remote locking among the functions you want on the spare. The vehicle details help us assess which key type and programming are relevant."
+      },
+      {
+        "q": "What if one of my Land Rover keys starts the engine but its buttons do not work?",
+        "a": "List that key separately in your enquiry and explain what happens at the locks and ignition. We can then assess the requested spare with a clearer picture of the existing keys."
+      }
+    ],
+    "imageAlt": "Illustration of a remote key alongside a car without a badge"
+  }
+}

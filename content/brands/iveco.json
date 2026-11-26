@@ -1,0 +1,121 @@
+{
+  "slug": "iveco",
+  "nl": {
+    "seoTitle": "Iveco sleutel bijmaken voor je wagenpark",
+    "metaDescription": "Laat een extra Iveco-sleutel maken voor een vaste chauffeur of als reserve voor het wagenpark. Stuur de voertuiggegevens en vraag een prijsopgave aan.",
+    "h1": "Iveco sleutel bijmaken",
+    "intro": "Als een Iveco vrijwel dagelijks op pad is, biedt een geplande onderhoudsstop een praktisch moment om een extra sleutel te regelen. Bepaal vooraf of die sleutel naar een chauffeur gaat of bij de wagenparkbeheerder blijft.",
+    "sections": [
+      {
+        "id": "plan-rond-de-inzet-van-de-iveco",
+        "h2": "Plan rond de inzet van de Iveco",
+        "paragraphs": [
+          "Kijk wanneer je Iveco toch op de werf of in de werkplaats staat. Zo kun je voor de aanvraag een locatie doorgeven waar de wagen en een werkende sleutel samen beschikbaar zijn. Heeft het wagenpark meerdere Iveco's, maak dan per voertuig een regel met model, bouwjaar en kenteken of VIN. Zet erbij hoeveel sleutels nog werken en hoeveel nieuwe exemplaren je nodig hebt. Dat is bijvoorbeeld handig als één Daily alleen een reserve voor de planning nodig heeft en een andere wagen een tweede chauffeursset krijgt. Neem in de aanvraag ook op wie het voertuig op de gekozen plek kan aanwijzen."
+        ]
+      },
+      {
+        "id": "welke-sleutel-moet-erbij-komen",
+        "h2": "Welke sleutel moet erbij komen?",
+        "paragraphs": [
+          "Vertel of de chauffeur een mechanisch sleutelblad gebruikt, de wagen met een druk op de afstandsbediening ontgrendelt of met een keyless sleutel rijdt. Model en bouwjaar helpen om de uitvoering te beoordelen. Afhankelijk van die uitvoering kan het bijmaken bestaan uit het frezen van een sleutelblad en het programmeren van een transponder, afstandsbediening of keyless functie. Voor de meeste Iveco-modellen kunnen we met merk, model en bouwjaar een eerste check doen. Noem bij de prijsaanvraag de plek waar je de wagen wilt aanbieden of vermeld dat je naar Bussum kunt komen. De prijs volgt op aanvraag en hangt af van het voertuig, de sleutel en de locatie."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "daily",
+        "name": "Daily",
+        "text": "Een extra Daily-sleutel kan handig zijn wanneer de bestelwagen aan een andere chauffeur wordt toegewezen. Meld of je bij de bestaande sleutel een uitklapbaar sleutelblad gebruikt."
+      },
+      {
+        "id": "eurocargo",
+        "name": "Eurocargo",
+        "text": "Wil je een Eurocargo-reserve aan de planning toewijzen? Noteer naast het VIN ook hoeveel exemplaren op dit moment in omloop zijn en daadwerkelijk werken."
+      },
+      {
+        "id": "stralis",
+        "name": "Stralis",
+        "text": "Gebruik het bouwjaar en de modelaanduiding bij je aanvraag voor een Stralis-sleutel. Geef aan op welke plek de trekker voor de afspraak beschikbaar is."
+      },
+      {
+        "id": "s-way",
+        "name": "S-Way",
+        "text": "Beschrijf voor een tweede S-Way-sleutel de handelingen waarmee de chauffeur nu ontgrendelt en start. Dat helpt om de aanvraag op de uitvoering af te stemmen."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een extra Iveco-sleutel regelen tijdens geplande stilstand?",
+        "a": "Geef de beschikbare locatie door en vermeld wanneer de Iveco daar ingepland staat. Zorg dat er op die plek een werkende sleutel beschikbaar is."
+      },
+      {
+        "q": "Onze Iveco Daily's lijken op elkaar. Hoe geef ik ze apart op?",
+        "a": "Voorzie elke regel in je aanvraag van een eigen kenteken of VIN en vermeld de gewenste reserves per voertuig."
+      },
+      {
+        "q": "Welke documenten zijn nodig als de Iveco bij de werkplaats staat?",
+        "a": "Zorg dat de kentekencard van de wagen en een geldig identiteitsbewijs vóór het bijmaken getoond kunnen worden."
+      }
+    ],
+    "imageAlt": "Getekende sleutel naast een merkloze bestelwagen"
+  },
+  "en": {
+    "seoTitle": "Spare Iveco car key for your fleet",
+    "metaDescription": "Need a spare key for an Iveco van or truck? Send the vehicle details, working key count and planned location to request a quote for your fleet.",
+    "h1": "Spare Iveco car key",
+    "intro": "Use an existing maintenance window or a planned return to base to arrange the spare for your Iveco. Decide how many extra keys are needed for each vehicle before you request a quote.",
+    "sections": [
+      {
+        "id": "list-each-iveco-separately",
+        "h2": "List each Iveco separately",
+        "paragraphs": [
+          "Fleet vehicles may share a model name while having different keys or equipment. Identify every Iveco by its registration number or VIN and add its model and year. Then record how many working keys are available for each vehicle and how many spares you want. Those two counts tell us which keys can be used as a starting point and the number of extras to quote for. If a Daily needs a key for a newly assigned driver and a Eurocargo only needs a spare for dispatch, put those details on the correct lines. Add the address where each vehicle will be available."
+        ]
+      },
+      {
+        "id": "specify-how-drivers-use-the-existing-key",
+        "h2": "Specify how drivers use the existing key",
+        "paragraphs": [
+          "Ask the driver to describe both entry and ignition. A metal blade can be cut for the spare where the vehicle uses one, and a transponder, remote or keyless system may need programming. Include any remote functions the fleet expects drivers to use so the enquiry reflects the vehicle's setup. The make, model and year allow us to check the request for most Iveco models. If the vehicle is due back at a workshop, include the bay or entrance when arranging the location. Bringing the Iveco to Bussum is also an option. The quote depends on the vehicle, key type and where you present the vehicle."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "daily",
+        "name": "Daily",
+        "text": "For a Daily that rotates among drivers, say who holds the current working key. Include the number of additional copies the fleet needs."
+      },
+      {
+        "id": "eurocargo",
+        "name": "Eurocargo",
+        "text": "Tell us whether the Eurocargo will be at its depot or at a maintenance site. Give the year with the full vehicle designation when asking about a spare."
+      },
+      {
+        "id": "stralis",
+        "name": "Stralis",
+        "text": "Requesting a key for a Stralis that spends much of the week on the road? Give the address where the tractor unit will be available."
+      },
+      {
+        "id": "s-way",
+        "name": "S-Way",
+        "text": "For an extra S-Way key, note which functions the driver uses on the existing one. Add the VIN to identify the vehicle in the quote request."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What if the Daily moves to a different bay before the appointment?",
+        "a": "Provide the site address and the updated bay or entrance details for that particular van."
+      },
+      {
+        "q": "Several Iveco drivers already have keys. Which ones should we count?",
+        "a": "Count the working keys for each vehicle separately, including those held by staff who are off shift."
+      },
+      {
+        "q": "Which documents should dispatch have available for a fleet appointment?",
+        "a": "Make arrangements to present the Dutch vehicle registration certificate for the Iveco and a valid identity document before the spare is made."
+      }
+    ],
+    "imageAlt": "Illustrated key beside a van with no badge"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "alfa-romeo",
+  "nl": {
+    "seoTitle": "Alfa Romeo sleutel bijmaken voor een tweede bestuurder",
+    "metaDescription": "Wil je een extra sleutel voor je Alfa Romeo? Geef model, bouwjaar en sleuteltype door en vraag een prijsopgave aan voor een reserve die je kunt delen.",
+    "h1": "Alfa Romeo sleutel bijmaken",
+    "intro": "Rijden jij en je partner om beurten in dezelfde Alfa Romeo? Met een eigen sleutel hoeft de volgende bestuurder niet te wachten tot de vorige thuiskomt.",
+    "sections": [
+      {
+        "id": "een-eigen-sleutel-voor-iedere-bestuurder",
+        "h2": "Een eigen sleutel voor iedere bestuurder",
+        "paragraphs": [
+          "Bedenk eerst hoe jullie de Alfa Romeo gebruiken. Als beide bestuurders de auto op verschillende momenten meenemen, is het handig om bij de aanvraag te vertellen welke functies jullie allebei gebruiken. Denk aan de knoppen voor de centrale vergrendeling of het openen van de portieren met de sleutel op zak. Kijk naar de werkende sleutel en beschrijf wat je ermee doet tijdens een gewone rit. Gaat er een metalen blad uit de behuizing, of gebruik je vooral de knoppen? Vermeld ook hoeveel werkende sleutels jullie nu hebben en hoeveel extra exemplaren je wilt. Bij een Alfa Romeo bepaalt de combinatie van model, bouwjaar en sleuteltype welke uitvoering we beoordelen."
+        ]
+      },
+      {
+        "id": "van-aanvraag-tot-eigendomscontrole",
+        "h2": "Van aanvraag tot eigendomscontrole",
+        "paragraphs": [
+          "De prijs is op aanvraag. Voor je Alfa Romeo bekijken we welke werkzaamheden nodig zijn, zoals het frezen van een sleutelblad en het programmeren van een transponder of afstandsbediening. De uitvoering van de auto, de sleutel en de locatie tellen mee voor de prijsopgave. Geef naast model en bouwjaar het kenteken of VIN door en vertel waar de Alfa Romeo staat. Je kunt naar Kapelstraat 9c in Bussum komen of de auto op een locatie binnen ons werkgebied laten staan. Houd de kentekencard en een geldig identiteitsbewijs bij de hand. Die controleren we voordat we een extra sleutel maken."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "giulia",
+        "name": "Giulia",
+        "text": "Heb je een Giulia die je op werkdagen met iemand deelt? Beschrijf hoe je de portieren normaal ontgrendelt en doorloop die functies bij de aanvraag."
+      },
+      {
+        "id": "stelvio",
+        "name": "Stelvio",
+        "text": "Wil je voor je Stelvio een tweede sleutel voor gezinsritten? Vermeld of je de huidige sleutel tijdens het instappen in je zak houdt."
+      },
+      {
+        "id": "giulietta",
+        "name": "Giulietta",
+        "text": "Wil je een reservesleutel voor je Giulietta? Geef door of je huidige sleutel een uitklapbaar blad heeft en welke knoppen erop zitten."
+      },
+      {
+        "id": "mito",
+        "name": "MiTo",
+        "text": "Rijd je in een MiTo die bij aankoop met één sleutel kwam? Vermeld het bouwjaar en geef aan of je met het sleutelblad ook de auto start."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kunnen we voor onze Giulia allebei een eigen sleutel aanvragen?",
+        "a": "Geef aan hoeveel sleutels nu werken en hoeveel extra sleutels je voor de Giulia wilt laten maken. We bekijken de mogelijkheden voor jullie uitvoering."
+      },
+      {
+        "q": "Welke knopfuncties geef ik door voor mijn Stelvio?",
+        "a": "Beschrijf welke knoppen je geregeld gebruikt en vertel of de auto ook ontgrendelt met de sleutel in je zak."
+      },
+      {
+        "q": "Kan ik mijn Giulietta met de werkende sleutel meenemen naar Bussum?",
+        "a": "Je kunt met de auto naar ons adres in Bussum komen. Geef bij je aanvraag aan dat je daarheen wilt rijden."
+      }
+    ],
+    "imageAlt": "Autosleutel met uitklapbaar blad naast een auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "A spare Alfa Romeo key for shared driving",
+    "metaDescription": "Need a spare key for your Alfa Romeo in the Netherlands? Request a quote with the model, year and details of the key your household uses to drive the car.",
+    "h1": "Spare Alfa Romeo car key",
+    "intro": "If two people drive your Alfa Romeo, one working key can turn every trip into a handover. A second key is worth considering when you make separate plans and both need access to the car.",
+    "sections": [
+      {
+        "id": "tell-us-how-you-use-the-key",
+        "h2": "Tell us how you use the key",
+        "paragraphs": [
+          "Start with the key that already works in your Alfa Romeo. Tell us what you do when you unlock the driver’s door and start the engine. You might unfold a blade, press a button on the remote, or leave the key in a pocket when you get in. Those details help us identify which functions matter to the second driver. An Alfa Romeo model name, such as Giulia or Giulietta, is a useful starting point. The model year and key type help us assess the work involved. Include the number of keys that currently work and how many spares you want so we can assess the request for your particular car."
+        ]
+      },
+      {
+        "id": "choose-where-to-have-the-spare-made",
+        "h2": "Choose where to have the spare made",
+        "paragraphs": [
+          "Ask for a quote with the vehicle registration number or VIN, the model and year, and the car’s location. An extra Alfa Romeo key can involve cutting a blade or programming a transponder, remote or smart key. The vehicle, key type and location all affect what we quote. You can bring the car to Kapelstraat 9c in Bussum, or request a visit to the vehicle within our service area. Before making the key we check your Dutch vehicle registration certificate, known as the kentekenbewijs, and a valid ID. Have both ready whichever location you choose."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "giulia",
+        "name": "Giulia",
+        "text": "A spare Giulia key can make it easier to take turns with the car. Mention whether you use a button or keep the key in your pocket when you get in."
+      },
+      {
+        "id": "stelvio",
+        "name": "Stelvio",
+        "text": "For a second Stelvio key, describe the remote as well as how you start the engine. Tell us how many working keys you have now."
+      },
+      {
+        "id": "giulietta",
+        "name": "Giulietta",
+        "text": "If you want a backup for a Giulietta, look at how the key blade sits in the casing. Include whether it folds out when you request a quote."
+      },
+      {
+        "id": "mito",
+        "name": "MiTo",
+        "text": "Bought a MiTo with one working key? Give us the model year and the functions you would use on a spare."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What should a second Giulia driver check before we ask for a quote?",
+        "a": "Have them try the current key during a normal trip and note how they unlock and start the car."
+      },
+      {
+        "q": "Should I mention hands-free entry on my Stelvio?",
+        "a": "Yes. Say whether the doors respond when the key stays in a pocket and whether you use any remote buttons separately."
+      },
+      {
+        "q": "Can I ask about two extra MiTo keys at once?",
+        "a": "Include both the number of working keys you have and the total number of extras you want in the same request."
+      }
+    ],
+    "imageAlt": "Folding car key beside a badge-free car"
+  }
+}

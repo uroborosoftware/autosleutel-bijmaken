@@ -1,0 +1,111 @@
+{
+  "slug": "isuzu",
+  "nl": {
+    "seoTitle": "Isuzu sleutel bijmaken voor je bedrijfswagen",
+    "metaDescription": "Een extra Isuzu-sleutel voor de werkplaats, ploegwissel of vaste bestuurder? Geef het model en de standplaats door en vraag een prijsopgave aan.",
+    "h1": "Isuzu sleutel bijmaken",
+    "intro": "Wie de Isuzu aan het eind van de werkdag parkeert, is niet altijd degene die er de volgende ochtend mee vertrekt. Een extra sleutel geeft je een eigen exemplaar voor de volgende ploeg of voor de beheerder op het terrein.",
+    "sections": [
+      {
+        "id": "een-sleutel-voor-de-overdracht",
+        "h2": "Een sleutel voor de overdracht",
+        "paragraphs": [
+          "Breng eerst in kaart wie jouw Isuzu gebruikt en waar een reservesleutel bij een ploegwissel beschikbaar moet zijn. Bij een D-Max die tussen twee bestuurders wisselt, kun je bijvoorbeeld een exemplaar aan elke bestuurder toewijzen. Bij een N-Series met wisselende ritten kan de reserve op de vaste standplaats blijven. Noteer welke sleutels nu werken en hoeveel extra exemplaren je wilt. Met dat overzicht kunnen we zien wat er voor het bijmaken beschikbaar is en wat je precies aanvraagt. Geef bij meerdere Isuzu's per voertuig het kenteken of VIN door, zodat duidelijk blijft bij welke wagen elke sleutel hoort. Gebruik daarvoor een apart overzicht per ploeg."
+        ]
+      },
+      {
+        "id": "van-werkende-isuzusleutel-naar-prijsopgave",
+        "h2": "Van werkende Isuzu-sleutel naar prijsopgave",
+        "paragraphs": [
+          "Vermeld behalve het model en bouwjaar ook hoe de bestuurder de portieren ontgrendelt en de motor start. Gebruik je een metalen sleutelblad, een afstandsbediening of een keyless sleutel? De uitvoering bepaalt welke functies bij het bijmaken aan bod komen. Een sleutelblad kan worden gefreesd en functies zoals een transponder of afstandsbediening kunnen, afhankelijk van de wagen, programmeerwerk vragen. We kunnen de aanvraag voor de meeste modellen beoordelen aan de hand van merk, model en bouwjaar. Noem de locatie waar de bedrijfswagen beschikbaar is, bijvoorbeeld bij de werkplaats. De prijsopgave is op aanvraag en hangt samen met voertuig, sleuteltype en afspraaklocatie."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "d-max",
+        "name": "D-Max",
+        "text": "Rijden meerdere collega's met de D-Max? Vraag een extra bestuurderssleutel aan en vermeld of de huidige sleutel knoppen heeft."
+      },
+      {
+        "id": "n-series",
+        "name": "N-Series",
+        "text": "Geef bij een reserve voor je N-Series de modelaanduiding van de wagen door. Zet erbij wanneer de wagen doorgaans op de standplaats staat."
+      },
+      {
+        "id": "f-series",
+        "name": "F-Series",
+        "text": "Wil je bij de F-Series een sleutel achter de hand houden op het bedrijf? Geef het bouwjaar op en tel de exemplaren waarmee de wagen nu kan worden gestart."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik voor twee Isuzu's tegelijk een prijsopgave aanvragen?",
+        "a": "Vermeld per wagen het kenteken of VIN, de huidige werkende sleutels en het gewenste aantal extra sleutels."
+      },
+      {
+        "q": "Welke plek geef ik op als de Isuzu op een groot bedrijfsterrein staat?",
+        "a": "Stuur het adres en geef aan bij welke ingang of hal de wagen staat."
+      },
+      {
+        "q": "Wat moet de wagenparkbeheerder klaarleggen voor het bijmaken?",
+        "a": "Regel vooraf dat de kentekencard van de Isuzu en een geldig identiteitsbewijs beschikbaar zijn voor de eigendomscontrole."
+      }
+    ],
+    "imageAlt": "Illustratie van een sleutel bij een bedrijfswagen zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Spare Isuzu car key for business use",
+    "metaDescription": "Share an Isuzu across shifts or keep a vehicle at a depot? Request a quote for a spare Isuzu key with the model, year and the vehicle location.",
+    "h1": "Spare Isuzu car key",
+    "intro": "An Isuzu that starts the day with one crew and finishes it with another needs a clear handover. A spare gives the site manager or the next driver a key to keep in an agreed place.",
+    "sections": [
+      {
+        "id": "arrange-the-spare-around-the-shift",
+        "h2": "Arrange the spare around the shift",
+        "paragraphs": [
+          "Start with the place where drivers collect the vehicle. If a D-Max moves between staff, decide who needs their own key. If an N-Series returns to the depot, the spare could be kept with the vehicle paperwork or issued to a supervisor. For a quote, say how many keys currently operate the Isuzu and how many new ones you want. This identifies the working keys available for the job and the size of the order. If you are enquiring about several vehicles, attach each key count to the relevant registration number or VIN so the requests stay clear."
+        ]
+      },
+      {
+        "id": "tell-us-what-the-key-needs-to-do",
+        "h2": "Tell us what the key needs to do",
+        "paragraphs": [
+          "Add the Isuzu model and year and describe what the driver does to enter and start the vehicle. Depending on the vehicle, making a spare can mean cutting a blade, programming a transponder, pairing a remote or working with a keyless system. The make, model and year give us a starting point for checking most Isuzu vehicles. Include the depot address or other location where the vehicle can be made available in our service area. If the Isuzu can be brought to Bussum, mention that in the enquiry. Pricing is by quote and takes account of the vehicle, the type of key and where the work takes place."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "d-max",
+        "name": "D-Max",
+        "text": "Ordering a second key for a shared D-Max? Say whether the key is intended for another driver or to stay at the depot."
+      },
+      {
+        "id": "n-series",
+        "name": "N-Series",
+        "text": "If the N-Series is used for daily runs, tell us where it is parked between routes. Include the model designation and year in the enquiry."
+      },
+      {
+        "id": "f-series",
+        "name": "F-Series",
+        "text": "For an F-Series backup, check which current keys both open and start the truck. Report that count with the vehicle details."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Our Isuzu moves between two sites. Which address should I give?",
+        "a": "Use the site where the vehicle will be available and add a gate or bay reference if it helps identify the spot."
+      },
+      {
+        "q": "Can the shift supervisor get the Isuzu ready for the appointment?",
+        "a": "Arrange to have the working key available and make sure the Dutch vehicle registration certificate and valid ID can be presented for the ownership check."
+      },
+      {
+        "q": "Should I include both the Isuzu pickup and the truck on one enquiry?",
+        "a": "You can list both. Give each vehicle its own model, year, plate or VIN and the number of extra keys requested."
+      }
+    ],
+    "imageAlt": "Unbadged commercial vehicle beside a key in an illustration"
+  }
+}

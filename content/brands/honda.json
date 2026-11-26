@@ -1,0 +1,125 @@
+{
+  "slug": "honda",
+  "nl": {
+    "seoTitle": "Honda sleutel bijmaken | Een reservesleutel aanvragen",
+    "metaDescription": "Een Honda sleutel bijmaken voor je Jazz, Civic, HR-V of CR-V? Beschrijf de startwijze en je sleutelfuncties en vraag een prijsopgave aan voor je reserve.",
+    "h1": "Honda sleutel bijmaken",
+    "intro": "Werkt je Honda sleutel nog, maar is het exemplaar dat je elke dag gebruikt zichtbaar versleten? Met een tweede sleutel kun je een werkend exemplaar apart houden en zelf bepalen welke je dagelijks gebruikt.",
+    "sections": [
+      {
+        "id": "functies-nalopen",
+        "h2": "Loop de functies van je Honda sleutel na",
+        "paragraphs": [
+          "Begin bij de functies die je zelf kunt beschrijven. Gebruik je bij je Honda een metalen sleutel om te starten, of druk je op een startknop terwijl je de sleutel bij je draagt? Kijk vervolgens naar de manier waarop je de deuren opent. Bij een Civic of Jazz zegt alleen de vorm van de sleutelbehuizing onvoldoende over de functies die je op de reserve wilt gebruiken.",
+          "Model en bouwjaar helpen om de sleuteluitvoering bij jouw Honda te beoordelen. Een metalen sleutelblad moet zo nodig worden geslepen. Afhankelijk van de uitvoering kan het bijmaken ook betekenen dat een transponder voor het starten, de afstandsbediening of een slimme sleutel wordt geprogrammeerd. Welke werkzaamheden nodig zijn, bepaalt mede de prijs voor je extra exemplaar."
+        ]
+      },
+      {
+        "id": "reserves-aanvragen",
+        "h2": "Vermeld welke Honda sleutels nog werken",
+        "paragraphs": [
+          "Heb je eerder een tweede sleutel bij de Honda gekregen? Kijk of die de auto nog start en meld ook welke knoppen erop zitten. Geef door hoeveel werkende sleutels er nu zijn en hoeveel extra je wilt. We maken een prijsopgave op aanvraag op basis van de auto, het sleuteltype en de locatie. Stuur daarom het model, het bouwjaar, je kenteken of VIN en de plek waar je Honda staat mee.",
+          "We kunnen bij de meeste Honda-modellen helpen. Stuur het merk, het model en het bouwjaar, zodat we jouw uitvoering snel kunnen bekijken. Voor het maken van de reserve controleren we het kentekenbewijs en een geldig identiteitsbewijs."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "jazz",
+        "name": "Jazz",
+        "text": "Heb je bij je Jazz \u00e9\u00e9n exemplaar dat je altijd gebruikt? Schrijf bij je aanvraag welke functies je ook op de reservesleutel wilt hebben."
+      },
+      {
+        "id": "civic",
+        "name": "Civic",
+        "text": "Voor een extra Civic sleutel is je startwijze een handig detail. Geef aan of je een sleutel draait of een startknop gebruikt."
+      },
+      {
+        "id": "hr-v",
+        "name": "HR-V",
+        "text": "Wil je voor je Honda HR-V een sleutel apart bewaren? Vermeld in de aanvraag of je de auto kunt ontgrendelen terwijl je huidige sleutel in je zak blijft."
+      },
+      {
+        "id": "cr-v",
+        "name": "CR-V",
+        "text": "Bij een tweede sleutel voor je CR-V kun je beschrijven hoe je instapt en wegrijdt. Geef ook het bouwjaar door, zodat we naar de uitvoering van jouw auto kunnen kijken."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een extra Jazz sleutel aanvragen als het metaal van mijn huidige sleutel slijt?",
+        "a": "Zeg bij de aanvraag dat je sleutel zichtbare slijtage heeft en vermeld of hij je Jazz nog start. Beschrijf ook hoe je de deuren ontgrendelt."
+      },
+      {
+        "q": "Wat vermeld ik over de achterklepknop op mijn Honda sleutel?",
+        "a": "Als je die functie op je reserve wilt, neem de knop dan op in je omschrijving. Stuur erbij welk Honda-model je rijdt."
+      },
+      {
+        "q": "Welke gegevens gebruik ik als de uitvoering van mijn CR-V mij niet bekend is?",
+        "a": "Stuur het bouwjaar, kenteken of VIN en een beschrijving van de werkende sleutel. Vertel daarbij of je met een startknop wegrijdt."
+      }
+    ],
+    "imageAlt": "Sleutel bij de voorzijde van een auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Spare Honda car key | Quote for a second key",
+    "metaDescription": "Request a quote for a spare Honda key. Tell us whether your Jazz, Civic, HR-V or CR-V starts with a blade or a button and which features you want to keep.",
+    "h1": "Spare Honda car key",
+    "intro": "If your Honda came with two keys, check what each one actually does before ordering another. You can then describe the spare you want in terms of how you drive and use the car.",
+    "sections": [
+      {
+        "id": "feature-check",
+        "h2": "Check starting and locking separately",
+        "paragraphs": [
+          "Take a moment to check the keys you already have for your Honda. Try the one you rarely use and make a note of whether it starts the engine. Check which key you use for remote locking, too. If you start the car with a button, say whether you can leave the key in your bag. That description gives us a clearer starting point than the shape of a Civic or HR-V key alone.",
+          "We use the precise model and year to assess the key system. A spare with a metal blade may need cutting, while the transponder, the remote or the smart key functions may need programming. The work involved depends on your Honda and the features you want from the extra key."
+        ]
+      },
+      {
+        "id": "booking-details",
+        "h2": "Tell us what you have and what you need",
+        "paragraphs": [
+          "In your enquiry, list the number of keys that currently start your Honda and the number of additional ones you want made. Give the car\u2019s location along with the key type, registration number or VIN. If you prefer to bring the car to Bussum, mention that when asking for a quote. The vehicle, key type and location all affect the quote.",
+          "For most Honda models, we can help with an extra key. To check your Honda quickly, send its make, model and year. Before we make the key, we check valid ID and the kentekenbewijs, which is the Dutch vehicle registration certificate."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "jazz",
+        "name": "Jazz",
+        "text": "An extra Jazz key can be useful for the family member who borrows the car occasionally. Say how they normally unlock the car and whether they need buttons on their own key."
+      },
+      {
+        "id": "civic",
+        "name": "Civic",
+        "text": "If you want to keep a spare Civic key at home, describe the one you drive with every day. Include whether the blade is exposed or enclosed in the casing."
+      },
+      {
+        "id": "hr-v",
+        "name": "HR-V",
+        "text": "For an HR-V with a push-button start, mention how you currently carry the key when starting the car. Tell us if you want the same behaviour from the spare."
+      },
+      {
+        "id": "cr-v",
+        "name": "CR-V",
+        "text": "For a second CR-V key, it helps to know which remote buttons you use regularly. If you use a button for the tailgate, mention whether you want that function on the extra key."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I use the original Honda key as the reference if the other one has different buttons?",
+        "a": "Describe both keys and say which one has the functions you want on your spare. Include which keys currently start your Honda."
+      },
+      {
+        "q": "Can I ask for a spare Civic key before my family starts sharing the car?",
+        "a": "Put the number of additional copies in your quote request. Let us know which locking and starting functions the other driver will need."
+      },
+      {
+        "q": "Where can I bring my Honda if I prefer to come to you?",
+        "a": "Our address is Kapelstraat 9c in Bussum. Bring your Honda, its working key and the documents for the ownership check."
+      }
+    ],
+    "imageAlt": "Car key in front of a vehicle without a badge"
+  }
+}

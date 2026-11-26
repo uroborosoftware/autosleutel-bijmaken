@@ -1,0 +1,127 @@
+{
+  "slug": "dacia",
+  "nl": {
+    "seoTitle": "Dacia sleutel bijmaken | Vraag een prijsopgave",
+    "metaDescription": "Een extra Dacia-sleutel voor thuis of voor een tweede bestuurder? Geef je model en de huidige sleutel of kaart door en vraag een prijsopgave aan.",
+    "h1": "Dacia sleutel bijmaken",
+    "intro": "Gebruik je de Dacia op verschillende dagen met meerdere bestuurders? Een extra exemplaar kan dienen als vaste reservesleutel thuis of als eigen sleutel voor degene die de auto ook gebruikt.",
+    "sections": [
+      {
+        "id": "huidige-sleutel",
+        "h2": "Van klapsleutel tot kaart bij Dacia",
+        "paragraphs": [
+          "Begin met hoe je de Dacia vergrendelt en start. Bij een sleutel met een metalen blad is het handig om te vermelden of het blad vastzit of uit de behuizing klapt. Heb je een kaart of een sleutel die in je zak kan blijven, vermeld dan of je de deuren daarmee handsfree bedient.",
+          "Model, bouwjaar en uitvoering helpen om te beoordelen welk systeem jouw auto gebruikt. Geef daarom bij een Sandero ook aan of het om een Stepway gaat als die naam bij jouw auto hoort. Geef het kenteken of VIN door en beschrijf hoe je de huidige sleutel of kaart in de praktijk gebruikt."
+        ]
+      },
+      {
+        "id": "reserve-aanvragen",
+        "h2": "Hoeveel werkende sleutels zijn er thuis?",
+        "paragraphs": [
+          "Tel de werkende sleutels en kaarten voordat je een aanvraag verstuurt. Met het huidige aantal kunnen we rekening houden bij het beoordelen van het benodigde programmeerwerk. Geef apart aan hoeveel extra exemplaren je wilt laten maken. Voor een sleutelblad kan slijpen of frezen nodig zijn.",
+          "Bij een uitvoering met een transponder, afstandsbediening of handsfree kaart kunnen we aan de hand van je gegevens beoordelen welke functies geprogrammeerd moeten worden. De prijsopgave hangt af van jouw Dacia, het type sleutel en de locatie. Vraag die aan met het model, bouwjaar, kenteken of VIN en de plek waar de auto staat. Je kunt kiezen tussen een bezoek aan ons adres in Bussum en een aanvraag op locatie binnen het werkgebied.",
+          "Voor de meeste Dacia-modellen kun je bij ons terecht. Vermeld merk, model en bouwjaar zodat we je sleutel of kaart kunnen beoordelen."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "sandero",
+        "name": "Sandero",
+        "text": "Noem bij een extra sleutel voor de Sandero ook Stepway als dat jouw uitvoering is. Vermeld of het sleutelblad uit de behuizing klapt."
+      },
+      {
+        "id": "duster",
+        "name": "Duster",
+        "text": "Een tweede Duster-sleutel aanvragen voor iemand die de auto geregeld gebruikt? Beschrijf of jullie een sleutel met knoppen of een kaart gebruiken."
+      },
+      {
+        "id": "jogger",
+        "name": "Jogger",
+        "text": "Als je de Jogger deelt, geef dan door hoeveel extra exemplaren je huishouden nodig heeft. Leg uit of je de sleutel uit je zak haalt om de portieren te bedienen."
+      },
+      {
+        "id": "spring",
+        "name": "Spring",
+        "text": "Geef bij een reserve voor de Spring aan hoe je de auto inschakelt. Beschrijf afzonderlijk hoe je de portieren vergrendelt, zodat duidelijk is wat de reserve moet kunnen."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Moet ik voor mijn Dacia een sleutel of een kaart aanvragen?",
+        "a": "Vermeld wat je nu gebruikt en beschrijf hoe je instapt en start, zodat we het type voor jouw model en bouwjaar kunnen beoordelen."
+      },
+      {
+        "q": "Tellen mijn Dacia-kaarten mee als werkende sleutels?",
+        "a": "Ja, vermeld alle kaarten en sleutels die de auto laten starten en geef door hoeveel extra exemplaren je wilt."
+      },
+      {
+        "q": "Welke papieren moet ik tonen voor het bijmaken van een Dacia-sleutel op locatie?",
+        "a": "Bij je afspraak op locatie controleren we vóór het bijmaken het kentekenbewijs en een geldig identiteitsbewijs."
+      }
+    ],
+    "imageAlt": "Autosleutel naast het zijaanzicht van een auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Spare Dacia car key | Request a quote",
+    "metaDescription": "Share a Dacia and want another key or card? Tell us how you start and lock the car, how many keys work and where the car is to request a quote for a spare.",
+    "h1": "Spare Dacia car key",
+    "intro": "Count the keys or cards everyone uses before ordering a spare for your Dacia. That will help you decide whether to request a backup for the household or a separate set for another driver.",
+    "sections": [
+      {
+        "id": "current-key",
+        "h2": "Describe your Dacia’s key or card",
+        "paragraphs": [
+          "When you enquire, use the full model name. For example, specify Stepway if that is part of your Sandero’s designation. Share the year and registration number or VIN so we can check the particular vehicle. Tell us if you use a key with a folding blade, a remote with buttons, or a card.",
+          "Explain whether you can leave it in your pocket to unlock the car or use a start button. The way your own Dacia works is useful because the system can vary by model and year. This also lets you describe which features another driver should be able to use."
+        ]
+      },
+      {
+        "id": "spare-key-request",
+        "h2": "Decide how many extras your household needs",
+        "paragraphs": [
+          "Include any working cards or keys kept by other drivers when giving us the current total. That helps us assess the programming work for the spare. Tell us the number of extra sets you want and where the Dacia is parked.",
+          "A blade may need cutting, and where the car uses a transponder or hands-free functions, we assess the programming for those functions too. A quote is available on request and depends on the vehicle, the type of key or card and the location. Let us know if you would like a visit within our coverage area or would prefer to bring the car to us in Bussum.",
+          "We cover most Dacia models. Give us the make, model and year so we can check the spare key or card you need."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "sandero",
+        "name": "Sandero",
+        "text": "For a second Sandero key, tell us how you normally lock the car when parking. Mention whether you also use that key in the ignition."
+      },
+      {
+        "id": "duster",
+        "name": "Duster",
+        "text": "If you are adding a key for someone else who drives your Duster, explain what they need to use it for. Say whether the current key works hands-free or has to be held to operate the buttons."
+      },
+      {
+        "id": "jogger",
+        "name": "Jogger",
+        "text": "When several people share a Jogger, count any working cards kept by other drivers. Give us that total when you ask about extra sets."
+      },
+      {
+        "id": "spring",
+        "name": "Spring",
+        "text": "If you are enquiring about a Spring spare, say how you get into the car and make it ready to drive. Include whether the same device controls both functions."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should I include a Dacia card that another driver keeps with them?",
+        "a": "Include it if it works and tell us whether it will be available when the extra key or card is made."
+      },
+      {
+        "q": "How can I describe my Dacia card without knowing its official name?",
+        "a": "Say what you do when you open the doors or start the car, including whether you leave the card in your pocket."
+      },
+      {
+        "q": "What documents should I have ready when you visit my Dacia?",
+        "a": "Keep your valid ID and Dutch vehicle registration certificate, called the kentekenbewijs, at hand for the ownership check."
+      }
+    ],
+    "imageAlt": "Car key next to the side of an emblem-free vehicle"
+  }
+}

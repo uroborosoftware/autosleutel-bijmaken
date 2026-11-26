@@ -1,0 +1,111 @@
+{
+  "slug": "infiniti",
+  "nl": {
+    "seoTitle": "Infiniti sleutel bijmaken voor je occasion",
+    "metaDescription": "Rijd je een Infiniti met één werkende sleutel? Geef je model, bouwjaar en sleuteltype door en vraag een prijsopgave aan voor een passende reservesleutel.",
+    "h1": "Infiniti sleutel bijmaken",
+    "intro": "Bij een gebruikte Infiniti krijg je soms maar één sleutel mee. Neem die sleutel als uitgangspunt wanneer je een reserve voor je occasion wilt laten maken.",
+    "sections": [
+      {
+        "id": "wat-kreeg-je-bij-de-auto",
+        "h2": "Wat kreeg je bij de auto?",
+        "paragraphs": [
+          "Kijk bij je Infiniti eerst naar wat de werkende sleutel doet. Gebruik je een sleutelblad, druk je op een knop om de portieren te ontgrendelen of blijft de sleutel bij het instappen en starten in je jaszak? Door die functies te beschrijven help je ons het sleuteltype te bepalen. Het model en bouwjaar plaatsen die informatie bij de juiste uitvoering, ook wanneer de sleutelbehuizing op die van een andere Infiniti lijkt. Voor een mechanische kopie kan een sleutelblad worden geslepen of gefreesd. Afhankelijk van de uitvoering is ook programmering nodig, bijvoorbeeld voor de transponder, de knoppen of de keyless functies."
+        ]
+      },
+      {
+        "id": "een-tweede-sleutel-plannen-na-aankoop",
+        "h2": "Een tweede sleutel plannen na aankoop",
+        "paragraphs": [
+          "Tel voor de aanvraag de sleutels die bij jouw Infiniti daadwerkelijk werken. Laat ook weten of je één reserve voor thuis wilt of nog een exemplaar voor iemand die de auto geregeld gebruikt. Dat maakt duidelijk welke exemplaren als uitgangspunt beschikbaar zijn en hoeveel nieuwe sleutels er nodig zijn. Geef daarnaast het kenteken of VIN op en vermeld waar de auto staat, of kies voor een afspraak op Kapelstraat 9c in Bussum. De prijs krijg je op aanvraag en hangt af van de auto, het sleuteltype en de locatie. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "q30",
+        "name": "Q30",
+        "text": "Heb je een Q30 gekocht met één sleutel? Geef aan of je bij het instappen de knoppen gebruikt of de sleutel op zak houdt."
+      },
+      {
+        "id": "q50",
+        "name": "Q50",
+        "text": "Wil je voor de Q50 een tweede bestuurderssleutel? Vermeld bij je aanvraag welke functies je op het extra exemplaar wilt gebruiken."
+      },
+      {
+        "id": "qx70",
+        "name": "QX70",
+        "text": "Voor een reservesleutel voor je QX70 zijn bouwjaar en VIN nuttige gegevens. Voeg een omschrijving van de huidige sleutel toe."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mijn Infiniti is geïmporteerd. Wat geef ik door?",
+        "a": "Stuur het VIN mee en beschrijf de sleutel waarmee je nu rijdt. Zo kunnen we de aanvraag aan jouw auto koppelen."
+      },
+      {
+        "q": "Kan ik alvast een reserve aanvragen zodra ik mijn Infiniti heb gekocht?",
+        "a": "Ja, geef door welke sleutel je bij aankoop hebt gekregen. Houd voor het bijmaken de kentekencard en een geldig identiteitsbewijs klaar."
+      },
+      {
+        "q": "Mijn Infiniti-sleutel heeft knoppen. Is dat genoeg informatie?",
+        "a": "Beschrijf ook hoe je de auto start en of je bij het instappen een knop moet indrukken. Die functies helpen bij het bepalen van het sleuteltype."
+      }
+    ],
+    "imageAlt": "Getekende autosleutel naast een auto zonder merklogo"
+  },
+  "en": {
+    "seoTitle": "Spare Infiniti car key for a used car",
+    "metaDescription": "Bought a used Infiniti with one working key in the Netherlands? Tell us how the key works and request a quote for a spare based on your model and year.",
+    "h1": "Spare Infiniti car key",
+    "intro": "If you bought your Infiniti used, check what the supplied key can do before you order a second one. The way you enter and start the car is useful information even if you have never had to identify a key type before.",
+    "sections": [
+      {
+        "id": "describe-your-infiniti-as-you-use-it",
+        "h2": "Describe your Infiniti as you use it",
+        "paragraphs": [
+          "Think through the last time you drove the car. Did you unlock it with a metal blade, press a button on the remote or walk up with the key in your pocket? Do the same for starting the engine. Those details help us distinguish between a mechanical key, a remote and a smart key. Include the model and year, since a model name alone leaves the particular setup open. Making the spare can involve cutting a blade and programming the relevant electronics, such as a transponder or keyless functions, according to your car's equipment. Mention any functions you want the spare to have."
+        ]
+      },
+      {
+        "id": "put-together-a-quote-request",
+        "h2": "Put together a quote request",
+        "paragraphs": [
+          "If your household shares the Infiniti, decide whether the new key will be kept at home or used by another driver. Count the keys that currently work and specify how many extras you would like, so the request reflects both the available working keys and the number to be made. Include your Dutch plate number or the VIN and tell us where the vehicle is kept. You can also bring the car to Kapelstraat 9c in Bussum. Quotes depend on the vehicle, key type and location. We help with most models; send us the make, model and year for a quick check."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "q30",
+        "name": "Q30",
+        "text": "Need a backup for the key that came with your Q30? Include the year and say how the current key starts the car."
+      },
+      {
+        "id": "q50",
+        "name": "Q50",
+        "text": "When requesting an extra Q50 key, list the remote functions the second driver expects to use. Include the registration number or VIN."
+      },
+      {
+        "id": "qx70",
+        "name": "QX70",
+        "text": "For a QX70 spare, describe the key you have in hand. Mention whether you normally leave it in your pocket when using the car."
+      }
+    ],
+    "faq": [
+      {
+        "q": "I have an imported Infiniti. Can I use its VIN in my enquiry?",
+        "a": "Yes, include the VIN alongside the model year and an outline of how your working key operates."
+      },
+      {
+        "q": "What paperwork should I have ready for my recently bought Infiniti?",
+        "a": "Have the Dutch vehicle registration certificate (kentekenbewijs) and valid ID ready for the ownership check before the key is made."
+      },
+      {
+        "q": "Should I count an Infiniti key I have never tried?",
+        "a": "List the keys you know work and mention any untested one separately. That gives us a clearer picture of what is available for the appointment."
+      }
+    ],
+    "imageAlt": "Illustration of a car and key without a badge"
+  }
+}

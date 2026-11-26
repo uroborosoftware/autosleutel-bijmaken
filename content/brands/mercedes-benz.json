@@ -1,0 +1,123 @@
+{
+  "slug": "mercedes-benz",
+  "nl": {
+    "seoTitle": "Mercedes-Benz sleutel bijmaken",
+    "h1": "Mercedes-Benz sleutel bijmaken",
+    "metaDescription": "Een Mercedes-Benz-sleutel bijmaken voor dagelijks gebruik? Beschrijf hoe je instapt en start en vraag een prijsopgave aan voor de functies die je wilt.",
+    "intro": "Wil je voor je Mercedes-Benz een reservesleutel met dezelfde functies als je dagelijkse sleutel? Geef aan hoe je instapt en start en welke knoppen je regelmatig gebruikt.",
+    "sections": [
+      {
+        "id": "welke-functies-wil-je-op-de-reserve",
+        "h2": "Welke functies wil je op de reserve?",
+        "paragraphs": [
+          "Begin bij je dagelijkse gebruik van de Mercedes-Benz. Druk je op de sleutel bij het ontgrendelen, of reageert de auto wanneer je bij het portier staat met de sleutel op zak? Schrijf daarna op wat je doet om de motor te starten en hoe je de bagageruimte bedient. Maak bij de aanvraag duidelijk welke van die functies je ook op de extra sleutel wilt gebruiken. Geef aan of er een metalen blad in de behuizing zit en of dat deel moet uitmaken van de reserve. Afhankelijk van model, bouwjaar en uitvoering kan het bijmaken bestaan uit het programmeren van elektronische functies en het frezen van een passend blad."
+        ]
+      },
+      {
+        "id": "zo-maak-je-de-aanvraag-duidelijk",
+        "h2": "Zo maak je de aanvraag duidelijk",
+        "paragraphs": [
+          "Noem de volledige modelnaam van je Mercedes-Benz en geef het bouwjaar en het kenteken of VIN door. Als verschillende bestuurders een eigen sleutel gebruiken, vraag dan welke exemplaren nog werken en of ze dezelfde functies hebben. Met het aantal werkende sleutels en het gewenste aantal extra exemplaren kunnen we de aanvraag beoordelen. De prijs is op aanvraag en hangt af van jouw auto, de sleuteluitvoering en de locatie. Zet in het formulier of je voor het bijmaken naar Bussum wilt komen of binnen ons werkgebied bij de auto wilt afspreken. We bekijken het kentekenbewijs en een geldig identiteitsbewijs voordat we aan de extra sleutel beginnen.",
+          "Bij de meeste modellen van Mercedes-Benz kunnen we helpen. Met het merk, model en bouwjaar kunnen we je aanvraag gericht beoordelen."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "a-klasse",
+        "name": "A-Klasse",
+        "text": "Wil je een extra sleutel voor een A-Klasse die je dagelijks gebruikt? Vermeld welke knoppen je bedient en hoe je de motor start."
+      },
+      {
+        "id": "c-klasse",
+        "name": "C-Klasse",
+        "text": "Geef bij een C-Klasse aan hoe je de bagageruimte normaal bedient. Noteer of je die functie ook op de reserve wilt."
+      },
+      {
+        "id": "e-klasse",
+        "name": "E-Klasse",
+        "text": "Beschrijf voor je E-Klasse of je de sleutel op zak houdt bij het instappen. Geef apart aan welke handeling je uitvoert om te starten."
+      },
+      {
+        "id": "glc",
+        "name": "GLC",
+        "text": "Vraag je een GLC-reservesleutel aan voor een andere bestuurder, inventariseer dan welke functies die gebruikt. Zet het aantal gewenste exemplaren bij de aanvraag."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hoe geef ik handsfree toegang voor mijn Mercedes-Benz door?",
+        "a": "Beschrijf of het portier reageert met de sleutel op zak en of je de motor kunt starten zonder de sleutel uit je zak te halen."
+      },
+      {
+        "q": "Moet ik het metalen blad van mijn Mercedes-Benz-sleutel noemen?",
+        "a": "Ja, meld het als je een uitneembaar blad ziet. Dan kunnen we nagaan of het frezen ervan onderdeel is van jouw aanvraag."
+      },
+      {
+        "q": "Welke naam gebruik ik bij een modelaanduiding met een klasse?",
+        "a": "Vermeld de klasse en eventuele verdere modelaanduiding van jouw Mercedes-Benz, samen met het bouwjaar en kenteken of VIN."
+      }
+    ],
+    "imageAlt": "Afgebeelde sleutel met knoppen naast een neutrale auto"
+  },
+  "en": {
+    "seoTitle": "Spare Mercedes-Benz car key",
+    "h1": "Spare Mercedes-Benz car key",
+    "metaDescription": "Need a spare Mercedes-Benz key for daily driving? Describe how you unlock and start your car, then request a quote for a key with the features you use.",
+    "intro": "If you want a spare Mercedes-Benz key for everyday use, write down what your current key does. What happens at the door and when you start the car helps identify the work involved.",
+    "sections": [
+      {
+        "id": "describe-access-and-starting-separately",
+        "h2": "Describe access and starting separately",
+        "paragraphs": [
+          "Use a normal trip to check how your Mercedes-Benz responds to the key. Start with the door. If you unlock with a button, mention the remote. If the door responds while the key stays in a pocket, tell us that as well. Then describe the step you take to start the engine and add anything you use the key to do at the boot. A metal blade inside the fob is worth mentioning if you want it in the spare. The model and year help us assess whether cutting a blade, programming a transponder or configuring remote or keyless features will be involved."
+        ]
+      },
+      {
+        "id": "what-to-include-when-asking-for-a-quote",
+        "h2": "What to include when asking for a quote",
+        "paragraphs": [
+          "Send the full Mercedes-Benz model name, the year and the registration number or VIN. If members of your household use separate keys, check the number that still work and whether each has the features you want in a spare. Tell us how many extra keys to include in the quote, and whether you would bring the car to Bussum or prefer a visit within our service area. Pricing is on request and depends on the vehicle, the type of key and where the work is done. Before we make the additional key, we check the Dutch vehicle registration certificate and a valid ID.",
+          "We help owners of most Mercedes-Benz models. Include the make, model and year so we can check your car."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "a-class",
+        "name": "A-Class",
+        "text": "For a spare A-Class key, describe the controls you typically use on the way into the car. Also say how you start the engine on a normal trip."
+      },
+      {
+        "id": "c-class",
+        "name": "C-Class",
+        "text": "If you often use the key to access the boot of your C-Class, include that in the request. Tell us how you operate the boot with your existing key."
+      },
+      {
+        "id": "e-class",
+        "name": "E-Class",
+        "text": "If you leave your E-Class key in a coat pocket when you unlock the door, mention that to us. Explain the starting process separately."
+      },
+      {
+        "id": "glc",
+        "name": "GLC",
+        "text": "When requesting a spare for a GLC that has two regular drivers, compare which functions each needs. Include how many extra keys you would like."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do door access and push-button starting count as separate details for a Mercedes-Benz quote?",
+        "a": "Yes, tell us how both work in your car so we can check which functions the spare needs."
+      },
+      {
+        "q": "What documents do I need when having a Mercedes-Benz key made in Bussum?",
+        "a": "Bring your Dutch vehicle registration certificate and valid ID for the ownership check, along with the car and the key you currently use."
+      },
+      {
+        "q": "Can I include the boot controls in my request for a Mercedes-Benz spare?",
+        "a": "Describe how you currently use your key to access the boot and say if you want that feature on the additional key."
+      }
+    ],
+    "imageAlt": "Remote key and an unbranded car shown side by side"
+  }
+}

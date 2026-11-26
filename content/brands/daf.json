@@ -1,0 +1,121 @@
+{
+  "slug": "daf",
+  "nl": {
+    "seoTitle": "DAF sleutel bijmaken | Reserve voor je truck",
+    "metaDescription": "Een DAF-reservesleutel voor een tweede chauffeur of het wagenpark? Geef de truckgegevens en standplaats door en vraag een offerte aan voor een extra sleutel.",
+    "h1": "DAF sleutel bijmaken",
+    "intro": "Bij een chauffeurswissel moet duidelijk zijn wie de sleutel van de DAF heeft. Met een extra sleutel per voertuig kun je een reserve op de standplaats houden of een tweede chauffeur een eigen exemplaar geven.",
+    "sections": [
+      {
+        "id": "key-type",
+        "h2": "Breng de sleutels per truck in kaart",
+        "paragraphs": [
+          "Begin met het voertuig waarvoor je een reserve wilt bestellen. Noteer welke sleutel de chauffeur gebruikt om de cabine te openen en de truck te starten. Geef aan of die sleutel een metalen blad heeft, een afstandsbediening bevat of op een andere manier wordt herkend. Afhankelijk van de DAF-serie, uitvoering en het bouwjaar kan naast het slijpen van het blad ook programmeren nodig zijn. Meld hoeveel sleutels daadwerkelijk op deze truck werken. Bij meerdere DAF-trucks kan het handig zijn om de reserve per kenteken of VIN te registreren. Ook twee trucks uit dezelfde serie kunnen verschillende sleutelgegevens hebben. Beoordeel ze daarom afzonderlijk."
+        ]
+      },
+      {
+        "id": "quote",
+        "h2": "Stem de aanvraag af op de standplaats",
+        "paragraphs": [
+          "Vraag per DAF een prijsopgave aan met merk, serie, bouwjaar en kenteken of VIN. Voeg het huidige sleuteltype toe, het aantal werkende sleutels, hoeveel exemplaren je wilt bijmaken en de plaats waar de truck staat. De prijs hangt af van het voertuig, de sleutel en de werklocatie. Als de truck tussen ritten op het eigen terrein staat, geef dan aan waar hij te vinden is en wie de werkende sleutel beheert. Voor een snelle beoordeling van de meeste DAF-modellen ontvangen we graag merk, model en bouwjaar. Zorg dat het kentekenbewijs en een geldig identiteitsbewijs beschikbaar zijn voordat we een sleutel maken."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "xf",
+        "name": "XF",
+        "text": "Wil je een extra XF-sleutel voor een vaste tweede chauffeur? Vermeld het bouwjaar en welke handelingen de chauffeur met de huidige sleutel uitvoert."
+      },
+      {
+        "id": "cf",
+        "name": "CF",
+        "text": "Vraag je voor een CF een reserve aan die op het depot blijft, koppel de aanvraag dan aan het kenteken of VIN. Geef aan welke sleutel bij de truck wordt gebruikt."
+      },
+      {
+        "id": "lf",
+        "name": "LF",
+        "text": "Bij een LF in de distributie kan een tweede sleutel handig zijn bij wisselende bezetting. Geef door waar de truck tussen ritten staat en hoeveel sleutels nu in omloop zijn."
+      },
+      {
+        "id": "xg",
+        "name": "XG",
+        "text": "Stuur voor een XG de exacte voertuiggegevens met een beschrijving van de knoppen of bediening. Daarmee kunnen we de gewenste reserve per truck beoordelen."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik voor meerdere DAF-trucks tegelijk een offerte vragen?",
+        "a": "Geef per voertuig het kenteken of VIN, de serie, het bouwjaar, het sleuteltype en beide aantallen door, zodat duidelijk is welke reserves bij welke truck horen."
+      },
+      {
+        "q": "Hoe geef ik de locatie van een DAF op een groot terrein door?",
+        "a": "Vermeld het terreinadres en de plek waar de truck staat, bijvoorbeeld een vak of loods. Geef ook aan wie ter plaatse de werkende sleutel kan overhandigen."
+      },
+      {
+        "q": "Wat meld ik als een DAF-sleutel alleen de cabine opent?",
+        "a": "Geef aan dat die sleutel alleen voor de cabine wordt gebruikt. Vermeld welke andere sleutel de truck start en welke functies je voor de reserve nodig hebt."
+      }
+    ],
+    "imageAlt": "Contactsleutel naast een vrachtwagen zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Spare DAF truck key | Request a quote",
+    "metaDescription": "Need an extra DAF truck key for a shared cab or depot reserve? Send the vehicle details, current key count and truck location to request a quote.",
+    "h1": "Spare DAF car key",
+    "intro": "If a DAF is shared across shifts, keeping a spare at the depot gives staff a clear place to find a second key. Start with the individual truck and the key its drivers use.",
+    "sections": [
+      {
+        "id": "key-type",
+        "h2": "Identify each truck and its key",
+        "paragraphs": [
+          "Use the registration number or VIN to match the working key to the right DAF. If dispatch keeps a set of keys for several trucks, record how many can start each vehicle and whether the drivers also use a remote. DAF series, model year and vehicle configuration affect the type of spare required. Depending on the truck, the work can involve cutting a blade and programming the electronics used to recognise the key. State whether the spare needs to operate the cab locks as well as start the engine. Include the exact series on your request, even when several trucks share a depot and look similar."
+        ]
+      },
+      {
+        "id": "quote",
+        "h2": "Request a quote for the depot or vehicle location",
+        "paragraphs": [
+          "Send the make, series, model year, plate or VIN, key type and current number of working keys. Add the number of extras you need for each truck and where the vehicle will be parked. The quote depends on the vehicle, the type of key and the work location. If the DAF returns to your depot between jobs, include the yard address and the parking bay or other agreed location on site. For a quick check, give us the make, model and year so we can assess your enquiry. We help with most DAF models. Have the Dutch vehicle registration certificate and a valid ID available for the ownership check before a spare is made."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "xf",
+        "name": "XF",
+        "text": "For an XF with rotating drivers, decide who will keep the extra key. When you enquire, list the functions the drivers need and the number of working keys already assigned."
+      },
+      {
+        "id": "cf",
+        "name": "CF",
+        "text": "Include the individual CF registration or VIN on your spare key request. If you have several CF trucks, provide the key details for each one."
+      },
+      {
+        "id": "lf",
+        "name": "LF",
+        "text": "For an LF that returns between delivery runs, give the address where it will be parked for the key work. Say whether a driver or someone at dispatch has the existing key."
+      },
+      {
+        "id": "xg",
+        "name": "XG",
+        "text": "Describe how the existing XG key operates the locks and ignition when you request a second one. Include the model year so the vehicle can be assessed individually."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can the reserve key for our DAF stay with dispatch?",
+        "a": "You can order an extra key to keep at dispatch. Recording the plate or VIN alongside that key helps your team return it to the correct vehicle."
+      },
+      {
+        "q": "What should I include for a DAF operated by two shifts?",
+        "a": "State how many keys are with the drivers, how many extra copies you want and who can provide a working key at the truck."
+      },
+      {
+        "q": "Can I use one quote request for trucks at different depots?",
+        "a": "List each DAF separately and give its own work location. This allows us to assess the vehicle, key requirements and location for each quote."
+      }
+    ],
+    "imageAlt": "Truck ignition key beside an unbranded lorry"
+  }
+}

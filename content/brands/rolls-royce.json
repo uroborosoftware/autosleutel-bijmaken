@@ -1,0 +1,111 @@
+{
+    "slug":  "rolls-royce",
+    "nl":  {
+               "seoTitle":  "Rolls-Royce sleutel bijmaken",
+               "metaDescription":  "Wil je een reservesleutel voor je Rolls-Royce die vaak op dezelfde plek staat? Geef de standplaats en de sleutelgegevens door en vraag een prijsopgave aan.",
+               "h1":  "Rolls-Royce sleutel bijmaken",
+               "intro":  "Staat je Rolls-Royce tussen ritten op een vaste plek? Geef de standplaats en het sleuteltype door als je een reserve wilt laten maken.",
+               "sections":  [
+                                {
+                                    "id":  "beschrijf-de-sleutel-waarmee-je-de-auto-uit-de-stalling-haalt",
+                                    "h2":  "Beschrijf de sleutel waarmee je de auto uit de stalling haalt",
+                                    "paragraphs":  [
+                                                       "Gebruik de werkende sleutel als uitgangspunt en loop na wat je doet wanneer je de Rolls-Royce van zijn standplaats haalt. Vertel of je een knop indrukt om te ontgrendelen, een blad gebruikt of de sleutel bij je draagt terwijl de auto die herkent. Noteer ook wat er gebeurt als je start. Afhankelijk van model, bouwjaar en uitvoering kan een reserve vragen om het frezen van een blad, het programmeren van een transponder of afstandsbediening, of het programmeren van een smart key. We helpen bij de meeste modellen van Rolls-Royce. Met merk, model en bouwjaar kunnen we snel naar de uitvoering kijken."
+                                                   ]
+                                },
+                                {
+                                    "id":  "gebruik-de-standplaats-bij-de-prijsaanvraag",
+                                    "h2":  "Gebruik de standplaats bij de prijsaanvraag",
+                                    "paragraphs":  [
+                                                       "Staat de auto in een gedeelde garage, vermeld dan bij welk adres en op welke plek we hem kunnen vinden. Binnen ons werkgebied kunnen we op locatie komen. Rijd je liever zelf naar ons, dan kun je de auto naar Kapelstraat 9c in Bussum brengen. Geef bij de prijsaanvraag het kenteken of VIN door en beschrijf de sleutel. Vermeld het aantal werkende sleutels en hoeveel extra exemplaren je wilt. Met het aantal dat werkt kunnen we de benodigde stappen voor jouw auto beoordelen. De prijs volgt op aanvraag en hangt af van de Rolls-Royce, het sleuteltype en de locatie. Zorg dat je de kentekencard van de auto en een geldig identiteitsbewijs bij je hebt voor de controle vóór het bijmaken."
+                                                   ]
+                                }
+                            ],
+               "models":  [
+                              {
+                                  "id":  "phantom",
+                                  "name":  "Phantom",
+                                  "text":  "Haal je de Phantom af en toe uit de stalling, beschrijf dan hoe je hem voor een rit ontgrendelt. Voeg het bouwjaar toe bij je aanvraag voor een reserve."
+                              },
+                              {
+                                  "id":  "ghost",
+                                  "name":  "Ghost",
+                                  "text":  "Vermeld bij je Ghost of je de sleutel in de hand neemt bij het starten. Geef door hoeveel werkende sleutels je bij deze auto bewaart."
+                              },
+                              {
+                                  "id":  "cullinan",
+                                  "name":  "Cullinan",
+                                  "text":  "Noteer voor je Cullinan hoe je instapt wanneer je bagage draagt. Beschrijf of je voor de extra sleutel diezelfde bediening wilt."
+                              }
+                          ],
+               "faq":  [
+                           {
+                               "q":  "Wat vermeld ik als mijn Phantom in een gedeelde stalling staat?",
+                               "a":  "Geef het adres en een herkenbare aanduiding van de plek door, en vermeld of je daar een werkende sleutel bij de hand hebt."
+                           },
+                           {
+                               "q":  "Hoe beschrijf ik de Ghost-sleutel voor een reserve?",
+                               "a":  "Leg uit of je het metalen blad, de knoppen of herkenning op afstand gebruikt om in te stappen en te starten."
+                           },
+                           {
+                               "q":  "Wat geef ik door voor een extra Cullinan-sleutel voor een andere bestuurder?",
+                               "a":  "Vermeld hoeveel exemplaren je nodig hebt en hoe die bestuurder de Cullinan met de sleutel wil bedienen."
+                           }
+                       ],
+               "imageAlt":  "Tekening van een autosleutel bij een auto zonder embleem"
+           },
+    "en":  {
+               "seoTitle":  "Spare Rolls-Royce car key",
+               "metaDescription":  "Request a quote for a spare Rolls-Royce key. Tell us where the car is kept, how you use its current key and whether you would prefer to bring it to Bussum.",
+               "h1":  "Spare Rolls-Royce car key",
+               "intro":  "When your Rolls-Royce spends much of its time in storage, decide where you\u0027d like to have the spare made. Include where the car is parked when you ask for a quote.",
+               "sections":  [
+                                {
+                                    "id":  "plan-around-the-rolls-royce-s-storage-location",
+                                    "h2":  "Plan around the Rolls-Royce\u0027s storage location",
+                                    "paragraphs":  [
+                                                       "If your Rolls-Royce is in a shared garage or storage building, tell us where to find it once we arrive at the address. If you prefer to drive it to us, use Bussum as the location on your request. Our address is Kapelstraat 9c, and we can also visit locations in our service area. Send the car\u0027s number plate or VIN and say where you want the work done. The location, vehicle and key type all affect the quote. We\u0027ll need to see your Dutch vehicle registration certificate and a valid ID before making the spare."
+                                                   ]
+                                },
+                                {
+                                    "id":  "explain-how-you-start-the-car-after-storage",
+                                    "h2":  "Explain how you start the car after storage",
+                                    "paragraphs":  [
+                                                       "Describe the working key you take with you when you bring the car out for a drive. Tell us if you use a metal blade or a remote button to get in, or if you can leave the key in your pocket. Making an extra key can involve cutting the blade or programming a transponder, remote or smart key, depending on the model and year. Count the working keys you keep with the car and tell us how many more you want. That count informs the work involved in adding a key. We can assist with most Rolls-Royce models. Provide the make, model and year so we can check your car promptly."
+                                                   ]
+                                }
+                            ],
+               "models":  [
+                              {
+                                  "id":  "phantom",
+                                  "name":  "Phantom",
+                                  "text":  "If the Phantom stays in storage between outings, tell us where the car will be available for the work. Add its year when you enquire about a spare."
+                              },
+                              {
+                                  "id":  "ghost",
+                                  "name":  "Ghost",
+                                  "text":  "For a Ghost spare key, check whether you need to hold the current key when starting the engine. Describe that step and how you lock the car after a drive."
+                              },
+                              {
+                                  "id":  "cullinan",
+                                  "name":  "Cullinan",
+                                  "text":  "When ordering an additional key for a Cullinan, say how often you expect to use it. List the functions you need on a typical outing."
+                              }
+                          ],
+               "faq":  [
+                           {
+                               "q":  "Can I request a spare when the Phantom is stored away from home?",
+                               "a":  "Give the address where the Phantom will be available. You can request a visit if it is within our service area."
+                           },
+                           {
+                               "q":  "What if I have two Ghost keys and want a third?",
+                               "a":  "Say that both current keys work and that you want one extra. Mention any differences in how the keys operate."
+                           },
+                           {
+                               "q":  "Which details identify my Cullinan for a spare key request?",
+                               "a":  "Send the model year and either the VIN or number plate, plus a description of how your current key works."
+                           }
+                       ],
+               "imageAlt":  "Key and generic passenger car shown without logos"
+           }
+}

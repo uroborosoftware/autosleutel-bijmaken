@@ -1,16 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title tagline">
-  <title id="title">Autosleutel Kwijt</title>
-  <desc id="tagline">Nieuwe autosleutel, ook zonder reserve · 24/7</desc>
-  <rect width="1200" height="630" fill="#0b0d10"/>
-  <g transform="translate(80 104) scale(3)">
-    <rect width="40" height="40" fill="#d42a24"/>
-    <circle cx="13" cy="20" r="7" fill="none" stroke="#0b0d10" stroke-width="3.2"/>
-    <circle cx="13" cy="20" r="2" fill="#0b0d10"/>
-    <path d="M20 20h14M28 20v5M32 20v3.5" stroke="#0b0d10" stroke-width="3.2" stroke-linecap="square" fill="none"/>
-  </g>
-  <g font-family="Archivo, sans-serif">
-    <text x="80" y="352" fill="#f3f1ec" font-size="94" font-weight="750">Autosleutel Kwijt</text>
-    <text x="80" y="430" fill="#d42a24" font-size="40">Nieuwe autosleutel, ook zonder reserve · 24/7</text>
-  </g>
-  <rect x="80" y="516" width="120" height="4" fill="#d42a24"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title tagline"><title id="title">Autosleutel Bijmaken</title><desc id="tagline">Reservesleutel of extra autosleutel bijmaken · 24/7</desc><rect width="1200" height="630" fill="#101010"/>
+<g transform="translate(80 104) scale(3)"><rect width="40" height="40" rx="9" fill="#101010"/><g fill="none" stroke-width="2.8" stroke-linecap="round"><g stroke="#e2600f" transform="translate(3 -6)"><circle cx="11" cy="22" r="5"/><path d="M16 22h15M27 22v3.5M30.5 22v2.5"/></g><g stroke="#fff"><circle cx="11" cy="22" r="5"/><path d="M16 22h15M27 22v3.5M30.5 22v2.5"/></g></g></g>
+<g font-family="Inter, sans-serif"><text x="80" y="352" fill="#ffffff" font-size="92" font-weight="500" letter-spacing="-3">Autosleutel Bijmaken</text><text x="80" y="430" fill="#e2600f" font-size="38">Reservesleutel of extra autosleutel bijmaken · 24/7</text></g><circle cx="88" cy="520" r="8" fill="#e2600f"/></svg>

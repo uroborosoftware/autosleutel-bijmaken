@@ -1,0 +1,93 @@
+{
+  "slug": "leiden",
+  "nl": {
+    "seoTitle": "Een extra autosleutel laten maken in Leiden",
+    "metaDescription": "Een auto met één sleutel gekocht in Leiden? Laat een reserve bijmaken bij de auto, bijvoorbeeld in de Merenwijk. Vraag een prijsopgave aan met je gegevens.",
+    "h1": "Autosleutel bijmaken in Leiden",
+    "intro": "Heb je bij de aankoop van je auto één sleutel meegekregen en staat de auto nu in Leiden? Laat een reservesleutel maken bij de auto, bijvoorbeeld op de parkeerplek in de Merenwijk waar je hem doorgaans neerzet.",
+    "sections": [
+      {
+        "id": "aankoop-met-een-sleutel",
+        "h2": "Regel een reserve na de aankoop van je auto",
+        "paragraphs": [
+          "Bij een pas gekochte auto komt het bijmaken van een sleutel makkelijk onderaan de lijst terecht. Toch is dit een goed moment om vast te leggen welke functies de meegeleverde sleutel heeft. Kijk bijvoorbeeld of er een uitklapbare sleutelbaard aan zit, welke knoppen erop staan en of je zonder knopdruk kunt instappen. Geef voor de aanvraag ook aan of dit het enige werkende exemplaar is. Bij het maken van de reserve kunnen zowel het frezen van de sleutelbaard als het programmeren van de elektronica nodig zijn, afhankelijk van de auto en de sleutel.",
+          "Heb je van de verkoper zowel een werkende sleutel als een los exemplaar meegekregen waarvan je de functies nog niet hebt getest? Geef in je bericht aan welke sleutel de auto daadwerkelijk start en welke je dagelijks gebruikt."
+        ]
+      },
+      {
+        "id": "parkeren-bij-de-singels",
+        "h2": "Kies een herkenbare parkeerlocatie in Leiden",
+        "paragraphs": [
+          "Rond de Leidse singels kan de auto op een andere straat staan dan je woning. Gebruik het adres bij de parkeerplek, zeker als een brug of het water de hoek van de straat onduidelijk maakt. Staat je auto in een garage in het centrum, zet dan ook de garagenaam bij je aanvraag. Bij een terrein in de Merenwijk met meerdere toegangen helpt het om te vermelden via welke straat je bij de auto komt. Laat het weten als je de auto voor de afspraak op een andere plek neerzet."
+        ]
+      },
+      {
+        "id": "voorbereiding-leiden",
+        "h2": "Leg de gegevens van je nieuwe aankoop klaar",
+        "paragraphs": [
+          "Handig na een aankoop is om het merk, het model en het bouwjaar direct bij de hand te hebben voor de prijsopgave. Voeg het kenteken of VIN toe, omschrijf het sleuteltype en geef door hoeveel werkende en extra sleutels het betreft. De parkeerlocatie in Leiden telt mee voor de prijs op aanvraag, naast de auto en het type sleutel. Houd voor het bijmaken het kentekenbewijs van de auto en een geldig identiteitsbewijs klaar. Je kunt ook met de auto en de werkende sleutel naar Kapelstraat 9c in Bussum komen."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ik heb een auto met één sleutel gekocht en parkeer in de Merenwijk. Kunnen jullie daar komen?",
+        "a": "We kunnen naar de auto in de Merenwijk komen voor het bijmaken van een reserve. Geef de toegang tot het parkeerterrein door als er meerdere ingangen zijn."
+      },
+      {
+        "q": "Hoe omschrijf ik een parkeerplek bij een Leidse singel?",
+        "a": "Stuur de straatnaam bij de auto en voeg een nabijgelegen huisnummer of de naam van de brug toe als herkenningspunt."
+      },
+      {
+        "q": "Kan ik een afspraak in Leiden regelen voordat ik weet welke plek in de garage vrij is?",
+        "a": "Vermeld bij de aanvraag de naam van de garage en geef verdieping en vaknummer door zodra de auto daar staat."
+      }
+    ],
+    "imageAlt": "Illustratie van een uitklapbare autosleutel"
+  },
+  "en": {
+    "seoTitle": "Spare keys for a used car in Leiden",
+    "metaDescription": "Bought a car with one key in Leiden? Arrange a spare at your car, from the streets near the city centre to the Merenwijk. Send us your details for a quote.",
+    "h1": "Spare car key in Leiden",
+    "intro": "If you recently bought a used car in Leiden, check which key came with it while you are getting familiar with the vehicle. Autosleutel Bijmaken can make a spare at the car, whether you keep it in the Merenwijk or park near the city centre.",
+    "sections": [
+      {
+        "id": "used-car-key",
+        "h2": "Work out what came with the car",
+        "paragraphs": [
+          "Take a look at the key the seller handed over. A visible metal blade, a folding blade and a button-operated remote are details you can put in your enquiry. Mention whether you start the car with the key in the ignition or use a start button. That information helps describe the spare you want for the vehicle. Depending on the key and car, the work may include cutting a blade and programming a transponder, remote or keyless functions. Keep the working key available when you bring the car to the agreed meeting point.",
+          "If the seller gave you a loose remote as well as a key, say which item actually starts the car. Note which one you can bring to the parking spot for the visit."
+        ]
+      },
+      {
+        "id": "city-parking",
+        "h2": "Describe the spot as someone arriving would see it",
+        "paragraphs": [
+          "For a visit near the singels, the waterways around Leiden’s old centre, include the street on which the car is actually parked. If you have moved it from your home address, give the nearest building number at the new spot. For a garage, use the name on the entrance sign and add the level or bay. If you are arranging the appointment in a shared car park in the Merenwijk, mention the street entrance you normally take. Those details help us discuss the meeting point before you bring the key to the car."
+        ]
+      },
+      {
+        "id": "quote-after-purchase",
+        "h2": "Use your vehicle details to ask for a quote",
+        "paragraphs": [
+          "Send the make, model and year of your car with its registration number or VIN. Describe the key you received and say how many working ones you have and how many additional ones you are ordering. Include where the vehicle will be in Leiden so the quote takes account of the location as well as the car and key type. For the ownership check before the work starts, have the Dutch vehicle registration certificate and valid identification available. There is also the option of bringing the car to Kapelstraat 9c in Bussum."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "My car is near a singel in Leiden. Is the canal name enough?",
+        "a": "Add the street where the vehicle stands and a nearby number so the location is clear from the road."
+      },
+      {
+        "q": "Can I have a spare made at my shared car park in the Merenwijk?",
+        "a": "We visit cars in the Merenwijk. Tell us where to meet you and which entrance serves your part of the car park."
+      },
+      {
+        "q": "Which details should I send from a garage in central Leiden?",
+        "a": "Use the name on the garage sign and follow up with the floor and marked space when you have parked."
+      }
+    ],
+    "imageAlt": "Illustration of a folding car key"
+  }
+}

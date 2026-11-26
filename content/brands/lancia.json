@@ -1,0 +1,115 @@
+{
+  "slug": "lancia",
+  "nl": {
+    "seoTitle": "Lancia sleutel bijmaken | Vraag een prijsopgave aan",
+    "metaDescription": "Een extra sleutel voor je Lancia laten maken? Beschrijf je huidige sleutel en geef het model, bouwjaar en de locatie door voor een passende prijsopgave.",
+    "h1": "Lancia sleutel bijmaken",
+    "intro": "Wil je bij een oudere Lancia een tweede sleutel houden voor ritten in het weekend? Kijk bij de sleutel die je gebruikt hoe je de auto bedient en of je nog een werkend exemplaar hebt liggen.",
+    "sections": [
+      {
+        "id": "sleuteltype",
+        "h2": "Begin bij de sleutel van je oudere Lancia",
+        "paragraphs": [
+          "Bij een oudere Lancia kan de sleutel een eenvoudig uiterlijk hebben. Een metalen blad vertelt op zichzelf weinig over de aanwezigheid van een transponder, die bij het starten een rol kan spelen. Kijk of je losse knoppen op de sleutel hebt en of je het blad in het contact gebruikt. Met het model, bouwjaar en de uitvoering kunnen we gerichter beoordelen welk type reservesleutel bij de auto past.",
+          "Gebruik je de Lancia vooral in het weekend, dan is het praktisch om ook een sleutel die al langer in een la ligt te controleren. Noteer of hij de deur bedient, of de auto ermee start en of eventuele knoppen werken. Vermeld vervolgens hoeveel volledig werkende sleutels je hebt. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+        ]
+      },
+      {
+        "id": "prijsopgave",
+        "h2": "Slijpen en programmeren voor jouw uitvoering",
+        "paragraphs": [
+          "Bij het bijmaken van een Lancia-sleutel met een blad kan dat blad worden geslepen. Afhankelijk van de uitvoering kan ook programmering voor de transponder of afstandsbediening nodig zijn. Heeft je Lancia een sleutel voor bediening zonder het blad te gebruiken, beschrijf dan hoe je met die sleutel de auto ontgrendelt en start.",
+          "Vraag de prijs aan met het kenteken of VIN, het type sleutel, het aantal extra exemplaren dat je wilt en de plek waar de auto staat. De auto, de sleutel en de locatie bepalen de prijs. Vooraf controleren we het kentekenbewijs en je geldige identiteitsbewijs. Je kunt de Lancia naar ons adres in Bussum brengen of een afspraak op locatie aanvragen binnen het werkgebied."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "ypsilon",
+        "name": "Ypsilon",
+        "text": "Een tweede Ypsilon-sleutel aanvragen begint bij de sleutel waarmee je nu rijdt. Geef aan of het blad vastzit of uitklapt en of er knoppen op de behuizing zitten."
+      },
+      {
+        "id": "delta",
+        "name": "Delta",
+        "text": "Wil je een reserve voor je Delta, geef dan het bouwjaar en de uitvoering door zoals die op je voertuiggegevens staan. Vertel ook of je een afstandsbediening gebruikt bij het ontgrendelen."
+      },
+      {
+        "id": "musa",
+        "name": "Musa",
+        "text": "Als je voor een Musa een extra sleutel wilt, vermeld dan welke sleutel je dagelijks gebruikt. Heb je nog een tweede exemplaar, beschrijf dan of je daarmee ook kunt starten."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mijn Lancia-sleutel heeft geen knoppen. Welke gegevens zijn nodig?",
+        "a": "Geef het bouwjaar door en vertel of je de sleutel zowel in het portier als in het contact gebruikt. We beoordelen bij jouw uitvoering of er naast het slijpen ook programmeerwerk nodig is."
+      },
+      {
+        "q": "Moet ik de oude reservesleutel van mijn Lancia meetellen?",
+        "a": "Vermeld hem apart als je twijfelt of hij werkt. Vertel of hij de deur bedient, de motor start en eventuele afstandsbediening ondersteunt."
+      },
+      {
+        "q": "Kan ik een extra sleutel aanvragen voor een Lancia die in de stalling staat?",
+        "a": "Geef de stallingslocatie door bij je aanvraag. Binnen het werkgebied kun je een afspraak bij de auto aanvragen en je kunt ook met de auto naar Bussum komen."
+      }
+    ],
+    "imageAlt": "Illustratie van een autosleutel met metalen blad naast een auto zonder logo"
+  },
+  "en": {
+    "seoTitle": "Spare Lancia car key | Request a quote",
+    "metaDescription": "Request a quote for a spare Lancia key in the Netherlands. Include the model, year and how you use the current key so we can assess your requirements.",
+    "h1": "Spare Lancia car key",
+    "intro": "A spare can make an older Lancia easier to share or take out of storage. Check what your working key does before you ask for a quote, especially if you have a second key that has sat unused for a while.",
+    "sections": [
+      {
+        "id": "key-type",
+        "h2": "Check what each Lancia key actually does",
+        "paragraphs": [
+          "Start with the key you trust for a drive. Note whether it has a fixed or folding blade, whether you turn it in the ignition and whether it has remote buttons. If your Lancia uses a different setup, such as a key you carry while starting the car, describe that instead. Include the model and year so we can assess the key against the vehicle you own.",
+          "If you have another key in storage, check its functions separately before counting it as a working spare. A key that turns in the door can still need a separate check at the ignition. Where the car uses a transponder, making a spare can involve both cutting the blade and programming the chip. If you use remote locking, tell us whether you want that function on the new key. We help with most models; send us the make, model and year for a quick check."
+        ]
+      },
+      {
+        "id": "quote",
+        "h2": "Requesting a quote for a car you keep in storage",
+        "paragraphs": [
+          "If the Lancia spends much of its time in a garage or storage unit, give us the location where you would want the work done. Tell us the registration number or VIN, your key type, the number of working keys and how many extras you want. We quote on request based on the car, key type and location.",
+          "You can visit our address in Bussum or request a visit to the stored vehicle within our service area. Have valid ID and the Dutch vehicle registration certificate available for the ownership check before we make the spare."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "ypsilon",
+        "name": "Ypsilon",
+        "text": "Tell us whether you lock your Ypsilon with the blade or with remote buttons. That helps us assess the key you want to keep as a backup."
+      },
+      {
+        "id": "delta",
+        "name": "Delta",
+        "text": "When you request a spare Delta key, identify the car using the details on its registration certificate. Add how the key is used to start the engine."
+      },
+      {
+        "id": "musa",
+        "name": "Musa",
+        "text": "For a second Musa key, list any features you want to use from the driver's seat or outside the car. Mention whether the key you already have is the one you normally drive with."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a spare for a Lancia with a plain metal blade need programming?",
+        "a": "That depends on the car's key system. Send the vehicle details and describe how your current key starts the car so we can assess whether a transponder is involved."
+      },
+      {
+        "q": "What if my Lancia has two keys that do different things?",
+        "a": "Tell us which one starts the engine and how each one operates the locks. We can use those details when assessing the extra key you need."
+      },
+      {
+        "q": "Can I request a Lancia spare before taking it out of storage?",
+        "a": "Include the address where the car is stored and say how many keys currently work. You can request a visit there if the car is within our service area."
+      }
+    ],
+    "imageAlt": "Illustration of a metal-bladed car key beside a vehicle with no badge"
+  }
+}

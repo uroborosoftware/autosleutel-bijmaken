@@ -1,0 +1,121 @@
+{
+  "slug": "jaguar",
+  "nl": {
+    "seoTitle": "Jaguar sleutel bijmaken voor een tweede bestuurder",
+    "metaDescription": "Deel je een Jaguar of wil je thuis een reservesleutel bewaren? Beschrijf hoe je instapt en start, geef het bouwjaar door en vraag een prijsopgave aan.",
+    "h1": "Jaguar sleutel bijmaken",
+    "intro": "Als twee mensen dezelfde Jaguar gebruiken, is het prettig als ieder een eigen sleutel heeft. Kijk voor een extra exemplaar welke functies je dagelijks gebruikt bij het openen en starten.",
+    "sections": [
+      {
+        "id": "afstandsbediening-of-sleutel-op-zak",
+        "h2": "Afstandsbediening of sleutel op zak",
+        "paragraphs": [
+          "De manier waarop je jouw Jaguar gebruikt, vertelt ons meer dan de vorm van de behuizing. Bij een F-Pace kun je bijvoorbeeld opgeven of je tijdens het instappen een knop op de sleutel indrukt of dat je de sleutel in je tas laat. Bij een XF kun je erbij zetten of je voor het starten een sleutelblad gebruikt of een startknop indrukt. Vermeld het bouwjaar naast de modelnaam, omdat de uitvoering bepaalt welk sleuteltype aan de auto gekoppeld is. Als een sleutelblad nodig is, kan het worden geslepen. Daarnaast kunnen de transponder, afstandsbediening of keyless functies programmeerwerk vragen."
+        ]
+      },
+      {
+        "id": "van-gedeelde-sleutel-naar-eigen-exemplaar",
+        "h2": "Van gedeelde sleutel naar eigen exemplaar",
+        "paragraphs": [
+          "Bepaal of de extra Jaguar-sleutel dagelijks meegaat met een tweede bestuurder of thuis als reserve blijft. Controleer welke van je huidige sleutels de auto openen en starten en geef het aantal werkende exemplaren door. Vermeld ook hoeveel extra sleutels je wilt, zodat duidelijk is wat we voor de aanvraag moeten beoordelen. Met merk, model en bouwjaar kunnen we voor de meeste modellen nagaan wat er bij het bijmaken komt kijken. Voeg het kenteken of VIN toe, samen met de locatie van de Jaguar. Je kunt ook naar ons adres in Bussum komen. Een prijsopgave is op aanvraag en hangt af van de auto, het sleuteltype en de locatie."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "xe",
+        "name": "XE",
+        "text": "Gebruik je de XE samen met een andere bestuurder? Geef bij een tweede sleutel aan hoe jullie de auto doorgaans ontgrendelen."
+      },
+      {
+        "id": "xf",
+        "name": "XF",
+        "text": "Voor een XF-reserve is het bouwjaar van belang naast de modelnaam. Beschrijf ook hoe je met de huidige sleutel de motor start."
+      },
+      {
+        "id": "f-pace",
+        "name": "F-Pace",
+        "text": "Wil je een extra F-Pace-sleutel die je op zak kunt houden? Vermeld of je huidige exemplaar zo werkt bij het instappen en starten."
+      },
+      {
+        "id": "i-pace",
+        "name": "I-Pace",
+        "text": "Vertel bij een aanvraag voor een I-Pace-reserve hoe je de auto gebruiksklaar maakt. Geef door welke functies van de bestaande sleutel je op het extra exemplaar verwacht."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mijn Jaguar gaat open met een knop op de sleutel. Is dat automatisch keyless?",
+        "a": "Die knop zegt vooral iets over de afstandsbediening. Vertel ook wat je doet bij het instappen en starten wanneer je de sleutel op zak houdt."
+      },
+      {
+        "q": "Bij mijn Jaguar werkt een sleutel alleen bij de portieren. Hoe geef ik dat op?",
+        "a": "Zet erbij welke sleutel ook start en welke alleen ontgrendelt. Dan is duidelijk welke functies van de bestaande exemplaren werken."
+      },
+      {
+        "q": "Wat neemt de eigenaar mee als de tweede bestuurder de Jaguar gebruikt?",
+        "a": "Vóór het maken van de extra sleutel controleren we het kentekenbewijs en een geldig identiteitsbewijs. Zorg dat die beschikbaar zijn bij de afspraak."
+      }
+    ],
+    "imageAlt": "Illustratie van een autosleutel met een auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Spare Jaguar car key for a second driver",
+    "metaDescription": "Share your Jaguar with another driver? Tell us how your key unlocks and starts the car, then request a quote for an extra key for your model and year.",
+    "h1": "Spare Jaguar car key",
+    "intro": "When two drivers share a Jaguar, handing over one key can dictate who takes the car. A second driver can keep a separate key with the functions they use on a normal trip.",
+    "sections": [
+      {
+        "id": "describe-a-normal-trip-in-the-jaguar",
+        "h2": "Describe a normal trip in the Jaguar",
+        "paragraphs": [
+          "Start with the driver's door. Do you turn a blade, press a button on the fob or leave the fob in a bag as you open the door? Then say how you start the car or make it ready to drive. A photo of the casing can show the buttons, while your description helps establish which of those functions apply to your car. Give the Jaguar model and year so we can check the request against that vehicle. Depending on the setup, an extra key may involve cutting a blade and programming a transponder, remote controls or keyless functions."
+        ]
+      },
+      {
+        "id": "request-a-key-for-the-driver-who-needs-it",
+        "h2": "Request a key for the driver who needs it",
+        "paragraphs": [
+          "Check how many keys are in regular use and whether any stored spares still operate the Jaguar. Give us the working key count, how many new keys you want, and the license plate number or VIN. That tells us both what is available to work from and how many keys the household needs. For most Jaguar models we can check the request using the make, model and year. Tell us where the car will be available in our service area, or ask about bringing it to Bussum. The price is available on request and reflects the vehicle, key type and location. Include a postcode when requesting a visit."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "xe",
+        "name": "XE",
+        "text": "If a second driver needs an XE key, specify how they want to use it. Include the year so we can review the request for that car."
+      },
+      {
+        "id": "xf",
+        "name": "XF",
+        "text": "Planning to keep an XF spare at home? Say whether you start the car from a dashboard button or use a blade in the ignition."
+      },
+      {
+        "id": "f-pace",
+        "name": "F-Pace",
+        "text": "For an F-Pace extra key, say whether the driver needs to press the fob buttons to get in. Describe the starting routine as well."
+      },
+      {
+        "id": "i-pace",
+        "name": "I-Pace",
+        "text": "Ordering a backup for an I-Pace? Describe how you go from a locked car to being ready to drive and mention what the current key does along the way."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I request a Jaguar key if two people use different fob functions?",
+        "a": "List the functions each driver uses and say which ones you need on the spare. Include the model and year so we can check the request."
+      },
+      {
+        "q": "Does a fob that only unlocks my Jaguar count as a working key?",
+        "a": "Describe it separately from the keys that can also start the car. Include both counts so we know what each fob can do."
+      },
+      {
+        "q": "What should we bring if we share the Jaguar and visit Bussum?",
+        "a": "Make sure the Dutch vehicle registration certificate and a valid ID are available for the ownership check. Bring the working key you use to drive there."
+      }
+    ],
+    "imageAlt": "Drawing of a key next to an unbadged passenger car"
+  }
+}

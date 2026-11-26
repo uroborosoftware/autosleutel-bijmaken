@@ -1,0 +1,123 @@
+{
+  "slug": "mazda",
+  "nl": {
+    "seoTitle": "Mazda sleutel bijmaken",
+    "h1": "Mazda sleutel bijmaken",
+    "metaDescription": "Een Mazda gekocht met één sleutel? Beschrijf hoe die werkt, geef het model en bouwjaar door en vraag een prijsopgave aan voor een reservesleutel.",
+    "intro": "Een gebruikte Mazda gekocht met één werkende sleutel? Gebruik die sleutel om na te gaan welk type reserve past bij de manier waarop je de auto bedient.",
+    "sections": [
+      {
+        "id": "van-aankoop-met-n-sleutel-naar-een-reserve",
+        "h2": "Van aankoop met één sleutel naar een reserve",
+        "paragraphs": [
+          "Bekijk bij thuiskomst welke functies je gebruikt op de enige sleutel die bij je Mazda is meegeleverd. Komt er een metalen blad uit de behuizing, druk je op een knop voor de centrale vergrendeling of houd je de sleutel bij je tijdens het starten? Schrijf op wat je ziet en doet. Bij het ene sleuteltype moet er een blad worden gefreesd, terwijl bij een andere uitvoering vooral de elektronische functies van belang zijn. Ook een sleutel met een metalen blad kan een transponder hebben die geprogrammeerd moet worden. Het model en bouwjaar van jouw Mazda helpen bepalen welke onderdelen en programmeerhandelingen bij de aanvraag horen."
+        ]
+      },
+      {
+        "id": "welke-gegevens-bepalen-de-kosten",
+        "h2": "Welke gegevens bepalen de kosten?",
+        "paragraphs": [
+          "Neem voor de aanvraag de voertuiggegevens uit je aankoopdocumenten of van de kentekencard over. Stuur het Mazda-model, het bouwjaar en het kenteken of VIN, samen met je beschrijving van het sleuteltype. Vermeld dat je bij aankoop één werkende sleutel hebt gekregen als dat jouw situatie is. Als er nog een ander exemplaar is, geef aan welke functies daarvan werken. Zet erbij hoeveel extra sleutels je wilt en waar de Mazda staat. De prijs is op aanvraag en hangt samen met de auto, het type sleutel en de locatie waar het werk plaatsvindt. Voor het maken van de reserve vragen we om je kentekenbewijs en een geldig identiteitsbewijs.",
+          "Voor de meeste Mazda-modellen kunnen we helpen. Geef merk, model en bouwjaar door om jouw uitvoering te laten beoordelen."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "mazda2",
+        "name": "Mazda2",
+        "text": "Wil je de enige meegeleverde Mazda2-sleutel laten bijmaken? Noteer of je een sleutelblad uitklapt en hoe je de auto start."
+      },
+      {
+        "id": "mazda3",
+        "name": "Mazda3",
+        "text": "Beschrijf voor een Mazda3 of je de afstandsbediening gebruikt om in te stappen. Vermeld ook of de sleutel tijdens het starten op een bepaalde plek moet zijn."
+      },
+      {
+        "id": "cx-5",
+        "name": "CX-5",
+        "text": "Vraag je een tweede CX-5-sleutel aan, vertel dan hoe de achterklep wordt bediend. Geef aan of je daarvoor een knop op de huidige sleutel gebruikt."
+      },
+      {
+        "id": "mx-5",
+        "name": "MX-5",
+        "text": "Noteer bij het aanvragen van een MX-5-reserve hoe je de portieren ontgrendelt en welke startbediening je gebruikt. Voeg het kenteken of VIN toe om de aanvraag aan de juiste auto te koppelen."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Moet ik bij mijn pas gekochte Mazda de enige sleutel meenemen?",
+        "a": "Neem de werkende Mazda-sleutel mee als je naar Bussum komt, zodat die samen met de auto als uitgangspunt kan dienen."
+      },
+      {
+        "q": "Kan een Mazda met een klapsleutel ook programmeerwerk nodig hebben?",
+        "a": "Dat hangt af van de uitvoering. Naast het frezen van het blad kunnen de transponder en afstandsbediening onderdeel zijn van het bijmaken."
+      },
+      {
+        "q": "Waar haal ik de gegevens voor mijn aanvraag vandaan?",
+        "a": "Gebruik voor jouw Mazda de aankoopdocumenten of de kentekencard en vul die voertuiggegevens aan met wat je aan de werkende sleutel ziet."
+      }
+    ],
+    "imageAlt": "Illustratie van een klapsleutel naast een neutrale auto"
+  },
+  "en": {
+    "seoTitle": "Spare Mazda car key",
+    "h1": "Spare Mazda car key",
+    "metaDescription": "Bought a used Mazda with one working key? Send the model, year and a description of how the key works to request a quote for an additional key.",
+    "intro": "A used Mazda sometimes comes with a single working key. You can use it to describe what you need when asking about a spare for your car.",
+    "sections": [
+      {
+        "id": "check-the-key-that-came-with-your-mazda",
+        "h2": "Check the key that came with your Mazda",
+        "paragraphs": [
+          "Before putting the paperwork from the purchase away, note the exact model and year and take a look at the key you received. Does a blade fold out of the casing? Is there a separate remote, or can you start the car with the key still in your pocket? These details help identify the type of spare to discuss. A conventional metal blade can be copied by cutting it to fit, and a key with a transponder may also need programming so the car recognises it at start-up. Your Mazda’s model and year help us assess the cutting and programming involved."
+        ]
+      },
+      {
+        "id": "put-the-purchase-details-to-use",
+        "h2": "Put the purchase details to use",
+        "paragraphs": [
+          "To get a quote, send your Mazda’s model, year and registration number or VIN, plus a description of the key. Tell us how many keys work and how many additional ones you would like. If the seller gave you a second key that only does some of what the main one does, say which features still work. Include where you keep the car now, since the quote depends on the vehicle, the key type and the location. If you plan to come to Bussum, mention that in the request. Before making a key, we check your Dutch vehicle registration certificate and a valid form of identification.",
+          "We can help with most Mazda models. Send the make, model and year so we can check the details of yours."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "mazda2",
+        "name": "Mazda2",
+        "text": "If your Mazda2 came with a folding key, mention how you use the blade as well as the buttons. That gives us a fuller picture of the spare you are after."
+      },
+      {
+        "id": "mazda3",
+        "name": "Mazda3",
+        "text": "For a Mazda3 spare, describe what you do between unlocking the car and starting it. Tell us whether you insert the key or keep it on you."
+      },
+      {
+        "id": "cx-5",
+        "name": "CX-5",
+        "text": "Check whether you use a button on your CX-5 key to operate the tailgate. Include that feature if you want it on the extra key."
+      },
+      {
+        "id": "mx-5",
+        "name": "MX-5",
+        "text": "When asking for an MX-5 spare, give the registration number or VIN from your paperwork. Describe the key you use for regular drives and how it starts the car."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I get a quote using the details from my Mazda purchase?",
+        "a": "Yes, send the model and year with the registration number or VIN, then add what you know about the key and its functions."
+      },
+      {
+        "q": "How do I tell you that my Mazda has a folding key?",
+        "a": "Describe the blade folding into the casing and list the buttons you use. Add how you start the engine so we can assess the work for the spare."
+      },
+      {
+        "q": "What if the second Mazda key I received only works for some things?",
+        "a": "Say which functions work on each key and tell us which functions you expect from the spare."
+      }
+    ],
+    "imageAlt": "Folding key beside a generic car in an illustration"
+  }
+}

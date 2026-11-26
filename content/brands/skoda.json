@@ -1,0 +1,125 @@
+{
+  "slug": "skoda",
+  "nl": {
+    "seoTitle": "Een reservesleutel voor je Škoda",
+    "metaDescription": "Wil je een Škoda-reservesleutel voor woon-werkritten en gezinsgebruik? Geef aan welke functies je wilt behouden en vraag een prijsopgave op maat aan.",
+    "h1": "Škoda sleutel bijmaken",
+    "intro": "Gebruik je je Škoda dagelijks voor woon-werkverkeer en gezinsritten? Met een reserve op een vaste plek kan een andere bestuurder de auto gebruiken wanneer de dagelijkse sleutel met jou mee is.",
+    "sections": [
+      {
+        "id": "huidige-sleutel",
+        "h2": "Van dagelijkse sleutel naar bruikbare reserve",
+        "paragraphs": [
+          "Kijk eerst welke handelingen bij jouw Škoda bij de sleutel horen. Open je de achterklep met een eigen knop, ontgrendel je de auto via de handgreep of gebruik je een sleutelblad in het contact? Beschrijf de functies die je ook op de extra sleutel wilt gebruiken. Bij een mechanische sleutel kan het blad worden geslepen of gefreesd. Afhankelijk van de uitvoering kan er ook een transponder, afstandsbediening of keyless sleutel geprogrammeerd moeten worden.",
+          "Een Fabia, Octavia of andere Škoda kan afhankelijk van model en bouwjaar een ander sleuteltype gebruiken. Ook sleutels die op elkaar lijken kunnen andere functies hebben. Voor de meeste modellen kunnen we bekijken wat het bijmaken vraagt. Geef ons het merk, het model en het bouwjaar om jouw Škoda te laten beoordelen."
+        ]
+      },
+      {
+        "id": "prijsopgave",
+        "h2": "Deze gegevens maken de aanvraag concreet",
+        "paragraphs": [
+          "Maak een overzicht van de sleutels die de Škoda nu kunnen starten. Ligt er nog een sleutel in een lade, controleer dan wat je ermee kunt voordat je hem meetelt. Vermeld hoeveel werkende exemplaren je hebt en hoeveel extra sleutels je wilt laten maken. Beschrijf ook het sleuteltype dat je dagelijks gebruikt.",
+          "Stuur je kenteken of VIN en de locatie van de auto mee. Vermeld of je met de Škoda naar Bussum komt of de afspraak bij de auto in het werkgebied wilt laten plaatsvinden. De auto, het sleuteltype en die locatie bepalen de prijsopgave. Voor het bijmaken controleren we je kentekenbewijs en een geldig identiteitsbewijs."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "fabia",
+        "name": "Fabia",
+        "text": "Wil je een Škoda Fabia-sleutel laten bijmaken, kijk dan of je met een sleutelblad of startknop start. Geef door of je de portieren met knoppen op de bestaande sleutel vergrendelt."
+      },
+      {
+        "id": "octavia",
+        "name": "Octavia",
+        "text": "Vertel bij een Škoda Octavia-reserve of je de achterklep apart bedient met de sleutel. Vermeld daarnaast of je bij het instappen op de sleutel drukt of de handgreep gebruikt terwijl de sleutel in je zak zit."
+      },
+      {
+        "id": "superb",
+        "name": "Superb",
+        "text": "Beschrijf voor een tweede Škoda Superb-sleutel hoe je de auto ontgrendelt wanneer de sleutel in je jas zit. Voeg het bouwjaar toe zodat we de gewenste bediening bij jouw uitvoering kunnen beoordelen."
+      },
+      {
+        "id": "kodiaq",
+        "name": "Kodiaq",
+        "text": "Geef voor een Škoda Kodiaq-sleutel door hoeveel werkende sleutels het gezin nu gebruikt. Zet erbij welke functies bij instappen, starten en laden op de reserve nodig zijn."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hoe geef ik de achterklepbediening van mijn Škoda door?",
+        "a": "Vermeld of je de achterklep met een aparte knop op de sleutel bedient. Geef aan of je die functie ook op de reserve wilt."
+      },
+      {
+        "q": "Kan ik mijn oude Škoda-reserve meetellen als alleen de knoppen nog werken?",
+        "a": "Vermeld apart dat de knoppen reageren. Geef bij het aantal werkende sleutels op hoeveel exemplaren de auto kunnen starten."
+      },
+      {
+        "q": "Welke informatie helpt als ik mijn Škoda met de handgreep ontgrendel?",
+        "a": "Beschrijf of de huidige sleutel daarbij in je tas of zak kan blijven en hoe je vervolgens start. Voeg model en bouwjaar toe."
+      }
+    ],
+    "imageAlt": "Autosleutel met knop voor de achterklep naast een auto zonder logo"
+  },
+  "en": {
+    "seoTitle": "A spare key for your Škoda",
+    "metaDescription": "Need a spare for the family Škoda? Request a quote and tell us if the extra key needs a boot button, remote locking or keyless entry as well as starting.",
+    "h1": "Spare Škoda car key",
+    "intro": "If your Škoda doubles as a commuter car and the family runabout, a spare can stay at home for whoever needs the car next. Think about which features they will use when carrying bags or loading the boot.",
+    "sections": [
+      {
+        "id": "current-key",
+        "h2": "Choose the functions the spare needs",
+        "paragraphs": [
+          "Note whether you use a dedicated boot button, press the remote to unlock everything or get in while the key stays in your bag. Then describe how you start the car. Knowing what you do on a typical day helps us assess whether your spare needs a cut blade, a programmed transponder for starting, remote buttons or keyless functions.",
+          "A Fabia and an Octavia can call for different work, and the vehicle year and equipment matter even within one model. Two similar cases alone tell us little about what a spare needs to do. We help with most Škoda models and can check your car from its make, model and year."
+        ]
+      },
+      {
+        "id": "request-a-quote",
+        "h2": "Check the spare you already have before requesting another",
+        "paragraphs": [
+          "If there is an old key in the house, check whether it starts the Škoda and which remote functions still work. Give us the number of keys that currently start the car and the number of extra keys you would like. Include your current key type and any features you want the duplicate to support.",
+          "Send the vehicle registration number or VIN and the location where you would like the work done. You can bring the car to Bussum or ask about a visit to the vehicle in the service area. The price is on request and reflects the car, key type and location. We check your Dutch vehicle registration certificate and a valid ID before making the key."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "fabia",
+        "name": "Fabia",
+        "text": "For a Škoda Fabia key copy, report how you start the car and whether the present key folds out. Specify if you want remote locking on the duplicate."
+      },
+      {
+        "id": "octavia",
+        "name": "Octavia",
+        "text": "For an Octavia spare, list the features you use when loading the boot and getting into the car. Tell us whether anyone who uses the spare needs the same controls."
+      },
+      {
+        "id": "superb",
+        "name": "Superb",
+        "text": "If you are requesting an extra Škoda Superb key, explain whether it stays in your jacket when you unlock the car. Include the year and specify how you start it."
+      },
+      {
+        "id": "kodiaq",
+        "name": "Kodiaq",
+        "text": "For a Kodiaq duplicate, tell us how many keys currently start the car. Describe how you normally unlock it when your hands are full."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I ask for the boot function on a Škoda spare?",
+        "a": "Say whether your current key has a separate boot button and whether that function matters to the person using the spare."
+      },
+      {
+        "q": "Does my old Škoda remote count if it only unlocks the car?",
+        "a": "Mention it in the enquiry and state that it works for unlocking. Give a separate count of the keys that can start the car."
+      },
+      {
+        "q": "What should I tell you if my Škoda unlocks at the door handle?",
+        "a": "Explain where the key is when you touch the handle and what you do to start the engine. Give the vehicle year alongside the model."
+      }
+    ],
+    "imageAlt": "Illustration of a car key with a boot button beside an unbranded vehicle"
+  }
+}

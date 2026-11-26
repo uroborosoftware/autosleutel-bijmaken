@@ -1,0 +1,123 @@
+{
+  "slug": "maserati",
+  "nl": {
+    "seoTitle": "Maserati sleutel bijmaken",
+    "h1": "Maserati sleutel bijmaken",
+    "metaDescription": "Een extra sleutel aanvragen voor je Maserati? Geef door welke functies je wilt gebruiken, vermeld waar de auto staat en vraag een prijsopgave aan.",
+    "intro": "Een Maserati die je afwisselend met iemand anders rijdt, kan baat hebben bij een tweede sleutel. Beschrijf bij de aanvraag welke functies jullie allebei nodig hebben.",
+    "sections": [
+      {
+        "id": "een-tweede-sleutel-voor-gedeeld-gebruik",
+        "h2": "Een tweede sleutel voor gedeeld gebruik",
+        "paragraphs": [
+          "Rijd je zelf meestal met de Maserati, maar gebruikt iemand anders de auto in het weekend? Met een eigen sleutel hoeft die bestuurder geen overdracht te regelen. Kijk bij de aanvraag naar de handelingen die jullie allebei uitvoeren. Geef aan of je op de afstandsbediening drukt, de sleutel bij je draagt om in te stappen of een metalen blad gebruikt. Beschrijf ook hoe je start. Bij een sleutel met een uitneembaar blad kun je aangeven of je dat onderdeel eveneens in de reserve wilt hebben. Afhankelijk van het model en bouwjaar kan het werk bestaan uit het frezen van het blad en het programmeren van de transponder, afstandsbediening of keyless sleutel."
+        ]
+      },
+      {
+        "id": "een-prijsopgave-voor-jouw-maserati",
+        "h2": "Een prijsopgave voor jouw Maserati",
+        "paragraphs": [
+          "Geef bij de prijsaanvraag het exacte model, het bouwjaar en het kenteken of VIN op. Vermeld hoeveel sleutels momenteel werken en hoeveel extra exemplaren je wilt. Heb je twee exemplaren waarvan er maar één alle gewenste functies uitvoert? Beschrijf ze afzonderlijk. Dat helpt om vast te stellen welke sleutel als uitgangspunt kan dienen en welke functies de reserve moet krijgen. De prijs is op aanvraag en hangt af van de auto, het sleuteltype en de locatie. Kies of je de auto in Bussum wilt aanbieden of dat je binnen ons werkgebied liever op de standplaats afspreekt. Voor het bijmaken controleren we je kentekenbewijs en een geldig identiteitsbewijs.",
+          "Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "ghibli",
+        "name": "Ghibli",
+        "text": "Wil je de Ghibli met twee bestuurders delen? Geef aan of de tweede bestuurder dezelfde functies nodig heeft voor instappen, starten en de bagageruimte."
+      },
+      {
+        "id": "levante",
+        "name": "Levante",
+        "text": "Vraag je een reserve aan voor een Levante die op een vaste plek gestald staat? Vermeld het adres van de stalling en beschrijf hoe je de auto met de huidige sleutel start."
+      },
+      {
+        "id": "quattroporte",
+        "name": "Quattroporte",
+        "text": "Noteer bij een Quattroporte welke handeling je uitvoert om in te stappen. Vermeld ook of er een uitneembaar sleutelblad bij de huidige sleutel zit."
+      },
+      {
+        "id": "granturismo",
+        "name": "GranTurismo",
+        "text": "Heb je bij de GranTurismo twee sleutels met verschillende functies? Geef aan welke je normaal gebruikt, zodat duidelijk is wat je van het extra exemplaar verwacht."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een Maserati-reservesleutel aanvragen voor een tweede bestuurder?",
+        "a": "Ja, vermeld voor jouw Maserati welke functies die bestuurder gebruikt en hoeveel exemplaren jullie willen laten bijmaken."
+      },
+      {
+        "q": "Hoe beschrijf ik keyless gebruik bij mijn Maserati?",
+        "a": "Vertel wat de auto doet als je de sleutel bij je draagt en geef afzonderlijk aan hoe je instapt en start."
+      },
+      {
+        "q": "Kan het bijmaken bij de stalling van mijn Maserati?",
+        "a": "Geef het stallingsadres en de bereikbaarheid van de auto door als je binnen ons werkgebied op locatie wilt afspreken."
+      }
+    ],
+    "imageAlt": "Autosleutel naast een auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Spare Maserati car key",
+    "h1": "Spare Maserati car key",
+    "metaDescription": "Need a spare key for your Maserati? Tell us where the car is kept and which features you use on the existing key, then request a quote for your spare.",
+    "intro": "If someone else will be driving your Maserati regularly, a spare can make the handover simpler. Use the key you have now to check which features you want on the second one.",
+    "sections": [
+      {
+        "id": "what-should-the-spare-do-on-a-normal-drive",
+        "h2": "What should the spare do on a normal drive?",
+        "paragraphs": [
+          "Think through a trip in your Maserati from the moment you walk up to it. Do you press a button to unlock it, or can you leave the key in your bag? Does starting the car involve a separate step with the key? If you use a button for the boot, include that in your description. Mention any removable metal blade as well. The model and year help identify what work may be needed. Cutting a blade and programming a transponder, remote control or smart key are different parts of making a spare, and the combination depends on the car and key you have."
+        ]
+      },
+      {
+        "id": "tell-us-where-the-maserati-is-kept",
+        "h2": "Tell us where the Maserati is kept",
+        "paragraphs": [
+          "If the car is kept away from home, use its actual location when requesting a quote. You can arrange a visit within our service area or bring the Maserati to Kapelstraat 9c in Bussum. The location, vehicle and key type all affect the quote. Send the model, year and registration number or VIN, along with a count of working keys and the number of spares you want. If one of your keys has fewer working features, describe that separately so we know what you use on a typical drive. Have your Dutch vehicle registration certificate and valid ID available for us to check before making the spare.",
+          "We help with most models; send us the make, model and year for a quick check."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "ghibli",
+        "name": "Ghibli",
+        "text": "For a Ghibli shared with another driver, list the controls you each use. Include any button you use regularly to access the boot."
+      },
+      {
+        "id": "levante",
+        "name": "Levante",
+        "text": "Tell us if the Levante is kept at an address other than your own. Add the way you start it to the details for the spare."
+      },
+      {
+        "id": "quattroporte",
+        "name": "Quattroporte",
+        "text": "When asking about a Quattroporte spare, check whether your existing key contains a removable blade. Mention how you normally unlock the car as well."
+      },
+      {
+        "id": "granturismo",
+        "name": "GranTurismo",
+        "text": "If you take your GranTurismo out occasionally, tell us which key you reach for when you do. Describe what it does so we can assess the spare you want."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I request more than one spare for my Maserati?",
+        "a": "Include the total you want in your quote request, along with the number of keys you already use with the Maserati."
+      },
+      {
+        "q": "How do I describe the buttons on a Maserati key?",
+        "a": "Say what you use each button for and mention any features that work while the key stays in your pocket or bag."
+      },
+      {
+        "q": "Can I bring a Maserati in from storage for a spare?",
+        "a": "You can bring the car to our address in Bussum. Include that preference when you ask for a quote."
+      }
+    ],
+    "imageAlt": "Illustration of a car key beside an unbadged car"
+  }
+}

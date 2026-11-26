@@ -1,0 +1,112 @@
+{
+  "slug": "ssangyong",
+  "nl": {
+    "seoTitle": "SsangYong sleutel bijmaken | Extra autosleutel",
+    "metaDescription": "Een tweede sleutel voor je SsangYong nodig? Geef door of je een klapsleutel of smart key gebruikt en vraag een prijsopgave aan voor jouw auto.",
+    "h1": "SsangYong sleutel bijmaken",
+    "intro": "Heb je bij je SsangYong één sleutel gekregen? Kijk voor je een reserve aanvraagt of je een uitklapbaar sleutelblad gebruikt of de auto met de sleutel in je zak start.",
+    "sections": [
+      {
+        "id": "welke-sleutel-gebruik-je-voor-je-ssangyong",
+        "h2": "Welke sleutel gebruik je voor je SsangYong?",
+        "paragraphs": [
+          "Beschrijf hoe je de deuren ontgrendelt en hoe je de motor start. Bij een uitvoering met een sleutelblad kan het slijpen of frezen van dat blad onderdeel zijn van het bijmaken. Een transponder in de behuizing kan daarnaast geprogrammeerd moeten worden voor de startonderbreker. Bij een afstandsbediening zijn de knoppen weer een aparte functie om mee te nemen. Start je met een knop terwijl de sleutel in je zak blijft, geef dan aan dat het om keyless gebruik gaat. Met het model en bouwjaar kunnen we nagaan welk type bij jouw SsangYong hoort.",
+          "Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+        ]
+      },
+      {
+        "id": "van-n-sleutel-naar-een-reserve",
+        "h2": "Van één sleutel naar een reserve",
+        "paragraphs": [
+          "Als je een gebruikte SsangYong hebt gekocht, tel dan de sleutels waarmee je daadwerkelijk kunt starten. Geef ook aan of een sleutel wel start maar niet meer op de knoppen reageert. Daarmee is duidelijk welke werkende functies je al hebt en hoeveel extra sleutels je wilt laten maken. Vermeld voor je prijsopgave het kenteken of VIN en waar de auto staat. De prijs hangt af van de auto, het sleuteltype en de locatie. In het werkgebied kunnen we naar de auto komen, of je kunt zelf naar Kapelstraat 9c in Bussum. Voor het bijmaken controleren we je kentekenbewijs en geldig identiteitsbewijs."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "tivoli",
+        "name": "Tivoli",
+        "text": "Wil je een tweede sleutel voor je Tivoli? Vermeld of je bij het starten een sleutelblad of een startknop gebruikt."
+      },
+      {
+        "id": "korando",
+        "name": "Korando",
+        "text": "Geef voor een reserve bij je Korando door of je huidige sleutel uitklapt. Beschrijf ook welke functies je met de knoppen bedient."
+      },
+      {
+        "id": "rexton",
+        "name": "Rexton",
+        "text": "Deel je de Rexton met een tweede bestuurder, geef dan aan hoeveel sleutels jullie nu gebruiken. Noteer het bouwjaar zodat we het passende sleuteltype kunnen beoordelen."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wat geef ik door als mijn SsangYong-sleutel uitklapt?",
+        "a": "Meld dat je een klapsleutel hebt en geef aan of de knoppen en het starten allebei werken."
+      },
+      {
+        "q": "Kan ik voor mijn Korando een reserve aanvragen als alleen het starten nog werkt?",
+        "a": "Geef bij je aanvraag aan dat de huidige sleutel nog start en beschrijf wat de afstandsbediening doet. Daarmee kunnen we beoordelen wat het bijmaken vraagt."
+      },
+      {
+        "q": "Wat als ik bij mijn Rexton twee verschillende sleutelbehuizingen heb?",
+        "a": "Beschrijf per sleutel welke functies werken en meld hoeveel extra sleutels je nodig hebt."
+      }
+    ],
+    "imageAlt": "Autosleutel met uitklapbaar blad naast een auto zonder embleem"
+  },
+  "en": {
+    "seoTitle": "Spare SsangYong car key | Request a quote",
+    "metaDescription": "Bought a used SsangYong with one key? Request a quote for a spare and tell us how the existing key unlocks the doors and starts your vehicle.",
+    "h1": "Spare SsangYong car key",
+    "intro": "A used SsangYong may come with a single key that everyone in the household shares. When requesting a spare, describe what that key does each time you drive.",
+    "sections": [
+      {
+        "id": "describe-both-unlocking-and-starting",
+        "h2": "Describe both unlocking and starting",
+        "paragraphs": [
+          "A button on the casing tells us how you open the doors. How you start your SsangYong gives us a separate clue about the key you need. If you turn a blade in the ignition, a spare may involve cutting the blade and programming a transponder for the immobiliser. If you start the car while the key stays in your pocket, mention that you use a smart key. Model and year help us identify the system, particularly when two keys for the same model name look different. We help with most models; send us the make, model and year for a quick check."
+        ]
+      },
+      {
+        "id": "what-we-need-to-quote-for-the-spare",
+        "h2": "What we need to quote for the spare",
+        "paragraphs": [
+          "Write down the number of keys that currently start the car and how many you want to add. If you have two keys and one only operates the door locks, explain which functions each one still performs. Include the registration number or VIN, the type of key and where the SsangYong is parked. The quote depends on the vehicle, the key system and the location. You can visit us at Kapelstraat 9c in Bussum or arrange a visit within our service area. We check your Dutch vehicle registration certificate (kentekenbewijs) and valid ID before making the spare."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "tivoli",
+        "name": "Tivoli",
+        "text": "For a Tivoli spare, tell us whether you press a start button or turn the key in the ignition. That detail helps us review the type of key to quote for."
+      },
+      {
+        "id": "korando",
+        "name": "Korando",
+        "text": "A second Korando driver may need the same remote functions you use now. Mention those functions when you request the extra key."
+      },
+      {
+        "id": "rexton",
+        "name": "Rexton",
+        "text": "If your Rexton came with mismatched keys, describe each one in your enquiry. Include the year and the number of keys you want to add."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should I mention the fold-out blade on my SsangYong key?",
+        "a": "Yes. Tell us that the blade folds into the remote and how you use it to start the car."
+      },
+      {
+        "q": "Does a Korando remote count as a working key if it only unlocks the doors?",
+        "a": "List it separately and tell us which key starts your Korando. That gives us a clearer account of the working keys."
+      },
+      {
+        "q": "Which details help identify my Rexton key if the casing has been changed?",
+        "a": "Send the year and registration number or VIN, and describe how you start the vehicle."
+      }
+    ],
+    "imageAlt": "Illustration of a folding key beside an unbadged car"
+  }
+}

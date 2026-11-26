@@ -1,0 +1,131 @@
+{
+  "slug": "audi",
+  "nl": {
+    "seoTitle": "Audi sleutel bijmaken na aankoop",
+    "metaDescription": "Een Audi gekocht met één werkende sleutel? Vraag een prijsopgave aan voor een extra sleutel en vermeld bouwjaar, model en hoe je de auto opent.",
+    "h1": "Audi sleutel bijmaken",
+    "intro": "Kreeg je bij je Audi één werkende sleutel mee? Noteer bij de eerste ritten hoe je de auto opent en start, zodat je gericht een reserve kunt aanvragen.",
+    "sections": [
+      {
+        "id": "breng-de-functies-van-je-audi-sleutel-in-kaart",
+        "h2": "Breng de functies van je Audi-sleutel in kaart",
+        "paragraphs": [
+          "Pak de sleutel erbij en kijk welke handelingen je op een gewone rit uitvoert. Gebruik je de afstandsbediening voor de deuren, draai je een metalen blad om bij het starten of blijft de sleutel tijdens het rijden in je jaszak? Controleer ook of je een aparte knop bedient voor de bagageruimte. Een omschrijving van die handelingen geeft meer informatie dan alleen een foto van de behuizing. Bij een Audi speelt het bouwjaar naast het model mee in de beoordeling van het sleuteltype. Vermeld ook het aantal werkende exemplaren dat je bij aankoop meekreeg en het aantal extra sleutels dat je wilt bestellen."
+        ]
+      },
+      {
+        "id": "vraag-een-prijsopgave-voor-jouw-uitvoering",
+        "h2": "Vraag een prijsopgave voor jouw uitvoering",
+        "paragraphs": [
+          "Voor een prijsopgave ontvangen we graag het Audi-model, het bouwjaar en het kenteken of VIN. Zet de omschrijving van de sleutel en de aantallen erbij en geef de locatie van de auto door. De voertuiguitvoering, het sleuteltype en de locatie bepalen de prijs op aanvraag. Afhankelijk van wat je Audi nodig heeft, beoordelen we het slijpen of frezen van een blad en het programmeren van de transponder, afstandsbediening of keyless sleutel. Staat de auto binnen ons werkgebied, dan kun je een afspraak op locatie aanvragen. Je kunt ook naar Kapelstraat 9c in Bussum komen. Neem de kentekencard en een geldig identiteitsbewijs mee voor de eigendomscontrole vooraf."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "a3",
+        "name": "A3",
+        "text": "Vraag je voor een Audi A3 een tweede sleutel aan na aankoop? Noteer of je een klapsleutel of een losse afstandsbediening gebruikt."
+      },
+      {
+        "id": "a4",
+        "name": "A4",
+        "text": "Beschrijf voor een extra Audi A4-sleutel hoe je de motor normaal start. Die informatie helpt samen met het bouwjaar bij de beoordeling."
+      },
+      {
+        "id": "a6",
+        "name": "A6",
+        "text": "Wil je een reserve voor je Audi A6 die je ook voor de bagageruimte gebruikt? Geef aan of er op je werkende sleutel een aparte knop voor zit."
+      },
+      {
+        "id": "q3",
+        "name": "Q3",
+        "text": "Vermeld bij je aanvraag voor een Audi Q3 of je het portier ontgrendelt via de hendel met de sleutel op zak. Geef ook door hoeveel werkende sleutels je hebt."
+      },
+      {
+        "id": "q5",
+        "name": "Q5",
+        "text": "Heb je een Q5 met één sleutel in gebruik? Beschrijf welke functies je wilt gebruiken op een extra exemplaar, van openen tot starten."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is A3 als modelnaam genoeg voor een prijsopgave?",
+        "a": "Vul de modelnaam aan met het bouwjaar en het kenteken of VIN. Beschrijf hoe je sleutel werkt en geef aan waar de auto staat."
+      },
+      {
+        "q": "Hoe herken ik keyless gebruik bij mijn Audi Q5?",
+        "a": "Let erop of je de auto kunt openen en starten terwijl de sleutel in je zak blijft. Geef openen en starten apart door als je bij een van beide een knop op de sleutel gebruikt."
+      },
+      {
+        "q": "Wat geef ik door over mijn A6 als de bagageruimte een eigen knop heeft?",
+        "a": "Noem die knop en vertel welke andere functies je op de extra sleutel wilt gebruiken."
+      }
+    ],
+    "imageAlt": "Afstandsbediening met knoppen naast een auto zonder logo"
+  },
+  "en": {
+    "seoTitle": "Spare Audi key for a recently bought car",
+    "metaDescription": "Bought an Audi with a single working key? Request a quote for a spare with the model, year, key functions and the location of the car in the Netherlands.",
+    "h1": "Spare Audi car key",
+    "intro": "The key you received with your Audi gives you a practical starting point for ordering a spare. Take a moment to check which features you use before you ask for an extra copy.",
+    "sections": [
+      {
+        "id": "check-the-key-during-your-next-trip",
+        "h2": "Check the key during your next trip",
+        "paragraphs": [
+          "Watch how you get into the Audi when you are carrying shopping or loading a bag. If you press the remote for the boot, mention that along with the functions you use for the doors. The way you start the engine matters too. A folding blade, a remote and a key that stays in your pocket point to different functions to assess. Share your Audi model and model year so we can consider those details together. Count the working keys supplied with the car, and decide whether you want a single backup or an extra for another driver as well."
+        ]
+      },
+      {
+        "id": "what-goes-into-an-audi-quote",
+        "h2": "What goes into an Audi quote",
+        "paragraphs": [
+          "Send the registration number or VIN with the year, model, description of the key, and both key counts. The vehicle and the type of key affect the work we assess, such as cutting a blade or programming the electronics used to lock and start the Audi. Tell us where the car will be because location also affects the quote. You can request service at the car within our service area or come to Kapelstraat 9c in Bussum. Before we make a spare, we verify ownership using your Dutch vehicle registration certificate, called the kentekenbewijs, and a valid form of ID."
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "a3",
+        "name": "A3",
+        "text": "Looking for a backup for an A3? Describe how your current key opens the car and whether a blade folds out of the casing."
+      },
+      {
+        "id": "a4",
+        "name": "A4",
+        "text": "If you bought an A4 with one remote, tell us which functions you want on an extra key. Add the model year when you enquire."
+      },
+      {
+        "id": "a6",
+        "name": "A6",
+        "text": "If you often load the boot of your A6 before you drive, tell us whether you open it using the key. That helps us understand what you expect from your spare."
+      },
+      {
+        "id": "q3",
+        "name": "Q3",
+        "text": "For a spare Q3 key, check how you usually unlock the driver’s door. Let us know if the key stays in your bag for that step."
+      },
+      {
+        "id": "q5",
+        "name": "Q5",
+        "text": "When asking about a second key for a Q5, include how you start the engine. Pair that detail with the number of working keys you have."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should I include the registration number for my used Audi A4?",
+        "a": "Include either the registration number or VIN, together with the A4’s year, your key details and where you keep the car."
+      },
+      {
+        "q": "What matters if my Q3 remote has several buttons?",
+        "a": "Explain which buttons you actually use and mention any door or start functions you operate with the key in a pocket."
+      },
+      {
+        "q": "Can I discuss a spare for my Audi Q5 before deciding where to have it made?",
+        "a": "Tell us where the Q5 is parked and whether a visit there or a trip to Bussum would suit you. We can use the location to prepare your quote."
+      }
+    ],
+    "imageAlt": "Button remote beside an unbadged car"
+  }
+}

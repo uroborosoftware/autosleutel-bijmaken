@@ -1,0 +1,97 @@
+{
+  "slug": "zoetermeer",
+  "nl": {
+    "seoTitle": "Autosleutel bijmaken in Zoetermeer",
+    "metaDescription": "Een reservesleutel nodig voor je auto in Zoetermeer? Geef je sleuteltype en parkeerlocatie door en vraag een prijsopgave aan voor een extra autosleutel.",
+    "h1": "Autosleutel bijmaken in Zoetermeer",
+    "intro": "Wil je een tweede sleutel voor de auto waarmee je vanuit Oosterheem naar je werk rijdt? Je kunt de auto thuis laten staan of een afspraak maken op de plek waar hij overdag in Zoetermeer geparkeerd staat.",
+    "sections": [
+      {
+        "id": "garage-in-stadshart",
+        "h2": "Beschrijf de plek rond het Stadshart",
+        "paragraphs": [
+          "Als je voor een afspraak rond het Stadshart kiest, geef dan door of de auto op straat of in een parkeergarage staat. Bij een garage helpt de naam van de ingang, gevolgd door het niveau en het vaknummer zodra je weet waar je staat. Ben je van plan de sleutel af te geven terwijl je zelf ergens anders moet zijn, spreek dan af wie bij de auto kan zijn met de sleutel en de documenten.",
+          "In een woonwijk zoals Oosterheem is een straatnaam met huisnummer meestal een bruikbaar begin. Noem de kant van de straat of de inrit als de parkeerplaats bij een achterpad ligt."
+        ]
+      },
+      {
+        "id": "extra-sleutel-voor-werk",
+        "h2": "Regel een reserve voor je werkauto",
+        "paragraphs": [
+          "Als verschillende collega’s vanuit Zoetermeer met dezelfde auto op pad gaan, kun je een extra sleutel aanvragen voor degene die het voertuig regelmatig overneemt. Bepaal eerst hoeveel werkende sleutels er zijn en welke functies de bestuurders nodig hebben. Heeft de bestaande sleutel een fysiek blad en knoppen, vermeld dan wat je ermee bedient.",
+          "Bij een keyless sleutel beschrijf je hoe de auto opengaat en hoe je hem start. Voor het bijmaken kunnen slijpen of frezen en programmeren nodig zijn. Geef bij meer dan één voertuig de gegevens per auto door, zodat duidelijk is voor welke auto je welke sleutel aanvraagt."
+        ]
+      },
+      {
+        "id": "locatie-en-aanvraag",
+        "h2": "Kies waar de auto beschikbaar is",
+        "paragraphs": [
+          "Staat de auto overdag bij je werk op bedrijventerrein Lansinghage, vermeld dan het juiste bedrijfsadres en de ingang waar de auto te bereiken is. Als de auto tussendoor voor ritten wordt ingezet, kies dan een moment waarop hij bij de afgesproken ingang kan blijven staan. Wil je zelf langskomen, dan kun je naar ons adres in Bussum.",
+          "Vraag vooraf een prijsopgave aan met het merk, model, bouwjaar, kenteken of VIN, het type sleutel en de aantallen huidige en gewenste sleutels. Neem voor de eigendomscontrole een geldig identiteitsbewijs en het kentekenbewijs mee als je met de auto naar de afspraak gaat."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mijn auto staat in een garage bij het Stadshart. Welke gegevens hebben jullie nodig?",
+        "a": "Stuur de naam van de garage en de inrit die je gebruikt. Voeg het niveau en het vak toe zodra de auto geparkeerd staat."
+      },
+      {
+        "q": "Kunnen jullie een sleutel bijmaken bij ons bedrijf op Lansinghage?",
+        "a": "We kunnen bij de auto in Zoetermeer afspreken. Geef het bedrijfsadres, de voertuigingang en eventuele instructies voor toegang tot het terrein door."
+      },
+      {
+        "q": "Kan ik de afspraak in Oosterheem plannen als ik de auto overdag gebruik?",
+        "a": "Geef aan wanneer de auto en de werkende sleutel op de afgesproken parkeerplek in Oosterheem beschikbaar zijn."
+      }
+    ],
+    "imageAlt": "Autosleutel met metalen blad en knoppen"
+  },
+  "en": {
+    "seoTitle": "Spare car key in Zoetermeer",
+    "metaDescription": "Arrange a spare key for your vehicle in Zoetermeer. Send your key details and the address where the car will be available, then request a quote for a copy.",
+    "h1": "Spare car key in Zoetermeer",
+    "intro": "If you bought a car with a single key and park it in Rokkeveen, you can arrange for us to make a spare at the vehicle. If the car usually spends the day near your office in Zoetermeer, you can use that location for the appointment.",
+    "sections": [
+      {
+        "id": "one-key-with-the-car",
+        "h2": "Check the key that came with the car",
+        "paragraphs": [
+          "Before you request a spare for your recently purchased car, check how the supplied key works. Some keys have a visible blade that you turn to start the car. A fob may also have a small blade tucked inside, even if you usually start the engine with a button.",
+          "Tell us which functions you use and whether you want the second key to work the same way for day to day driving. Give us your car’s make, model and year when you make the enquiry. The key type and vehicle determine whether the work involves cutting a blade, programming electronics or both."
+        ]
+      },
+      {
+        "id": "parking-near-the-office",
+        "h2": "Choose a place where we can reach the car",
+        "paragraphs": [
+          "If you work on Lansinghage and the vehicle is there during office hours, send the full parking address and the name on the entrance. If the parking area serves several businesses, describe which row or section you will use and mention any gate. At home in Rokkeveen, give the street by the vehicle entrance if the building’s main entrance faces a different road.",
+          "For an appointment at a car park near Stadshart, Zoetermeer’s city centre, give the garage name and add the level or bay once you have parked. You can also arrange an appointment at our Bussum address if you prefer to drive there."
+        ]
+      },
+      {
+        "id": "quote-and-ownership",
+        "h2": "Gather the details for the appointment",
+        "paragraphs": [
+          "Include the licence plate or vehicle identification number in your quote request, along with your key type and your choice of location. Say how many keys currently work and how many you would like made. If two colleagues share one vehicle, work out whether the extra key is for a regular driver or will be held in reserve.",
+          "Before a spare is made, we ask to see the Dutch vehicle registration certificate, known as the kentekenbewijs, and valid ID. Have the documents and working key available at the vehicle, particularly if the person making the arrangement and the driver usually keep them in different places."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I book an appointment in Rokkeveen for a car I just bought?",
+        "a": "Share the address where the car will be and have the working key and the ownership documents with you there."
+      },
+      {
+        "q": "Which address should I send if my office on Lansinghage has separate visitor parking?",
+        "a": "Send the entrance for the area where your vehicle will be parked and add any instructions needed to reach it from the road."
+      },
+      {
+        "q": "What if I do not know my Stadshart parking bay when I request the quote?",
+        "a": "Provide the garage name first and share the floor and parking bay once the vehicle is in place."
+      }
+    ],
+    "imageAlt": "Spare car key with a metal blade and buttons"
+  }
+}
