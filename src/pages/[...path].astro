@@ -1,0 +1,347 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Crumbs from '../components/Crumbs.astro';
+import CtaBand from '../components/CtaBand.astro';
+import KeyArt from '../components/KeyArt.astro';
+import SceneArt from '../components/SceneArt.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import Pic from '../components/Pic.astro';
+import CityCards from '../components/CityCards.astro';
+import BrandMark from '../components/BrandMark.astro';
+import { allRoutes, livePlaces, liveBrands, placeList, legal } from '../lib/routes.js';
+import { pages } from '../data/pages.js';
+import { biz, t, url } from '../data/site.js';
+import { letters } from '../lib/util.js';
+
+export function getStaticPaths() {
+  return allRoutes().map(r => ({ params: { path: r.path || undefined }, props: r }));
+}
+const r = Astro.props;
+const { kind, key, lang, path, alt, rec } = r;
+const s = t[lang];
+const nl = lang === 'nl';
+const wa = `${biz.whatsapp}?text=${encodeURIComponent(nl ? 'Hallo, ik ben mijn autosleutel kwijt. Merk/model/bouwjaar: ' : 'Hi, I lost my car key. Make/model/year: ')}`;
+const P = pages[key]?.[lang] ?? {};
+const c = rec?.content?.[lang];
+let title = P.seoTitle, desc = P.meta;
+if (c) { title = c.seoTitle; desc = c.metaDescription; }
+if (kind === 'legal') { title = `${legal[key][lang].title} | ${biz.brand}`; desc = legal[key][lang].meta; }
+const placeName = p => nl ? p.name : p.nameEn;
+
+let crumbs = null;
+if (kind !== 'home') {
+  crumbs = [{ name: s.home, href: url('home', lang) }];
+  if (c) {
+    crumbs.push({ name: s.nav[key], href: url(key, lang) });
+    const parent = kind === 'place' && rec.parent && livePlaces.find(p => p.slug === rec.parent);
+    if (parent) crumbs.push({ name: placeName(parent), href: url('werkgebied', lang, parent.slug) });
+    crumbs.push({ name: kind === 'place' ? placeName(rec) : rec.name, href: '/' + path });
+  } else crumbs.push({ name: kind === 'legal' ? legal[key][lang].title : (s.nav[key] ?? P.h1), href: '/' + path });
+}
+
+// related places: family (parent/children/same gemeente) + nearest in list order within the province
+let related = [];
+if (kind === 'place') {
+  const live = livePlaces.filter(p => p.slug !== rec.slug);
+  const fam = live.filter(p => p.slug === rec.parent || p.parent === rec.slug || p.gemeente === rec.gemeente || (rec.parent && p.parent === rec.parent));
+  const idx = placeList.findIndex(p => p.slug === rec.slug);
+  const near = live.filter(p => p.province === rec.province && !fam.includes(p) && !p.parent)
+    .sort((a, b) => Math.abs(placeList.indexOf(a) - idx) - Math.abs(placeList.indexOf(b) - idx)).slice(0, 6);
+  related = [...fam, ...near];
+}
+const provinces = [...new Set(livePlaces.map(p => p.province))].sort();
+const brandsAZ = [...liveBrands].sort((a, b) => a.name.localeCompare(b.name, 'nl'));
+const L = nl ? {
+  related: 'Plaatsen in de buurt', need: 'Dit hebben we nodig', needList: ['Merk, model en bouwjaar', 'Kenteken of VIN', 'Type sleutel en of er een reserve is', 'Waar de auto staat'],
+  howTitle: 'Zo werkt het', how: 'Je neemt contact op, krijgt een prijsopgave, wij controleren kentekenbewijs en ID, en maken en programmeren de nieuwe sleutel.',
+  more: 'Meer over onze diensten', costs: 'Wat bepaalt de prijs?', models: 'Populaire modellen', modelsNote: 'Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check.',
+  allBrands: 'Alle merken', allAreas: 'Alle plaatsen', quick: 'Direct hulp nodig?', idNote: 'Houd je kentekenbewijs en een geldig ID bij de hand: zonder eigendomscontrole maken we geen sleutel.',
+  sub: 'Wijken en kernen', commercial: 'Bedrijfswagen', costsShort: 'Merk, sleuteltype, reservesleutel en locatie bepalen de prijs.', address: 'Adres',
+  statement: ['Alle sleutels kwijt? ', 'Daar beginnen wij.'], brandArea: n => `We komen naar je ${n} toe in 67 plaatsen, of je komt langs in Bussum.`,
+} : {
+  related: 'Nearby places', need: 'What we need', needList: ['Make, model and year', 'Registration number or VIN', 'Key type and whether there is a spare', 'Where the car is'],
+  howTitle: 'How it works', how: 'You get in touch, receive a quote, we check the registration certificate and ID, then cut and program the new key.',
+  more: 'More about our services', costs: 'What determines the price?', models: 'Popular models', modelsNote: 'We help with most models; send us the make, model and year for a quick check.',
+  allBrands: 'All brands', allAreas: 'All places', quick: 'Need help now?', idNote: 'Have your registration certificate and a valid ID ready: we do not make a key without an ownership check.',
+  sub: 'Districts and towns', commercial: 'Commercial vehicle', costsShort: 'Make, key type, spare key and location determine the price.', address: 'Address',
+  statement: ['Every key gone? ', 'That is where we start.'], brandArea: n => `We come to your ${n} in 67 places, or you visit us in Bussum.`,
+};
+const H = pages.home[lang];
+const heroImg = { diensten: 'svc-programmeren', kosten: 'kosten', over: 'over-werkplaats', contact: 'contact-nacht', werkgebied: 'gal-garage', merken: 'gal-keyless', bedankt: 'cta' };
+const quoteHref = url('contact', lang) + '#formulier';
+---
+<Base lang={lang} title={title} desc={desc} path={path} alt={alt} crumbs={crumbs} noindex={r.noindex} page={kind} navKey={key}>
+
+{kind === 'home' && <>
+  <section class="hero dark">
+    <div class="wrap hero-grid">
+      <div>
+        <ul class="hero-cats">{P.situations.map(x => <li>{x.title}</li>)}</ul>
+        <h1 data-parallax="0.1">{P.h1}</h1>
+        <p class="lead">{P.lead}</p>
+        <div class="btns">
+          <a class="btn" href={quoteHref}>{s.quote}<span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn ghost" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.call} · {biz.phone}</a>
+        </div>
+        <div class="hero-stats">
+          {P.stats.map(x => <div><b data-count={x.n} data-suffix={x.suffix}>{x.text ?? `${x.n}${x.suffix ?? ''}`}</b><span>{x.label}</span></div>)}
+        </div>
+      </div>
+    </div>
+    <div class="hero-bg" data-parallax="0.25"><Pic name="hero" eager alt={nl ? 'Handen met een autosleutel en een programmeerapparaat in een donkere auto (AI-beeld)' : 'Hands holding a car key and a programming device in a dark car (AI image)'}><KeyArt label="" /></Pic></div>
+  </section>
+
+  <div class="after-hero">
+    <div class="dark ticker"><div class="marquee" style="--dur:70s"><div class="marquee-track">
+      {[0, 1].map(k => liveBrands.map(b => <span aria-hidden={k ? 'true' : undefined}>{b.name}</span>))}
+    </div></div></div>
+
+    <section class="pin" data-pin>
+      <div class="pin-stage">
+        <Pic name="statement" alt="" class="pin-img" />
+        <span class="pnl pnl-t" aria-hidden="true"></span><span class="pnl pnl-l" aria-hidden="true"></span><span class="pnl pnl-r" aria-hidden="true"></span><span class="pnl pnl-b" aria-hidden="true"></span>
+        <p class="pin-text">{L.statement[0]}<em>{L.statement[1]}</em></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <div><p class="eyebrow">{biz.brand}</p><h2 data-letters aria-label={P.aboutTitle} set:html={letters(P.aboutTitle)} /></div>
+        <div>
+          {P.aboutText.map((p, i) => <p class="lead muted" data-reveal data-d={i + 2}>{p}</p>)}
+          <a class="btn dark-btn" href={url('over', lang)}>{s.nav.over}<span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark">
+      <div class="wrap sec-head">
+        <h2 data-letters aria-label={P.situationsTitle} set:html={letters(P.situationsTitle)} />
+        <p class="muted">{P.situationsLead}</p>
+      </div>
+      <div class="marquee" style="--dur:45s"><div class="marquee-track">
+        {[0, 1, 2, 3].map(k => P.situations.map((x, i) => (
+          <a class="svc" href={`${url('diensten', lang)}#${x.id}`} aria-hidden={k ? 'true' : undefined} tabindex={k ? -1 : undefined}>
+            <div class="svc-img"><Pic name={['svc-alle-sleutels', 'svc-reservesleutel', 'svc-programmeren'][i]} alt="" sizes="380px" /></div>
+            <div class="body"><span class="num">0{i + 1}</span><h3>{x.title}</h3><p>{x.text}</p></div>
+            <div class="strip">{s.nav.diensten}<span aria-hidden="true">→</span></div>
+          </a>
+        )))}
+      </div></div>
+    </section>
+
+    <section class="dark" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head"><h2 data-letters aria-label={P.stepsTitle} set:html={letters(P.stepsTitle)} /></div>
+        <ol class="stack">{P.steps.map((x, i) => <li style={`--i:${i}`}><div class="stack-img"><Pic name={['step-contact', 'step-offerte', 'step-controle', 'step-sleutel'][i]} alt="" sizes="(max-width: 640px) 100vw, 40vw" /></div><div><span class="n" aria-hidden="true">0{i + 1}</span><h3>{x.title}</h3><p>{x.text}</p></div></li>)}</ol>
+      </div>
+    </section>
+
+    <div class="dark gallery" aria-hidden="true"><div class="marquee rev" style="--dur:80s"><div class="marquee-track">
+      {[0, 1].map(() => ['gal-keyless', 'gal-transponder', 'gal-garage', 'gal-blanks', 'gal-bedrijfswagen', 'svc-slijpen'].map(n => <div class="gal-item"><Pic name={n} alt="" sizes="520px" /></div>))}
+    </div></div></div>
+
+    <section>
+      <div class="wrap rows">
+        {pages.diensten[lang].sections.filter(x => x.id !== 'reservesleutel').map((x, i) => (
+          <div class="row-img">
+            <div class="row-pic" data-reveal><Pic name={i ? 'svc-slijpen' : 'gal-garage'} alt="" sizes="(max-width: 880px) 100vw, 50vw" /></div>
+            <div>
+              <p class="eyebrow">0{i + 1}</p>
+              <h2 data-letters aria-label={x.h2} set:html={letters(x.h2)} />
+              {x.p.map(p => <p class="muted">{p}</p>)}
+              <a class="btn dark-btn" href={`${url('diensten', lang)}#${x.id}`}>{s.readMore}<span class="arr" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head"><h2 data-letters aria-label={P.whyTitle} set:html={letters(P.whyTitle)} /></div>
+        <div class="cards">
+          {P.why.map((x, i) => <div class="card hov" data-reveal data-d={i + 1}>
+            <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></svg></div>
+            <h3>{x.title}</h3><p>{x.text}</p>
+          </div>)}
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--paper-2)">
+      <div class="wrap">
+        <div class="sec-head"><h2 data-letters aria-label={P.areasTitle} set:html={letters(P.areasTitle)} /><p>{P.areasLead}</p></div>
+        <CityCards lang={lang} list={['amsterdam', 'utrecht', 'rotterdam', 'den-haag', 'haarlem', 'amersfoort', 'hilversum', 'bussum'].map(sl => livePlaces.find(p => p.slug === sl)).filter(Boolean)} />
+        <p style="margin-top:24px"><a class="btn dark-btn" href={url('werkgebied', lang)}>{L.allAreas} ({livePlaces.length})<span class="arr" aria-hidden="true">→</span></a></p>
+        <div class="sec-head" style="margin-top:clamp(56px,8vw,110px)"><h2 data-letters aria-label={P.brandsTitle} set:html={letters(P.brandsTitle)} /><p>{P.brandsLead}</p></div>
+        <ul class="brand-cards">
+          {['volkswagen', 'toyota', 'bmw', 'mercedes-benz', 'peugeot', 'tesla'].map(sl => liveBrands.find(b => b.slug === sl)).filter(Boolean).map((b, i) => <li data-reveal data-d={(i % 4) + 1}><a href={url('merken', lang, b.slug)}><Pic name={`merk-${b.slug}`} alt="" sizes="(max-width: 640px) 100vw, 33vw" /><span class="bc-logo"><BrandMark brand={b} /></span><span class="nm">{b.name}</span><span class="ar" aria-hidden="true">→</span></a></li>)}
+        </ul>
+        <p style="margin-top:24px"><a class="btn dark-btn" href={url('merken', lang)}>{L.allBrands}<span class="arr" aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+
+    <section class="dark">
+      <div class="wrap split">
+        <h2>{P.reviewsTitle}</h2>
+        <div><p class="lead muted">{P.reviewsEmpty}</p>{biz.gbpReviewUrl && <a class="btn ghost" href={biz.gbpReviewUrl} rel="noopener">Google</a>}</div>
+      </div>
+    </section>
+    <section class="dark photo-bg"><Pic name="contact-nacht" alt="" class="bg" /><div class="wrap"><Faq items={P.faq} title={s.faqTitle} /></div></section>
+    <CtaBand lang={lang} title={P.ctaTitle} text={P.ctaText} />
+  </div>
+</>}
+
+{!c && kind !== 'home' && (
+  <section class="page-hero dark photo-bg">
+    {heroImg[key] && <Pic name={heroImg[key]} alt="" class="bg" eager />}
+    <div class="wrap">
+      <Crumbs items={crumbs} />
+      <h1>{kind === 'legal' ? legal[key][lang].title : P.h1}</h1>
+      {P.lead && <p class="lead">{P.lead}</p>}
+      {kind === 'bedankt' && <div class="btns" style="margin-top:28px"><a class="btn" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.call} · {biz.phone}</a><a class="btn wa" href={wa} data-ev="wa" rel="noopener">WhatsApp</a></div>}
+    </div>
+  </section>
+)}
+
+{kind === 'diensten' && (
+  <section>
+    <div class="wrap detail">
+      <div class="prose">
+        {P.sections.map(x => <><h2 id={x.id}>{x.h2}</h2>{x.p.map(p => <p>{p}</p>)}</>)}
+        <h2 id="niet-aangeboden">{P.notTitle}</h2><p>{P.notText}</p>
+        <h2 id="eigendomscontrole">{P.idTitle}</h2><p>{P.idText}</p>
+      </div>
+      <aside class="aside">
+        <div class="box dark"><h2>{P.needTitle}</h2><ul>{P.need.map(x => <li>{x}</li>)}</ul><a class="btn" href={quoteHref}>{s.quote}</a></div>
+        <div class="box"><h3>{L.costs}</h3><p class="muted">{L.costsShort}</p><a href={url('kosten', lang)}>{s.nav.kosten} →</a></div>
+      </aside>
+    </div>
+  </section>
+)}
+
+{kind === 'kosten' && (
+  <section>
+    <div class="wrap">
+      <div class="cards">{P.factors.map((x, i) => <div class="card hov" data-reveal data-d={(i % 4) + 1}><span class="num">0{i + 1}</span><h3>{x.title}</h3><p>{x.text}</p></div>)}</div>
+      <div class="split" style="margin-top:clamp(48px,7vw,96px)">
+        <h2 data-letters aria-label={P.quoteTitle} set:html={letters(P.quoteTitle)} />
+        <div><p class="lead">{P.quoteText}</p><div class="btns"><a class="btn dark-btn" href={quoteHref}>{s.quote}<span class="arr" aria-hidden="true">→</span></a><a class="btn wa" href={wa} data-ev="wa" rel="noopener">WhatsApp</a></div></div>
+      </div>
+    </div>
+  </section>
+)}
+
+{kind === 'over' && (
+  <section>
+    <div class="wrap split">
+      <dl class="factlist">{P.facts.map(f => <><dt>{f.k}</dt><dd>{f.v}</dd></>)}</dl>
+      <div class="prose"><h2>{P.howTitle}</h2><ul>{P.how.map(x => <li>{x}</li>)}</ul><h2>{P.idTitle}</h2><p>{P.idText}</p></div>
+    </div>
+  </section>
+)}
+
+{kind === 'contact' && (
+  <section class="dark" style="padding-top:0">
+    <div class="wrap split">
+      <div class="channels">
+        <a class="channel" href={`tel:${biz.phoneIntl}`} data-ev="tel"><span><small>{s.call} · {s.available}</small><b>{biz.phone}</b></span></a>
+        <a class="channel" href={wa} data-ev="wa" rel="noopener"><span><small>WhatsApp</small><b>+31 6 11 75 12 31</b></span></a>
+        <div class="channel"><span><small>{L.address}</small><b>{biz.street}, {biz.postal} {biz.city}</b></span></div>
+      </div>
+      <div class="box" style="color:var(--text)"><h2>{s.quote}</h2><QuoteForm lang={lang} /></div>
+    </div>
+  </section>
+)}
+
+{kind === 'werkgebied' && (
+  <section>
+    <div class="wrap">
+      {provinces.map(pv => (
+        <div class="dir-group">
+          <h2>{pv}</h2>
+          <CityCards lang={lang} list={livePlaces.filter(p => p.province === pv)} />
+        </div>
+      ))}
+    </div>
+  </section>
+)}
+
+{kind === 'merken' && (
+  <section>
+    <div class="wrap">
+      <ul class="brand-grid">
+        {brandsAZ.map(b => <li><a href={url('merken', lang, b.slug)}><span class="mono"><BrandMark brand={b} /></span><span class="nm">{b.name}</span><span class="ar" aria-hidden="true">→</span></a></li>)}
+      </ul>
+    </div>
+  </section>
+)}
+
+{kind === 'legal' && <section><div class="wrap prose" set:html={legal[key][lang].html} /></section>}
+
+{c && <>
+  <section class="page-hero dark">
+    <div class="wrap page-hero-grid">
+      <div>
+        <Crumbs items={crumbs} />
+        {rec.vehicle === 'bedrijfswagen' && <p class="eyebrow">{L.commercial}</p>}
+        {kind === 'brand' && <span class="hero-logo"><BrandMark brand={rec} /></span>}
+        <h1>{c.h1}</h1>
+        <p class="lead">{c.intro}</p>
+        <div class="btns" style="margin-top:28px">
+          <a class="btn" href={quoteHref}>{s.quote}<span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn ghost" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.call}</a>
+        </div>
+      </div>
+      <div class="page-hero-art"><span class="ai-tag">{nl ? 'AI-beeld' : 'AI image'}</span>
+        <Pic name={`${kind === 'place' ? 'plaats' : 'merk'}-${rec.slug}`} eager sizes="(max-width: 880px) 100vw, 480px" alt={kind === 'place' ? (nl ? `Sfeerbeeld van ${rec.name} met een geparkeerde auto (AI-beeld)` : `Impression of ${rec.nameEn} with a parked car (AI image)`) : (nl ? `${rec.name} zonder embleem met een autosleutel (AI-beeld)` : `${rec.name} without emblem, with a car key (AI image)`)}>
+          <SceneArt kind={kind} seed={rec.slug} province={rec.province} vehicle={rec.vehicle} label={c.imageAlt} />
+        </Pic>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap detail">
+      <div class="prose">
+        {c.sections.map(x => <>
+          <h2 id={x.id}>{x.h2}</h2>
+          {x.paragraphs.map(p => <p>{p}</p>)}
+          {x.bullets?.length > 0 && <ul>{x.bullets.map(b => <li>{b}</li>)}</ul>}
+        </>)}
+        {c.models?.length > 0 && <>
+          <h2 id="modellen">{L.models}</h2>
+          {!JSON.stringify(c.sections).includes(L.modelsNote.slice(0, 20)) && <p>{L.modelsNote}</p>}
+          <div class="models">{c.models.map(m => <div class="model" id={m.id}><h3>{rec.name} {m.name}</h3><p>{m.text}</p></div>)}</div>
+        </>}
+        <h2 id="zo-werkt-het">{L.howTitle}</h2>
+        <p>{L.how} <a href={url('diensten', lang)}>{L.more}</a> · <a href={url('kosten', lang)}>{L.costs}</a></p>
+      </div>
+      <aside class="aside">
+        <div class="box dark">
+          <h2>{L.quick}</h2><p class="muted">{s.available}</p>
+          <div class="btns"><a class="btn" href={`tel:${biz.phoneIntl}`} data-ev="tel">{biz.phone}</a><a class="btn wa" href={wa} data-ev="wa" rel="noopener">WhatsApp</a></div>
+        </div>
+        <div class="box"><h2>{L.need}</h2><ul>{L.needList.map(x => <li>{x}</li>)}</ul><p class="muted" style="font-size:.92rem;margin:0">{L.idNote}</p></div>
+        {related.length > 0 && <div class="box">
+          <h2>{L.related}</h2>
+          <ul class="chips">{related.map(p => <li><a href={url('werkgebied', lang, p.slug)}>{placeName(p)}</a></li>)}</ul>
+          <p style="margin:14px 0 0"><a href={url('werkgebied', lang)}>{L.allAreas} →</a></p>
+        </div>}
+        {kind === 'brand' && <div class="box">
+          <h2>{s.nav.werkgebied}</h2><p class="muted">{L.brandArea(rec.name)}</p>
+          <p style="margin:0"><a href={url('werkgebied', lang)}>{s.nav.werkgebied} →</a> · <a href={url('merken', lang)}>{L.allBrands} →</a></p>
+        </div>}
+      </aside>
+    </div>
+  </section>
+</>}
+
+{(c || ['diensten', 'kosten', 'over', 'werkgebied', 'merken'].includes(kind)) && <>
+  <section style="background:var(--paper-2)"><div class="wrap"><Faq items={c ? c.faq : P.faq} title={s.faqTitle} /></div></section>
+  <CtaBand lang={lang} title={H.ctaTitle} text={H.ctaText} />
+</>}
+{kind === 'contact' && <section><div class="wrap"><Faq items={P.faq} title={s.faqTitle} /></div></section>}
+
+</Base>

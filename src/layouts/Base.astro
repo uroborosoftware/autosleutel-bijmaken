@@ -1,0 +1,141 @@
+---
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+import { biz, t, url } from '../data/site.js';
+import places from '../data/places.json';
+
+// path: own path without leading slash ('' = home); alt: { nl, en } paths (null = no counterpart)
+const { lang, title, desc, path, alt = null, crumbs = null, noindex = false, page = '', navKey = '' } = Astro.props;
+const s = t[lang];
+const abs = p => biz.site + '/' + p;
+const canonical = abs(path);
+const other = lang === 'nl' ? 'en' : 'nl';
+const otherHref = '/' + (alt?.[other] ?? (other === 'en' ? 'en' : ''));
+
+const business = {
+  '@context': 'https://schema.org', '@type': 'Locksmith', '@id': biz.site + '/#business',
+  name: biz.brand, legalName: biz.legalName, url: biz.site + '/', telephone: biz.phoneIntl,
+  logo: biz.site + '/logo.svg', image: biz.site + '/og.png',
+  address: { '@type': 'PostalAddress', streetAddress: biz.street, postalCode: biz.postal, addressLocality: biz.city, addressCountry: biz.country },
+  openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' },
+  areaServed: places.filter(p => !p.parent && p.type !== 'gemeente').map(p => ({ '@type': 'City', name: p.name })),
+  knowsLanguage: ['nl', 'en'],
+};
+const ld = [business];
+if (crumbs) ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: biz.site + c.href })) });
+
+const navItems = ['diensten', 'over', 'werkgebied', 'merken', 'contact'];
+const legalLinks = ['privacy', 'cookies', 'terms'];
+const legalNames = { nl: { privacy: 'Privacyverklaring', cookies: 'Cookieverklaring', terms: 'Algemene voorwaarden' }, en: { privacy: 'Privacy policy', cookies: 'Cookie policy', terms: 'Terms and conditions' } };
+const waText = encodeURIComponent(lang === 'nl' ? 'Hallo, ik ben mijn autosleutel kwijt. Merk/model/bouwjaar: ' : 'Hi, I lost my car key. Make/model/year: ');
+---
+<!doctype html>
+<html lang={s.htmlLang} data-ga={biz.ga4}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script is:inline>
+    // runs before paint: content stays visible if JS fails; motion only without reduced-motion
+    document.documentElement.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('anim');
+    window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500 });
+  </script>
+  <title>{title}</title>
+  <meta name="description" content={desc} />
+  {noindex ? <meta name="robots" content="noindex, follow" /> : <link rel="canonical" href={canonical} />}
+  {!noindex && alt && <>
+    <link rel="alternate" hreflang="nl-NL" href={abs(alt.nl)} />
+    <link rel="alternate" hreflang="en" href={abs(alt.en)} />
+    <link rel="alternate" hreflang="x-default" href={abs(alt.nl)} />
+  </>}
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={biz.brand} />
+  <meta property="og:locale" content={s.ogLocale} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={desc} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={biz.site + '/og.png'} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0b0d10" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Manrope:wght@500..800&display=swap" />
+  {ld.map(o => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
+</head>
+<body data-page={page}>
+  <a class="skip" href="#main">{s.skip}</a>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a class="logo" href={url('home', lang)} aria-label={`${biz.brand} – ${s.home}`}><Logo /><span>{biz.brand}</span></a>
+      <nav id="nav" class="nav" aria-label={lang === 'nl' ? 'Hoofdmenu' : 'Main menu'}>
+        {navItems.map(k => <a href={url(k, lang)} aria-current={navKey === k ? 'page' : undefined}>{s.nav[k]}</a>)}
+      </nav>
+      <a class="hdr-tel" href={`tel:${biz.phoneIntl}`} data-ev="tel"><small>{s.available}</small>{biz.phone}</a>
+      <div class="lang" role="group" aria-label={lang === 'nl' ? 'Taal' : 'Language'}>
+        <a href={lang === 'nl' ? '/' + path : otherHref} lang="nl" hreflang="nl-NL" aria-current={lang === 'nl' ? 'true' : undefined} data-ev={lang === 'nl' ? undefined : 'lang'}><span aria-hidden="true">NL</span><span class="sr-only">Nederlands</span></a>
+        <a href={lang === 'en' ? '/' + path : otherHref} lang="en" hreflang="en" aria-current={lang === 'en' ? 'true' : undefined} data-ev={lang === 'en' ? undefined : 'lang'}><span aria-hidden="true">EN</span><span class="sr-only">English</span></a>
+      </div>
+      <a class="btn cta-hdr" href={url('contact', lang) + '#formulier'}>{s.quote}</a>
+      <button class="burger" type="button" aria-controls="nav" aria-expanded="false"><span></span><span></span><span></span><span class="sr-only">{s.menu}</span></button>
+    </div>
+  </header>
+
+  <main id="main"><slot /></main>
+
+  <footer class="ftr">
+    <div class="wrap">
+      <div class="ftr-grid">
+        <div>
+          <a class="logo" href={url('home', lang)}><Logo /><span>{biz.brand}</span></a>
+          <p>{s.footer.tagline}</p>
+        </div>
+        <div>
+          <h2>{s.footer.pages}</h2>
+          <ul>
+            {['diensten', 'kosten', 'over', 'werkgebied', 'merken', 'contact'].map(k => <li><a href={url(k, lang)}>{s.nav[k]}</a></li>)}
+          </ul>
+        </div>
+        <div>
+          <h2>{s.footer.info}</h2>
+          <ul>
+            {legalLinks.map(k => <li><a href={url(k, lang)}>{legalNames[lang][k]}</a></li>)}
+            <li><button type="button" data-cookie-settings style="background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:left">{s.footer.cookieSettings}</button></li>
+          </ul>
+        </div>
+        <div>
+          <h2>{s.footer.contact}</h2>
+          <ul>
+            <li><a href={`tel:${biz.phoneIntl}`} data-ev="tel">{biz.phone}</a></li>
+            <li><a href={`${biz.whatsapp}?text=${waText}`} data-ev="wa" rel="noopener">WhatsApp</a></li>
+            <li>{biz.street}<br />{biz.postal} {biz.city}</li>
+            <li>{s.available}</li>
+          </ul>
+        </div>
+      </div>
+      <p class="ftr-big" aria-hidden="true">Autosleutel Kwijt</p>
+      <div class="ftr-bottom">
+        <span>© {new Date().getFullYear()} {s.footer.legal} · {s.footer.kvk} {biz.kvk}</span>
+        <span style="max-width:70ch">{s.footer.disclaimer}</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mbar">
+    <a class="btn" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.callShort}</a>
+    <a class="btn wa" href={`${biz.whatsapp}?text=${waText}`} data-ev="wa" rel="noopener">WhatsApp</a>
+  </div>
+
+  <div class="cookie" role="dialog" aria-labelledby="ck-t" aria-describedby="ck-d" hidden>
+    <h2 id="ck-t">{s.cookie.title}</h2>
+    <p id="ck-d">{s.cookie.text} <a href={url('cookies', lang)}>{s.cookie.more}</a></p>
+    <div class="btns">
+      <button class="btn dark-btn" type="button" data-consent="denied">{s.cookie.reject}</button>
+      <button class="btn dark-btn" type="button" data-consent="granted">{s.cookie.accept}</button>
+    </div>
+  </div>
+  <div class="pill" aria-hidden="true">{s.readMore} →</div>
+  <script>import '../lib/main.js';</script>
+</body>
+</html>

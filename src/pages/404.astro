@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { biz, t, url } from '../data/site.js';
+
+const links = ['werkgebied', 'merken'];
+---
+<Base lang="nl" path="404" noindex title={`Pagina niet gevonden | ${biz.brand}`} desc="Deze pagina is niet gevonden. / This page could not be found.">
+  <section class="page-hero dark" aria-labelledby="missing-nl">
+    <div class="wrap">
+      <h1 id="missing-nl">Pagina niet gevonden</h1>
+      <p class="lead">Bekijk ons werkgebied of de automerken waarvoor we sleutels maken.</p>
+      <ul class="chips">
+        {links.map(key => <li><a href={url(key, 'nl')}>{t.nl.nav[key]}</a></li>)}
+      </ul>
+      <p><a class="btn" href={url('contact', 'nl')}>{t.nl.nav.contact}</a></p>
+    </div>
+  </section>
+  <section class="wrap" lang="en" aria-labelledby="missing-en">
+    <h2 id="missing-en">Page not found</h2>
+    <p class="lead">Browse our service areas or the car brands we make keys for.</p>
+    <ul class="chips">
+      {links.map(key => <li><a href={url(key, 'en')}>{t.en.nav[key]}</a></li>)}
+    </ul>
+    <p><a class="btn" href={url('contact', 'en')}>{t.en.nav.contact}</a></p>
+  </section>
+</Base>

@@ -1,0 +1,18 @@
+---
+import { letters } from '../lib/util.js';
+const { items = [], title, dark = false } = Astro.props;
+---
+<div class={dark ? 'split' : 'split'}>
+  <div>
+    <p class="eyebrow">FAQ</p>
+    <h2 data-letters aria-label={title} set:html={letters(title)} />
+  </div>
+  <div class="faq">
+    {items.map((f, i) => (
+      <details data-reveal data-d={(i % 4) + 1}>
+        <summary>{f.q}</summary>
+        <div class="a"><p set:html={f.a} /></div>
+      </details>
+    ))}
+  </div>
+</div>

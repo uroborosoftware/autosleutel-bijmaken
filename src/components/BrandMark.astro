@@ -1,0 +1,13 @@
+---
+// Brand logo: Simple Icons path (inline, currentColor), else a Wikimedia Commons logo (public/logos/{slug}.webp, made monochrome in CSS), else initials.
+import { existsSync } from 'node:fs';
+import logos from '../data/brand-logos.json';
+const { brand } = Astro.props;
+const d = logos.paths[brand.slug];
+const img = !d && existsSync(`public/logos/${brand.slug}.webp`);
+---
+{d
+  ? <svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={d} fill="currentColor" /></svg>
+  : img
+    ? <img class="logo-mark logo-img" src={`/logos/${brand.slug}.webp`} alt="" width="40" height="40" loading="lazy" decoding="async" />
+    : <span class="logo-mark initials" aria-hidden="true">{brand.initials}</span>}

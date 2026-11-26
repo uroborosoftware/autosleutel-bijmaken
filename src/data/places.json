@@ -1,0 +1,672 @@
+[
+ {
+  "name": "Almere",
+  "slug": "almere",
+  "province": "Flevoland",
+  "gemeente": "Almere",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Almere"
+ },
+ {
+  "name": "Lelystad",
+  "slug": "lelystad",
+  "province": "Flevoland",
+  "gemeente": "Lelystad",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Lelystad"
+ },
+ {
+  "name": "Apeldoorn",
+  "slug": "apeldoorn",
+  "province": "Gelderland",
+  "gemeente": "Apeldoorn",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Apeldoorn"
+ },
+ {
+  "name": "Arnhem",
+  "slug": "arnhem",
+  "province": "Gelderland",
+  "gemeente": "Arnhem",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Arnhem"
+ },
+ {
+  "name": "Barneveld",
+  "slug": "barneveld",
+  "province": "Gelderland",
+  "gemeente": "Barneveld",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Barneveld"
+ },
+ {
+  "name": "Culemborg",
+  "slug": "culemborg",
+  "province": "Gelderland",
+  "gemeente": "Culemborg",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Culemborg"
+ },
+ {
+  "name": "Doetinchem",
+  "slug": "doetinchem",
+  "province": "Gelderland",
+  "gemeente": "Doetinchem",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Doetinchem"
+ },
+ {
+  "name": "Ede",
+  "slug": "ede",
+  "province": "Gelderland",
+  "gemeente": "Ede",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Ede"
+ },
+ {
+  "name": "Harderwijk",
+  "slug": "harderwijk",
+  "province": "Gelderland",
+  "gemeente": "Harderwijk",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Harderwijk"
+ },
+ {
+  "name": "Nijmegen",
+  "slug": "nijmegen",
+  "province": "Gelderland",
+  "gemeente": "Nijmegen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Nijmegen"
+ },
+ {
+  "name": "Tiel",
+  "slug": "tiel",
+  "province": "Gelderland",
+  "gemeente": "Tiel",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Tiel"
+ },
+ {
+  "name": "Wageningen",
+  "slug": "wageningen",
+  "province": "Gelderland",
+  "gemeente": "Wageningen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Wageningen"
+ },
+ {
+  "name": "Zutphen",
+  "slug": "zutphen",
+  "province": "Gelderland",
+  "gemeente": "Zutphen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Zutphen"
+ },
+ {
+  "name": "Alkmaar",
+  "slug": "alkmaar",
+  "province": "Noord-Holland",
+  "gemeente": "Alkmaar",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Alkmaar"
+ },
+ {
+  "name": "Amstelveen",
+  "slug": "amstelveen",
+  "province": "Noord-Holland",
+  "gemeente": "Amstelveen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Amstelveen"
+ },
+ {
+  "name": "Amsterdam",
+  "slug": "amsterdam",
+  "province": "Noord-Holland",
+  "gemeente": "Amsterdam",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Amsterdam"
+ },
+ {
+  "name": "Amsterdam Centrum",
+  "slug": "amsterdam-centrum",
+  "province": "Noord-Holland",
+  "gemeente": "Amsterdam",
+  "parent": "amsterdam",
+  "type": "wijk",
+  "served": true,
+  "nameEn": "Amsterdam Centrum"
+ },
+ {
+  "name": "Amsterdam Noord",
+  "slug": "amsterdam-noord",
+  "province": "Noord-Holland",
+  "gemeente": "Amsterdam",
+  "parent": "amsterdam",
+  "type": "wijk",
+  "served": true,
+  "nameEn": "Amsterdam Noord"
+ },
+ {
+  "name": "Amsterdam Oost",
+  "slug": "amsterdam-oost",
+  "province": "Noord-Holland",
+  "gemeente": "Amsterdam",
+  "parent": "amsterdam",
+  "type": "wijk",
+  "served": true,
+  "nameEn": "Amsterdam Oost"
+ },
+ {
+  "name": "Amsterdam Zuid",
+  "slug": "amsterdam-zuid",
+  "province": "Noord-Holland",
+  "gemeente": "Amsterdam",
+  "parent": "amsterdam",
+  "type": "wijk",
+  "served": true,
+  "nameEn": "Amsterdam Zuid"
+ },
+ {
+  "name": "Bussum",
+  "slug": "bussum",
+  "province": "Noord-Holland",
+  "gemeente": "Gooise Meren",
+  "parent": "gooise-meren",
+  "type": "kern",
+  "served": true,
+  "nameEn": "Bussum"
+ },
+ {
+  "name": "Diemen",
+  "slug": "diemen",
+  "province": "Noord-Holland",
+  "gemeente": "Diemen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Diemen"
+ },
+ {
+  "name": "Gooise Meren",
+  "slug": "gooise-meren",
+  "province": "Noord-Holland",
+  "gemeente": "Gooise Meren",
+  "parent": null,
+  "type": "gemeente",
+  "served": true,
+  "nameEn": "Gooise Meren"
+ },
+ {
+  "name": "Haarlem",
+  "slug": "haarlem",
+  "province": "Noord-Holland",
+  "gemeente": "Haarlem",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Haarlem"
+ },
+ {
+  "name": "Hilversum",
+  "slug": "hilversum",
+  "province": "Noord-Holland",
+  "gemeente": "Hilversum",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Hilversum"
+ },
+ {
+  "name": "Hoofddorp",
+  "slug": "hoofddorp",
+  "province": "Noord-Holland",
+  "gemeente": "Haarlemmermeer",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Hoofddorp"
+ },
+ {
+  "name": "Huizen",
+  "slug": "huizen",
+  "province": "Noord-Holland",
+  "gemeente": "Huizen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Huizen"
+ },
+ {
+  "name": "Naarden",
+  "slug": "naarden",
+  "province": "Noord-Holland",
+  "gemeente": "Gooise Meren",
+  "parent": "gooise-meren",
+  "type": "kern",
+  "served": true,
+  "nameEn": "Naarden"
+ },
+ {
+  "name": "Purmerend",
+  "slug": "purmerend",
+  "province": "Noord-Holland",
+  "gemeente": "Purmerend",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Purmerend"
+ },
+ {
+  "name": "Zaandam",
+  "slug": "zaandam",
+  "province": "Noord-Holland",
+  "gemeente": "Zaanstad",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Zaandam"
+ },
+ {
+  "name": "Abcoude",
+  "slug": "abcoude",
+  "province": "Utrecht",
+  "gemeente": "De Ronde Venen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Abcoude"
+ },
+ {
+  "name": "Amersfoort",
+  "slug": "amersfoort",
+  "province": "Utrecht",
+  "gemeente": "Amersfoort",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Amersfoort"
+ },
+ {
+  "name": "Baarn",
+  "slug": "baarn",
+  "province": "Utrecht",
+  "gemeente": "Baarn",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Baarn"
+ },
+ {
+  "name": "Breukelen",
+  "slug": "breukelen",
+  "province": "Utrecht",
+  "gemeente": "Stichtse Vecht",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Breukelen"
+ },
+ {
+  "name": "Bunnik",
+  "slug": "bunnik",
+  "province": "Utrecht",
+  "gemeente": "Bunnik",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Bunnik"
+ },
+ {
+  "name": "De Bilt",
+  "slug": "de-bilt",
+  "province": "Utrecht",
+  "gemeente": "De Bilt",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "De Bilt"
+ },
+ {
+  "name": "Houten",
+  "slug": "houten",
+  "province": "Utrecht",
+  "gemeente": "Houten",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Houten"
+ },
+ {
+  "name": "IJsselstein",
+  "slug": "ijsselstein",
+  "province": "Utrecht",
+  "gemeente": "IJsselstein",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "IJsselstein"
+ },
+ {
+  "name": "Leusden",
+  "slug": "leusden",
+  "province": "Utrecht",
+  "gemeente": "Leusden",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Leusden"
+ },
+ {
+  "name": "Lopik",
+  "slug": "lopik",
+  "province": "Utrecht",
+  "gemeente": "Lopik",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Lopik"
+ },
+ {
+  "name": "Maarssen",
+  "slug": "maarssen",
+  "province": "Utrecht",
+  "gemeente": "Stichtse Vecht",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Maarssen"
+ },
+ {
+  "name": "Mijdrecht",
+  "slug": "mijdrecht",
+  "province": "Utrecht",
+  "gemeente": "De Ronde Venen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Mijdrecht"
+ },
+ {
+  "name": "Montfoort",
+  "slug": "montfoort",
+  "province": "Utrecht",
+  "gemeente": "Montfoort",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Montfoort"
+ },
+ {
+  "name": "Nieuwegein",
+  "slug": "nieuwegein",
+  "province": "Utrecht",
+  "gemeente": "Nieuwegein",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Nieuwegein"
+ },
+ {
+  "name": "Oudewater",
+  "slug": "oudewater",
+  "province": "Utrecht",
+  "gemeente": "Oudewater",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Oudewater"
+ },
+ {
+  "name": "Soest",
+  "slug": "soest",
+  "province": "Utrecht",
+  "gemeente": "Soest",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Soest"
+ },
+ {
+  "name": "Utrecht",
+  "slug": "utrecht",
+  "province": "Utrecht",
+  "gemeente": "Utrecht",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Utrecht"
+ },
+ {
+  "name": "Utrecht Centrum",
+  "slug": "utrecht-centrum",
+  "province": "Utrecht",
+  "gemeente": "Utrecht",
+  "parent": "utrecht",
+  "type": "wijk",
+  "served": true,
+  "nameEn": "Utrecht Centrum"
+ },
+ {
+  "name": "Utrecht Zuid",
+  "slug": "utrecht-zuid",
+  "province": "Utrecht",
+  "gemeente": "Utrecht",
+  "parent": "utrecht",
+  "type": "wijk",
+  "served": true,
+  "nameEn": "Utrecht Zuid"
+ },
+ {
+  "name": "Veenendaal",
+  "slug": "veenendaal",
+  "province": "Utrecht",
+  "gemeente": "Veenendaal",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Veenendaal"
+ },
+ {
+  "name": "Vianen",
+  "slug": "vianen",
+  "province": "Utrecht",
+  "gemeente": "Vijfheerenlanden",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Vianen"
+ },
+ {
+  "name": "Vinkeveen",
+  "slug": "vinkeveen",
+  "province": "Utrecht",
+  "gemeente": "De Ronde Venen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Vinkeveen"
+ },
+ {
+  "name": "Wijk bij Duurstede",
+  "slug": "wijk-bij-duurstede",
+  "province": "Utrecht",
+  "gemeente": "Wijk bij Duurstede",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Wijk bij Duurstede"
+ },
+ {
+  "name": "Woerden",
+  "slug": "woerden",
+  "province": "Utrecht",
+  "gemeente": "Woerden",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Woerden"
+ },
+ {
+  "name": "Zeist",
+  "slug": "zeist",
+  "province": "Utrecht",
+  "gemeente": "Zeist",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Zeist"
+ },
+ {
+  "name": "Alphen aan den Rijn",
+  "slug": "alphen-aan-den-rijn",
+  "province": "Zuid-Holland",
+  "gemeente": "Alphen aan den Rijn",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Alphen aan den Rijn"
+ },
+ {
+  "name": "Capelle aan den IJssel",
+  "slug": "capelle-aan-den-ijssel",
+  "province": "Zuid-Holland",
+  "gemeente": "Capelle aan den IJssel",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Capelle aan den IJssel"
+ },
+ {
+  "name": "Delft",
+  "slug": "delft",
+  "province": "Zuid-Holland",
+  "gemeente": "Delft",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Delft"
+ },
+ {
+  "name": "Den Haag",
+  "slug": "den-haag",
+  "province": "Zuid-Holland",
+  "gemeente": "Den Haag",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "The Hague (Den Haag)"
+ },
+ {
+  "name": "Dordrecht",
+  "slug": "dordrecht",
+  "province": "Zuid-Holland",
+  "gemeente": "Dordrecht",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Dordrecht"
+ },
+ {
+  "name": "Gouda",
+  "slug": "gouda",
+  "province": "Zuid-Holland",
+  "gemeente": "Gouda",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Gouda"
+ },
+ {
+  "name": "Leiden",
+  "slug": "leiden",
+  "province": "Zuid-Holland",
+  "gemeente": "Leiden",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Leiden"
+ },
+ {
+  "name": "Rotterdam",
+  "slug": "rotterdam",
+  "province": "Zuid-Holland",
+  "gemeente": "Rotterdam",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Rotterdam"
+ },
+ {
+  "name": "Schiedam",
+  "slug": "schiedam",
+  "province": "Zuid-Holland",
+  "gemeente": "Schiedam",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Schiedam"
+ },
+ {
+  "name": "Spijkenisse",
+  "slug": "spijkenisse",
+  "province": "Zuid-Holland",
+  "gemeente": "Nissewaard",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Spijkenisse"
+ },
+ {
+  "name": "Vlaardingen",
+  "slug": "vlaardingen",
+  "province": "Zuid-Holland",
+  "gemeente": "Vlaardingen",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Vlaardingen"
+ },
+ {
+  "name": "Zoetermeer",
+  "slug": "zoetermeer",
+  "province": "Zuid-Holland",
+  "gemeente": "Zoetermeer",
+  "parent": null,
+  "type": "stad",
+  "served": true,
+  "nameEn": "Zoetermeer"
+ }
+]

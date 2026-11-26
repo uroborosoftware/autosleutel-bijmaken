@@ -1,0 +1,16 @@
+---
+import Pic from './Pic.astro';
+import { url } from '../data/site.js';
+const { list, lang } = Astro.props;
+---
+<ul class="city-cards">
+  {list.map((p, i) => (
+    <li data-reveal data-d={(i % 4) + 1}>
+      <a href={url('werkgebied', lang, p.slug)}>
+        <Pic name={`plaats-${p.slug}`} alt="" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 25vw" />
+        <span class="cc-txt"><small>{p.parent ? p.gemeente : p.province}</small><span class="nm">{lang === 'nl' ? p.name : p.nameEn}</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+    </li>
+  ))}
+</ul>

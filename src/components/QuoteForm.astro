@@ -1,0 +1,67 @@
+---
+import { formText } from '../data/pages.js';
+import { url } from '../data/site.js';
+const { lang } = Astro.props;
+const f = formText[lang];
+const name = lang === 'nl' ? 'prijsopgave' : 'quote-en';
+const id = s => `${s}-${lang}`;
+const req = `<span class="req" aria-hidden="true">*</span><span class="sr-only">(${f.required})</span>`;
+---
+<form class="form" name={name} method="POST" action="/api/quote" novalidate data-form data-err={JSON.stringify(f.err)} id="formulier">
+  <input type="hidden" name="taal" value={lang} />
+  <p class="hp" aria-hidden="true"><label>Bedrijf <input name="bedrijf" tabindex="-1" autocomplete="off" /></label></p>
+  <div class="form-summary" role="alert" data-summary></div>
+  <div class="field">
+    <label for={id('f-name')}>{f.name} <Fragment set:html={req} /></label>
+    <input id={id('f-name')} name="naam" autocomplete="name" required aria-describedby={id('e-name')} data-rule="name" />
+    <p class="error" id={id('e-name')}></p>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for={id('f-tel')}>{f.phone}</label>
+      <input id={id('f-tel')} name="telefoon" type="tel" autocomplete="tel" aria-describedby={`${id('h-contact')} ${id('e-tel')}`} data-rule="phone" />
+      <p class="error" id={id('e-tel')}></p>
+    </div>
+    <div class="field">
+      <label for={id('f-mail')}>{f.email}</label>
+      <input id={id('f-mail')} name="email" type="email" autocomplete="email" aria-describedby={`${id('h-contact')} ${id('e-mail')}`} data-rule="email" />
+      <p class="error" id={id('e-mail')}></p>
+    </div>
+  </div>
+  <p class="hint muted" id={id('h-contact')} style="margin:-10px 0 0;font-size:.86rem">{f.contactHint}</p>
+  <div class="row">
+    <div class="field">
+      <label for={id('f-place')}>{f.place} <Fragment set:html={req} /></label>
+      <input id={id('f-place')} name="plaats_postcode" autocomplete="address-level2" required aria-describedby={`${id('h-place')} ${id('e-place')}`} data-rule="place" />
+      <p class="hint" id={id('h-place')}>{f.placeHint}</p>
+      <p class="error" id={id('e-place')}></p>
+    </div>
+    <div class="field">
+      <label for={id('f-model')}>{f.model} <Fragment set:html={req} /></label>
+      <input id={id('f-model')} name="merk_model" required aria-describedby={`${id('h-model')} ${id('e-model')}`} data-rule="model" />
+      <p class="hint" id={id('h-model')}>{f.modelHint}</p>
+      <p class="error" id={id('e-model')}></p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for={id('f-year')}>{f.year}</label>
+      <input id={id('f-year')} name="bouwjaar" inputmode="numeric" maxlength="4" aria-describedby={id('e-year')} data-rule="year" />
+      <p class="error" id={id('e-year')}></p>
+    </div>
+    <fieldset class="field">
+      <legend>{f.spare}</legend>
+      <div class="radios">
+        <label><input type="radio" name="reservesleutel" value="ja" /> {f.yes}</label>
+        <label><input type="radio" name="reservesleutel" value="nee" /> {f.no}</label>
+        <label><input type="radio" name="reservesleutel" value="weet niet" /> {f.unknown}</label>
+      </div>
+    </fieldset>
+  </div>
+  <div class="field">
+    <label for={id('f-msg')}>{f.message}</label>
+    <textarea id={id('f-msg')} name="omschrijving" rows="4" maxlength="1500"></textarea>
+  </div>
+  <div><button class="btn" type="submit">{f.submit}<span class="arr" aria-hidden="true">→</span></button></div>
+  <p class="hint muted" style="font-size:.88rem">{f.privacy} <a href={url('privacy', lang)}>{f.privacyLink}</a>.</p>
+</form>

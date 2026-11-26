@@ -1,0 +1,66 @@
+---
+// Code-drawn, stylised illustrations (no photos, no emblems). kind: 'place' | 'brand' | 'service'.
+// Place motif follows the regional texture: gabled canal houses + water (Noord-/Zuid-Holland, Utrecht),
+// low modern blocks + polder lines (Flevoland), trees and pitched roofs (Gelderland). Seeded per slug so pages differ.
+const { kind = 'service', seed = 'x', province = '', label = '', vehicle = 'personenauto' } = Astro.props;
+let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+const rnd = () => ((h = (h * 1664525 + 1013904223) >>> 0) / 2 ** 32);
+const water = ['Noord-Holland', 'Utrecht', 'Zuid-Holland'].includes(province);
+const houses = [];
+if (kind === 'place') {
+  let x = 0;
+  while (x < 400) {
+    const w = 34 + Math.round(rnd() * 26), ht = 70 + Math.round(rnd() * 80);
+    const style = province === 'Flevoland' ? 'flat' : province === 'Gelderland' ? (rnd() < .45 ? 'tree' : 'pitch') : (rnd() < .65 ? 'gable' : 'pitch');
+    houses.push({ x, w, ht, style, win: rnd() });
+    x += w + (style === 'tree' ? 10 : 2);
+  }
+}
+const tone = ['#1c2025', '#22272d', '#181b20'];
+const sunX = 300 - Math.round(rnd() * 120);
+const roofOf = (b, top) => b.style === 'gable' ? `M${b.x} ${top} L${b.x + b.w / 2} ${top - 22} L${b.x + b.w} ${top} Z`
+  : b.style === 'pitch' ? `M${b.x - 2} ${top} L${b.x + b.w / 2} ${top - 16} L${b.x + b.w + 2} ${top} Z` : '';
+---
+<svg viewBox="0 0 400 300" role="img" aria-label={label} preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="300" fill="#131619"/>
+  <circle cx={sunX} cy="70" r="38" fill="#d42a24" opacity=".9"/>
+  {kind === 'place' && (
+    <g>
+      {houses.map((b, i) => {
+        const top = 240 - b.ht, fill = tone[i % 3];
+        if (b.style === 'tree') return (
+          <g><rect x={b.x + b.w / 2 - 3} y="200" width="6" height="40" fill="#22272d"/><circle cx={b.x + b.w / 2} cy="188" r={b.w / 2} fill="#1f2a24"/></g>
+        );
+        const roof = roofOf(b, top);
+        return (
+          <g>
+            <rect x={b.x} y={top} width={b.w} height={b.ht} fill={fill}/>
+            {roof && <path d={roof} fill={fill}/>}
+            {Array.from({ length: Math.floor(b.ht / 30) }, (_, r) => (
+              <rect x={b.x + b.w / 2 - 6} y={top + 12 + r * 28} width="12" height="14" fill={(b.win + r * .37) % 1 > .6 ? '#d42a24' : '#2b3138'}/>
+            ))}
+          </g>
+        );
+      })}
+      <rect y="240" width="400" height="60" fill={water ? '#0f1a22' : '#0e1013'}/>
+      {water && [0, 1, 2].map(i => <path d={`M${20 + i * 130} ${262 + i * 9}h60`} stroke="rgb(212 42 36 / .35)" stroke-width="2"/>)}
+      {province === 'Flevoland' && [0, 1, 2].map(i => <path d={`M0 ${252 + i * 14}H400`} stroke="rgb(255 255 255 / .08)"/>)}
+    </g>
+  )}
+  {kind !== 'place' && (
+    <g>
+      <rect y="232" width="400" height="68" fill="#0e1013"/>
+      {vehicle === 'bedrijfswagen'
+        ? <path d="M70 230V140h170v90M240 165h55l35 35v30H240z" fill="#1c2025" stroke="rgb(255 255 255 / .18)" stroke-width="2"/>
+        : <path d="M60 228c0-20 10-30 30-34l40-30c12-8 24-12 40-12h70c18 0 30 6 42 16l34 28c26 4 44 12 44 32z" fill="#1c2025" stroke="rgb(255 255 255 / .18)" stroke-width="2"/>}
+      <circle cx="120" cy="232" r="22" fill="#0b0d10" stroke="#2b3138" stroke-width="6"/>
+      <circle cx="300" cy="232" r="22" fill="#0b0d10" stroke="#2b3138" stroke-width="6"/>
+    </g>
+  )}
+  <g transform={kind === 'place' ? 'translate(250 168) rotate(-24)' : 'translate(270 74) rotate(-24)'}>
+    <g class="key-float">
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#d42a24" stroke-width="10"/>
+      <path d="M20 -5h66v10H20zM60 5h7v12h-7zM74 5h7v8h-7z" fill="#d42a24"/>
+    </g>
+  </g>
+</svg>

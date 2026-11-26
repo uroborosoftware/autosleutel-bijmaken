@@ -1,0 +1,284 @@
+[
+ {
+  "name": "Alfa Romeo",
+  "slug": "alfa-romeo",
+  "vehicle": "personenauto",
+  "initials": "AR"
+ },
+ {
+  "name": "Audi",
+  "slug": "audi",
+  "vehicle": "personenauto",
+  "initials": "A"
+ },
+ {
+  "name": "Bentley",
+  "slug": "bentley",
+  "vehicle": "personenauto",
+  "initials": "B"
+ },
+ {
+  "name": "BMW",
+  "slug": "bmw",
+  "vehicle": "personenauto",
+  "initials": "B"
+ },
+ {
+  "name": "Chery",
+  "slug": "chery",
+  "vehicle": "personenauto",
+  "initials": "C"
+ },
+ {
+  "name": "Chevrolet",
+  "slug": "chevrolet",
+  "vehicle": "personenauto",
+  "initials": "C"
+ },
+ {
+  "name": "Citroën",
+  "slug": "citroen",
+  "vehicle": "personenauto",
+  "initials": "C"
+ },
+ {
+  "name": "Dacia",
+  "slug": "dacia",
+  "vehicle": "personenauto",
+  "initials": "D"
+ },
+ {
+  "name": "Daewoo",
+  "slug": "daewoo",
+  "vehicle": "personenauto",
+  "initials": "D"
+ },
+ {
+  "name": "DAF",
+  "slug": "daf",
+  "vehicle": "bedrijfswagen",
+  "initials": "D"
+ },
+ {
+  "name": "Daihatsu",
+  "slug": "daihatsu",
+  "vehicle": "personenauto",
+  "initials": "D"
+ },
+ {
+  "name": "Dodge",
+  "slug": "dodge",
+  "vehicle": "personenauto",
+  "initials": "D"
+ },
+ {
+  "name": "Fiat",
+  "slug": "fiat",
+  "vehicle": "personenauto",
+  "initials": "F"
+ },
+ {
+  "name": "Ford",
+  "slug": "ford",
+  "vehicle": "personenauto",
+  "initials": "F"
+ },
+ {
+  "name": "Honda",
+  "slug": "honda",
+  "vehicle": "personenauto",
+  "initials": "H"
+ },
+ {
+  "name": "Hyundai",
+  "slug": "hyundai",
+  "vehicle": "personenauto",
+  "initials": "H"
+ },
+ {
+  "name": "Infiniti",
+  "slug": "infiniti",
+  "vehicle": "personenauto",
+  "initials": "I"
+ },
+ {
+  "name": "Isuzu",
+  "slug": "isuzu",
+  "vehicle": "bedrijfswagen",
+  "initials": "I"
+ },
+ {
+  "name": "Iveco",
+  "slug": "iveco",
+  "vehicle": "bedrijfswagen",
+  "initials": "I"
+ },
+ {
+  "name": "Jaguar",
+  "slug": "jaguar",
+  "vehicle": "personenauto",
+  "initials": "J"
+ },
+ {
+  "name": "Kia",
+  "slug": "kia",
+  "vehicle": "personenauto",
+  "initials": "K"
+ },
+ {
+  "name": "Lancia",
+  "slug": "lancia",
+  "vehicle": "personenauto",
+  "initials": "L"
+ },
+ {
+  "name": "Land Rover",
+  "slug": "land-rover",
+  "vehicle": "personenauto",
+  "initials": "LR"
+ },
+ {
+  "name": "Lexus",
+  "slug": "lexus",
+  "vehicle": "personenauto",
+  "initials": "L"
+ },
+ {
+  "name": "Maserati",
+  "slug": "maserati",
+  "vehicle": "personenauto",
+  "initials": "M"
+ },
+ {
+  "name": "Mazda",
+  "slug": "mazda",
+  "vehicle": "personenauto",
+  "initials": "M"
+ },
+ {
+  "name": "Mercedes-Benz",
+  "slug": "mercedes-benz",
+  "vehicle": "personenauto",
+  "initials": "MB"
+ },
+ {
+  "name": "MINI",
+  "slug": "mini",
+  "vehicle": "personenauto",
+  "initials": "M"
+ },
+ {
+  "name": "Mitsubishi",
+  "slug": "mitsubishi",
+  "vehicle": "personenauto",
+  "initials": "M"
+ },
+ {
+  "name": "Nissan",
+  "slug": "nissan",
+  "vehicle": "personenauto",
+  "initials": "N"
+ },
+ {
+  "name": "Opel",
+  "slug": "opel",
+  "vehicle": "personenauto",
+  "initials": "O"
+ },
+ {
+  "name": "Peugeot",
+  "slug": "peugeot",
+  "vehicle": "personenauto",
+  "initials": "P"
+ },
+ {
+  "name": "Porsche",
+  "slug": "porsche",
+  "vehicle": "personenauto",
+  "initials": "P"
+ },
+ {
+  "name": "Renault",
+  "slug": "renault",
+  "vehicle": "personenauto",
+  "initials": "R"
+ },
+ {
+  "name": "Rolls-Royce",
+  "slug": "rolls-royce",
+  "vehicle": "personenauto",
+  "initials": "RR"
+ },
+ {
+  "name": "Rover",
+  "slug": "rover",
+  "vehicle": "personenauto",
+  "initials": "R"
+ },
+ {
+  "name": "Saab",
+  "slug": "saab",
+  "vehicle": "personenauto",
+  "initials": "S"
+ },
+ {
+  "name": "SEAT",
+  "slug": "seat",
+  "vehicle": "personenauto",
+  "initials": "S"
+ },
+ {
+  "name": "Škoda",
+  "slug": "skoda",
+  "vehicle": "personenauto",
+  "initials": "Š"
+ },
+ {
+  "name": "Smart",
+  "slug": "smart",
+  "vehicle": "personenauto",
+  "initials": "S"
+ },
+ {
+  "name": "SsangYong",
+  "slug": "ssangyong",
+  "vehicle": "personenauto",
+  "initials": "S"
+ },
+ {
+  "name": "Subaru",
+  "slug": "subaru",
+  "vehicle": "personenauto",
+  "initials": "S"
+ },
+ {
+  "name": "Suzuki",
+  "slug": "suzuki",
+  "vehicle": "personenauto",
+  "initials": "S"
+ },
+ {
+  "name": "Tesla",
+  "slug": "tesla",
+  "vehicle": "personenauto",
+  "initials": "T"
+ },
+ {
+  "name": "Toyota",
+  "slug": "toyota",
+  "vehicle": "personenauto",
+  "initials": "T"
+ },
+ {
+  "name": "Volkswagen",
+  "slug": "volkswagen",
+  "vehicle": "personenauto",
+  "initials": "V"
+ },
+ {
+  "name": "Volvo",
+  "slug": "volvo",
+  "vehicle": "personenauto",
+  "initials": "V"
+ }
+]

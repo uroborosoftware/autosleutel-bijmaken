@@ -1,0 +1,9 @@
+node_modules
+dist
+.astro
+.playwright-mcp
+docs/.gen-*.log
+assets-raw
+.wrangler/
+.dev.vars*
+.env*
