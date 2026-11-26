@@ -28,3 +28,4 @@ Bu proje autosleutel-kwijt'in kopyasıdır; yukarıdaki kararlar aksi yazılmad�
 - **Form alanı** `reservesleutel` adı korundu (function uyumu); etiketi "werkende sleutel aanwezig?" anlamında.
 - **Görseller.** Aydınlık/gün ışığı tonları + turuncu vurgu, bijmaken sahneleri (iki anahtar, kesim makinesi, programlama). Şehir prompt'u: landmark yalnız gerçekten o yere aitse. Dosya adları kaynakla aynı (şablon uyumu), içerik yeni.
 - **keywords.csv.** Hacim sütunu boş: hacim verisi yok, uydurulmadı.
+- **Kaynaktan kalan dokümanlar.** docs/brief-v2.md ve docs/rakip-analizi.md kaynak projeye (kwijt) aittir, yalnız arka plan için tutuldu; bu sitenin olgu kaynağı bedrijfsgegevens.md.

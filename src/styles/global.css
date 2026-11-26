@@ -303,7 +303,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .ftr h2 { font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--on-dark); font-stretch: 100%; margin-bottom: 14px; }
 .ftr ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .ftr .logo { color: var(--on-dark); margin-bottom: 14px; }
-.ftr-big { font-size: clamp(2.4rem, 10.5vw, 10.5rem); font-weight: 750; font-stretch: 108%; letter-spacing: -.055em; line-height: .85; color: var(--ink-3); margin: 64px 0 28px; white-space: nowrap; user-select: none; }
+.ftr-big { font-size: clamp(2.4rem, 10.5vw, 10.5rem); font-weight: 750; font-stretch: 108%; letter-spacing: -.055em; line-height: .85; color: #6b6b6b; margin: 64px 0 28px; white-space: nowrap; user-select: none; }
 .ftr-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line-dark); padding-top: 24px; font-size: .85rem; }
 .ftr-bottom button { border-radius: var(--r-sm); background: none; border: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; padding: 0; }
 @media (max-width: 900px) { .ftr-grid { grid-template-columns: 1fr 1fr; } }
@@ -396,7 +396,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .pnl-l { left: 0; top: 0; bottom: 0; width: 32%; transform: translateX(calc(var(--p, 1) * -100%)); }
 .pnl-r { right: 0; top: 0; bottom: 0; width: 32%; transform: translateX(calc(var(--p, 1) * 100%)); }
 .pin-text { position: relative; z-index: 2; margin: 0; padding: 0 var(--gut); text-align: center; font-family: var(--f); font-weight: 500; letter-spacing: -.035em; line-height: 1; font-size: clamp(2.4rem, 7vw, 6.8rem); max-width: 14ch; color: #fff; mix-blend-mode: difference; transform: translateY(calc((1 - var(--p, 1)) * 40px)); }
-.pin-text em { font-style: normal; color: var(--accent); mix-blend-mode: normal; }
+.pin-text em { font-style: normal; color: inherit; } /* difference blend would turn orange into blue over the white panels */
 html:not(.anim) .pin { height: auto; }
 html:not(.anim) .pin-stage { position: relative; height: 70vh; }
 html:not(.anim) .pnl { display: none; }
