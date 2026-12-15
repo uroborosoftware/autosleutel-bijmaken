@@ -10,14 +10,14 @@
                                     "id":  "welke-functies-gebruikt-de-tweede-bestuurder",
                                     "h2":  "Welke functies gebruikt de tweede bestuurder?",
                                     "paragraphs":  [
-                                                       "Loop de handelingen langs die jullie bij een rit uitvoeren. Druk je op een knop om de Porsche te ontgrendelen, laat je de sleutel in je jaszak of gebruik je een metalen blad? Beschrijf apart wat je doet om de motor te starten. Model en bouwjaar helpen ons te bepalen welke uitvoering je hebt. Voor een mechanisch onderdeel kan frezen nodig zijn. Voor een transponder, afstandsbediening of keyless sleutel kan daar programmering bij komen. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+                                                       "Loop de handelingen langs die jullie bij een rit uitvoeren. Druk je op een knop om de Porsche te ontgrendelen, laat je de sleutel in je jaszak of gebruik je een metalen blad? Beschrijf apart wat je doet om de motor te starten. Model en bouwjaar helpen ons te bepalen welke uitvoering je hebt. Voor een mechanisch onderdeel kan frezen nodig zijn. Voor een transponder, afstandsbediening of keyless sleutel kan daar programmering bij komen. Wij helpen bij de meeste modellen. Geef merk, model en bouwjaar door via het formulier."
                                                    ]
                                 },
                                 {
                                     "id":  "een-porsche-reserve-voor-wie-de-auto-deelt",
                                     "h2":  "Een Porsche-reserve voor wie de auto deelt",
                                     "paragraphs":  [
-                                                       "Bekijk of beide bestuurders dezelfde functies nodig hebben. Tel vervolgens hoeveel sleutels de Porsche nu daadwerkelijk kunnen starten en hoeveel je erbij wilt. Met die aantallen kunnen we de stappen voor het bijmaken beoordelen. Geef bij de aanvraag het kenteken of VIN door, samen met de plek waar je de auto meestal overdraagt. De prijsopgave hangt af van de auto, het sleuteltype en de gewenste locatie. We kunnen binnen ons werkgebied naar de Porsche komen. Je kunt ook met de auto naar Kapelstraat 9c in Bussum komen. Voor het bijmaken controleren we de kentekencard en een geldig identiteitsbewijs. Vermeld bij een gedeelde, afgesloten parkeerplek ook waar de auto precies bereikbaar is."
+                                                       "Vraag een prijsopgave aan via het formulier. Bekijk of beide bestuurders dezelfde functies nodig hebben. Tel vervolgens hoeveel sleutels de Porsche nu daadwerkelijk kunnen starten en hoeveel je erbij wilt. Met die aantallen kunnen we de stappen voor het bijmaken beoordelen. Geef bij de aanvraag het kenteken of VIN door, samen met de plek waar je de auto meestal overdraagt. De prijsopgave hangt af van de auto, het sleuteltype en de gewenste locatie. We kunnen binnen ons werkgebied naar de Porsche komen. Voor het bijmaken controleren we de kentekencard en een geldig identiteitsbewijs. Vermeld bij een gedeelde, afgesloten parkeerplek ook waar de auto precies bereikbaar is."
                                                    ]
                                 }
                             ],
@@ -53,8 +53,8 @@
                                "a":  "Schrijf op of je die tijdens het instappen, starten of beide in je jaszak houdt."
                            },
                            {
-                               "q":  "Waar kan ik terecht met mijn Cayenne?",
-                               "a":  "Geef de standplaats door als je een bezoek binnen ons werkgebied wilt, of kies voor Bussum."
+                               "q":  "Kunnen jullie een reservesleutel maken waar mijn Cayenne staat?",
+                               "a":  "Geef de standplaats via het formulier door als je een bezoek binnen ons werkgebied wilt."
                            }
                        ],
                "imageAlt":  "Autosleutel afgebeeld naast een auto zonder merklogo"
@@ -69,14 +69,14 @@
                                     "id":  "put-the-second-driver-s-routine-on-the-request",
                                     "h2":  "Put the second driver\u0027s routine on the request",
                                     "paragraphs":  [
-                                                       "Think through the usual routine when someone else takes the car. Does that driver put a blade in a lock, press a button or carry the key in a pocket? Include the steps for getting in, starting and locking the Porsche again. The model and year put those details into context. A spare with a blade may need cutting, and the job may also involve programming a transponder, remote or keyless key, depending on the setup. We help with most models; send us the make, model and year for a quick check."
+                                                       "Think through the usual routine when someone else takes the car. Does that driver put a blade in a lock, press a button or carry the key in a pocket? Include the steps for getting in, starting and locking the Porsche again. The model and year put those details into context. A spare with a blade may need cutting, and the job may also involve programming a transponder, remote or keyless key, depending on the setup. We help with most models. Include the make, model and year in the quote form."
                                                    ]
                                 },
                                 {
                                     "id":  "arrange-a-spare-around-where-you-share-the-car",
                                     "h2":  "Arrange a spare around where you share the car",
                                     "paragraphs":  [
-                                                       "Count the Porsche keys in working order and write down how many you would like to add. If you already have two that work differently, say which one you use most. The working count helps us assess the procedure for an additional key. Include the Dutch number plate or VIN and the address where the Porsche will be available. The quote depends on the car, key type and location. You can book a visit within our service area or bring the car to Kapelstraat 9c in Bussum. Before making the spare, we check your Dutch vehicle registration certificate and valid ID. Bring the working key you described so it is available with the car."
+                                                       "Request a quote via the form. Count the Porsche keys in working order and write down how many you would like to add. If you already have two that work differently, say which one you use most. The working count helps us assess the procedure for an additional key. Include the Dutch number plate or VIN and the address where the Porsche will be available. The quote depends on the car, key type and location. If the car is within our service area, use the quote form to request a visit. Before making the spare, we check your Dutch vehicle registration certificate and valid ID. Bring the working key you described so it is available with the car."
                                                    ]
                                 }
                             ],
@@ -112,8 +112,8 @@
                                "a":  "Include that detail if you want the duplicate to work in the same way."
                            },
                            {
-                               "q":  "Can I bring my Cayenne to Bussum for a spare?",
-                               "a":  "Select the Bussum address as the location when you request a quote for your Cayenne."
+                               "q":  "Can you make a spare key where my Cayenne is parked?",
+                               "a":  "Include the Cayenne’s location in the quote form to request a visit within our service area."
                            }
                        ],
                "imageAlt":  "Car key pictured beside an unbranded car"

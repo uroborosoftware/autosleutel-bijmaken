@@ -22,7 +22,7 @@ export function allRoutes() {
   for (const key of ['home', 'diensten', 'kosten', 'over', 'contact', 'werkgebied', 'merken']) add(key, key, paths[key]);
   add('bedankt', 'bedankt', paths.bedankt, { noindex: true });
   for (const key of ['privacy', 'cookies', 'terms']) if (legal[key]) add('legal', key, paths[key]);
-  for (const p of livePlaces) add('place', 'werkgebied', { nl: `${paths.werkgebied.nl}/${p.slug}`, en: `${paths.werkgebied.en}/${p.slug}` }, { rec: p });
-  for (const b of liveBrands) add('brand', 'merken', { nl: `${paths.merken.nl}/${b.slug}`, en: `${paths.merken.en}/${b.slug}` }, { rec: b });
+  for (const p of livePlaces) add('place', 'werkgebied', { nl: p.slug, en: `en/${p.slug}` }, { rec: p });
+  for (const b of liveBrands) add('brand', 'merken', { nl: b.slug, en: `en/${b.slug}` }, { rec: b });
   return out;
 }

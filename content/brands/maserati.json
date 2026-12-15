@@ -17,8 +17,8 @@
         "id": "een-prijsopgave-voor-jouw-maserati",
         "h2": "Een prijsopgave voor jouw Maserati",
         "paragraphs": [
-          "Geef bij de prijsaanvraag het exacte model, het bouwjaar en het kenteken of VIN op. Vermeld hoeveel sleutels momenteel werken en hoeveel extra exemplaren je wilt. Heb je twee exemplaren waarvan er maar één alle gewenste functies uitvoert? Beschrijf ze afzonderlijk. Dat helpt om vast te stellen welke sleutel als uitgangspunt kan dienen en welke functies de reserve moet krijgen. De prijs is op aanvraag en hangt af van de auto, het sleuteltype en de locatie. Kies of je de auto in Bussum wilt aanbieden of dat je binnen ons werkgebied liever op de standplaats afspreekt. Voor het bijmaken controleren we je kentekenbewijs en een geldig identiteitsbewijs.",
-          "Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+          "Geef bij de prijsaanvraag het exacte model, het bouwjaar en het kenteken of VIN op. Vermeld hoeveel sleutels momenteel werken en hoeveel extra exemplaren je wilt. Heb je twee exemplaren waarvan er maar één alle gewenste functies uitvoert? Beschrijf ze afzonderlijk. Dat helpt om vast te stellen welke sleutel als uitgangspunt kan dienen en welke functies de reserve moet krijgen. De prijs is op aanvraag en hangt af van de auto, het sleuteltype en de locatie. Binnen het werkgebied kun je via het formulier een bezoek bij de auto aanvragen. Voor het bijmaken controleren we je kentekenbewijs en een geldig identiteitsbewijs.",
+          "Wij helpen bij de meeste modellen. Geef merk, model en bouwjaar door via het formulier."
         ]
       }
     ],
@@ -77,8 +77,8 @@
         "id": "tell-us-where-the-maserati-is-kept",
         "h2": "Tell us where the Maserati is kept",
         "paragraphs": [
-          "If the car is kept away from home, use its actual location when requesting a quote. You can arrange a visit within our service area or bring the Maserati to Kapelstraat 9c in Bussum. The location, vehicle and key type all affect the quote. Send the model, year and registration number or VIN, along with a count of working keys and the number of spares you want. If one of your keys has fewer working features, describe that separately so we know what you use on a typical drive. Have your Dutch vehicle registration certificate and valid ID available for us to check before making the spare.",
-          "We help with most models; send us the make, model and year for a quick check."
+          "Request a quote via the form. If the car is kept away from home, use its actual location when requesting a quote. If the car is within our service area, use the quote form to request a visit. The location, vehicle and key type all affect the quote. Send the model, year and registration number or VIN, along with a count of working keys and the number of spares you want. If one of your keys has fewer working features, describe that separately so we know what you use on a typical drive. Have your Dutch vehicle registration certificate and valid ID available for us to check before making the spare.",
+          "We help with most models. Include the make, model and year in the quote form."
         ]
       }
     ],
@@ -114,8 +114,8 @@
         "a": "Say what you use each button for and mention any features that work while the key stays in your pocket or bag."
       },
       {
-        "q": "Can I bring a Maserati in from storage for a spare?",
-        "a": "You can bring the car to our address in Bussum. Include that preference when you ask for a quote."
+        "q": "Can you make a spare key for my Maserati while it is in storage?",
+        "a": "If the car is within our service area, include its location in the quote form to request a visit."
       }
     ],
     "imageAlt": "Illustration of a car key beside an unbadged car"

@@ -11,15 +11,15 @@
         "h2": "Breng de functies van je Lexus-sleutel in kaart",
         "paragraphs": [
           "Als je de Lexus start zonder de sleutel uit je tas te halen, merk je misschien vooral dat de auto op de sleutel reageert. Let bij je aanvraag ook op hoe de deuren ontgrendelen en welke knoppen je eventueel gebruikt. Bij Lexus kunnen het model, het bouwjaar en de uitvoering verschil maken voor het type reservesleutel. Meld het ook als je een sleutel met een metalen blad gebruikt in plaats van een smart key.",
-          "Slijpen kan nodig zijn als de extra sleutel een metalen blad heeft. Afhankelijk van de sleutel en de auto kan het programmeren betrekking hebben op de transponder, afstandsbediening of keyless functies. Geef aan hoeveel sleutels werken en of je met elk daarvan op dezelfde manier kunt instappen en starten. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+          "Slijpen kan nodig zijn als de extra sleutel een metalen blad heeft. Afhankelijk van de sleutel en de auto kan het programmeren betrekking hebben op de transponder, afstandsbediening of keyless functies. Geef aan hoeveel sleutels werken en of je met elk daarvan op dezelfde manier kunt instappen en starten. Wij helpen bij de meeste modellen. Geef merk, model en bouwjaar door via het formulier."
         ]
       },
       {
         "id": "prijsopgave",
         "h2": "Vraag een prijs aan voor de functies die je wilt gebruiken",
         "paragraphs": [
-          "Voeg het kenteken of VIN toe aan je aanvraag en beschrijf welke functies je op de reserve wilt hebben. Noteer hoeveel extra exemplaren je wilt en waar de Lexus staat. We geven de prijs op aanvraag, op basis van de auto, het sleuteltype en de locatie.",
-          "Je kunt met de Lexus naar ons adres in Bussum komen. Staat de auto binnen het werkgebied, dan kun je ook een bezoek bij de auto aanvragen. Voor het maken van de extra sleutel controleren we het kentekenbewijs en een geldig identiteitsbewijs."
+          "Vraag een prijsopgave aan via het formulier. Voeg het kenteken of VIN toe aan je aanvraag en beschrijf welke functies je op de reserve wilt hebben. Noteer hoeveel extra exemplaren je wilt en waar de Lexus staat. We geven de prijs op aanvraag, op basis van de auto, het sleuteltype en de locatie.",
+          "Staat de Lexus binnen het werkgebied, dan kun je via het formulier een bezoek bij de auto aanvragen. Voor het maken van de extra sleutel controleren we het kentekenbewijs en een geldig identiteitsbewijs."
         ]
       }
     ],
@@ -74,18 +74,18 @@
     "sections": [
       {
         "id": "key-type",
-        "h2": "Tell us how you use the Lexus from door to ignition",
+        "h2": "Tell us how you use the Lexus for unlocking and starting",
         "paragraphs": [
           "Try describing the key as if you were handing it to someone who had never driven your Lexus. Do they press a button on the fob to get in, touch the handle with the fob nearby, or turn a blade? What do they do next to start the car? Along with the model and year, this makes it easier to identify which functions your current key uses.",
-          "Give us a count of the keys you can drive with and say whether they all work the same way. If there is a blade in the current key, mention it even if you seldom use it. Making another key can involve cutting that blade and programming the transponder or the functions for remote or keyless operation. We help with most models; send us the make, model and year for a quick check."
+          "Give us a count of the keys you can drive with and say whether they all work the same way. If there is a blade in the current key, mention it even if you seldom use it. Making another key can involve cutting that blade and programming the transponder or the functions for remote or keyless operation. We help with most models. Include the make, model and year in the quote form."
         ]
       },
       {
         "id": "quote",
         "h2": "Get a quote for the Lexus spare you need",
         "paragraphs": [
-          "When contacting us, add the registration number or VIN, the number of extra keys you want and the vehicle location. A quote is available on request and takes into account the vehicle, the key type and where the work will be done.",
-          "Bring the car to our Bussum address if that suits you, or ask for a visit if your Lexus is within the service area. We verify ownership using your Dutch vehicle registration certificate and valid ID before making an additional key."
+          "Request a quote via the form. In the quote form, add the registration number or VIN, the number of extra keys you want and the vehicle location. A quote is available on request and takes into account the vehicle, the key type and where the work will be done.",
+          "If the car is within our service area, use the quote form to request a visit. We verify ownership using your Dutch vehicle registration certificate and valid ID before making an additional key."
         ]
       }
     ],
@@ -98,7 +98,7 @@
       {
         "id": "is",
         "name": "IS",
-        "text": "An enquiry about a second IS key can start with a description of the one you carry. Mention any blade and explain whether you use it at the door or ignition."
+        "text": "An enquiry about a second IS key can start with a description of the one you carry. Mention any blade and explain whether you use it to unlock or start the car."
       },
       {
         "id": "nx",

@@ -30,20 +30,20 @@ export const paths = {
   cookies: { nl: 'cookieverklaring', en: 'en/cookie-policy' },
   terms: { nl: 'algemene-voorwaarden', en: 'en/terms-and-conditions' },
 };
-export const url = (key, lang, slug) => '/' + paths[key][lang] + (slug ? '/' + slug : '');
+// place and brand pages live at the root: /amsterdam, /bmw, /en/amsterdam
+export const url = (key, lang, slug) => slug ? (lang === 'en' ? '/en/' : '/') + slug : '/' + paths[key][lang];
 
 export const t = {
   nl: {
     htmlLang: 'nl-NL', ogLocale: 'nl_NL',
     nav: { diensten: 'Diensten', over: 'Over ons', werkgebied: 'Werkgebied', merken: 'Merken', contact: 'Contact', kosten: 'Kosten' },
     menu: 'Menu', close: 'Sluiten', skip: 'Naar inhoud',
-    call: 'Bel direct', callShort: 'Bel', whatsapp: 'WhatsApp', quote: 'Vraag een prijsopgave aan', check: 'Controleer beschikbaarheid',
-    available: '24/7 bereikbaar', home: 'Home', faqTitle: 'Veelgestelde vragen', readMore: 'Lees meer',
+    quote: 'Vraag een prijsopgave aan', check: 'Controleer beschikbaarheid',
+    home: 'Home', faqTitle: 'Veelgestelde vragen', readMore: 'Lees meer',
     langName: 'Nederlands', otherLang: 'English',
     footer: {
-      tagline: 'Reservesleutel of extra autosleutel bijmaken: gesneden en geprogrammeerd voor jouw auto. Op locatie of aan de Kapelstraat in Bussum.',
-      disclaimer: 'Autosleutel Bijmaken is niet gelieerd aan de genoemde automerken. Merknamen worden alleen gebruikt om aan te geven voor welke auto\'s wij werken.',
-      legal: 'Autosleutel Bijmaken is een handelsnaam van CarKey24', kvk: 'KvK', pages: 'Pagina\'s', info: 'Informatie', contact: 'Contact', cookieSettings: 'Cookie-instellingen',
+      tagline: 'Reservesleutel of extra autosleutel bijmaken: gesneden en geprogrammeerd voor jouw auto.',
+      pages: 'Pagina\'s', info: 'Informatie', cookieSettings: 'Cookie-instellingen',
     },
     cookie: {
       title: 'Cookies', text: 'We gebruiken alleen analytische cookies als je daar toestemming voor geeft. Zonder toestemming meten we niets.',
@@ -54,13 +54,12 @@ export const t = {
     htmlLang: 'en', ogLocale: 'en_GB',
     nav: { diensten: 'Services', over: 'About us', werkgebied: 'Service areas', merken: 'Brands', contact: 'Contact', kosten: 'Costs' },
     menu: 'Menu', close: 'Close', skip: 'Skip to content',
-    call: 'Call now', callShort: 'Call', whatsapp: 'WhatsApp', quote: 'Request a quote', check: 'Check availability',
-    available: 'Available 24/7', home: 'Home', faqTitle: 'Frequently asked questions', readMore: 'Read more',
+    quote: 'Request a quote', check: 'Check availability',
+    home: 'Home', faqTitle: 'Frequently asked questions', readMore: 'Read more',
     langName: 'English', otherLang: 'Nederlands',
     footer: {
-      tagline: 'A spare or extra car key, cut and programmed for your car. At your location or at Kapelstraat in Bussum.',
-      disclaimer: 'Autosleutel Bijmaken is not affiliated with the car brands mentioned. Brand names are only used to indicate which cars we work on.',
-      legal: 'Autosleutel Bijmaken is a trade name of CarKey24', kvk: 'Chamber of Commerce (KvK)', pages: 'Pages', info: 'Information', contact: 'Contact', cookieSettings: 'Cookie settings',
+      tagline: 'A spare or extra car key, cut and programmed for your car.',
+      pages: 'Pages', info: 'Information', cookieSettings: 'Cookie settings',
     },
     cookie: {
       title: 'Cookies', text: 'We only use analytics cookies if you allow it. Without your consent we measure nothing.',

@@ -17,7 +17,7 @@
         "id": "quote",
         "h2": "Een offerte voor een tweede Daewoo-sleutel",
         "paragraphs": [
-          "Maak eerst een korte inventaris van wat je bij de auto hebt gekregen. Tel de sleutels waarmee je de motor daadwerkelijk kunt starten en meld een eventuele losse zender apart. Stuur vervolgens merk, model, bouwjaar, kenteken of VIN, het sleuteltype, het aantal werkende sleutels, het gewenste aantal reserves en de plek waar de auto staat. De prijs is op aanvraag en hangt af van de auto, de gewenste sleutel en de locatie. Voor de meeste Daewoo-modellen kunnen we helpen. Met merk, model en bouwjaar kunnen we je aanvraag snel beoordelen. Houd je kentekencard en geldig identiteitsbewijs bij de hand voor de eigendomscontrole."
+          "Maak eerst een korte inventaris van wat je bij de auto hebt gekregen. Tel de sleutels waarmee je de motor daadwerkelijk kunt starten en meld een eventuele losse zender apart. Stuur vervolgens merk, model, bouwjaar, kenteken of VIN, het sleuteltype, het aantal werkende sleutels, het gewenste aantal reserves en de plek waar de auto staat. De prijs is op aanvraag en hangt af van de auto, de gewenste sleutel en de locatie. Voor de meeste Daewoo-modellen kunnen we helpen. Met merk, model en bouwjaar kunnen we je aanvraag beoordelen. Houd je kentekencard en geldig identiteitsbewijs bij de hand voor de eigendomscontrole. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -35,7 +35,7 @@
       {
         "id": "nubira",
         "name": "Nubira",
-        "text": "Geef bij een extra sleutel voor een Nubira aan of er een losse zender bij je contactsleutel hoort. Dan kunnen we uitzoeken welke onderdelen nodig zijn voor de gewenste reserve."
+        "text": "Geef bij een extra sleutel voor een Nubira aan of er een losse zender bij je sleutel hoort. Dan kunnen we uitzoeken welke onderdelen nodig zijn voor de gewenste reserve."
       }
     ],
     "faq": [
@@ -48,8 +48,8 @@
         "a": "Dat kan afhankelijk van de uitvoering. Geef het model en bouwjaar door, zodat we kunnen nagaan of programmeren nodig is."
       },
       {
-        "q": "Kan ik mijn Daewoo meenemen naar Bussum?",
-        "a": "Je kunt met de auto en de werkende sleutel terecht op Kapelstraat 9c in Bussum. Neem vooraf contact op met de gegevens van je Daewoo."
+        "q": "Kan ik een reservesleutel voor mijn Daewoo op locatie aanvragen?",
+        "a": "Vraag een prijsopgave aan via het formulier en vermeld waar je Daewoo staat. Binnen ons werkgebied kunnen we naar de auto komen. Houd de werkende sleutel bij de hand."
       }
     ],
     "imageAlt": "Autosleutel met losse zender naast een auto zonder embleem"
@@ -58,20 +58,20 @@
     "seoTitle": "Spare Daewoo car key | Request a quote",
     "metaDescription": "Need a spare key for an older Daewoo in the Netherlands? Tell us which key you use to start and unlock your car, then request a quote for a second one.",
     "h1": "Spare Daewoo car key",
-    "intro": "A used Daewoo may come with a single ignition key and a separate remote. When you order a spare, it helps to describe the two pieces separately.",
+    "intro": "A used Daewoo may come with a single key and a separate remote. When you order a spare, it helps to describe the two pieces separately.",
     "sections": [
       {
         "id": "key-type",
         "h2": "Check what came with the car",
         "paragraphs": [
-          "Start with the key you actually use to start your Daewoo and note how you unlock the doors. If you carry a separate remote, say whether you want remote locking on the extra key as well. A plain-looking key can still contain a transponder, depending on the model and year. Cutting a blade copies its shape, while programming registers compatible electronics where the vehicle requires them. Tell us if you have another key that opens a door and whether it starts the car as well. That gives us a clearer picture of how many working ignition keys are available and what the spare needs to do."
+          "Start with the key you actually use to start your Daewoo and note how you unlock the doors. If you carry a separate remote, say whether you want remote locking on the extra key as well. A plain-looking key can still contain a transponder, depending on the model and year. Cutting a blade copies its shape, while programming registers compatible electronics where the vehicle requires them. Tell us if you have another key that opens a door and whether it starts the car as well. That gives us a clearer picture of how many working keys are available and what the spare needs to do."
         ]
       },
       {
         "id": "quote",
         "h2": "Get a quote using the registration details",
         "paragraphs": [
-          "Use the make and model recorded on the Dutch vehicle registration certificate, especially if the paperwork and the badge are different. Send the year, Dutch plate or VIN, key type and the number of keys that still work. Include how many spares you want and where the Daewoo is usually parked. We cover most Daewoo models and can check your request quickly when you provide the make, model and year. Quotes depend on the car, the key and where the work takes place. Before we make the key, we check your Dutch vehicle registration certificate and a valid ID. You can arrange a visit at your location within our service area or bring the car to Bussum."
+          "Use the make and model recorded on the Dutch vehicle registration certificate, especially if the paperwork and the badge are different. Send the year, Dutch plate or VIN, key type and the number of keys that still work. Include how many spares you want and where the Daewoo is usually parked. We cover most Daewoo models and can check your request when you provide the make, model and year. Quotes depend on the car, the key and where the work takes place. Before we make the key, we check your Dutch vehicle registration certificate and a valid ID. You can request a visit to the vehicle within our service area. Request a quote via the form."
         ]
       }
     ],
@@ -89,17 +89,17 @@
       {
         "id": "nubira",
         "name": "Nubira",
-        "text": "If your Nubira came with two different keys, say which one you use in the ignition. That helps us assess which key you need duplicated."
+        "text": "If your Nubira came with two different keys, say which one you use to start the car. That helps us assess which key you need duplicated."
       }
     ],
     "faq": [
       {
-        "q": "What if my Daewoo has a door key and an ignition key?",
+        "q": "What if my Daewoo has a door key and an key?",
         "a": "Describe each key and tell us which function you need the spare to cover. Include whether both keys are currently in use."
       },
       {
-        "q": "Does a worn Daewoo blade affect a spare key enquiry?",
-        "a": "Mention wear or difficulty turning the blade when you ask for a quote. Tell us which locks the key still operates and whether it starts the car."
+        "q": "What should I say about the blade when requesting a Daewoo spare?",
+        "a": "Say whether the blade is fixed or folds out. Tell us whether you use it to unlock the doors, start the car or do both."
       },
       {
         "q": "Can I request a spare after buying a used Daewoo?",

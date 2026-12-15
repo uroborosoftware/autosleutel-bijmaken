@@ -10,16 +10,16 @@
         "id": "huidige-sleutel",
         "h2": "Bijmaken met de sleutel die je hebt",
         "paragraphs": [
-          "Leg bij je aanvraag uit hoe je de Saab nu gebruikt. Steek je een sleutel in het contact, bedien je de centrale vergrendeling met knoppen of gebruik je een losse afstandsbediening? Vermeld bij een mechanische sleutel ook of je dezelfde sleutel gebruikt voor het portier en het contact. Die informatie helpt om te bepalen welke functies de reserve moet overnemen.",
-          "Het model en bouwjaar geven richting aan die beoordeling. Afhankelijk van de uitvoering moet het sleutelblad worden geslepen of gefreesd en moet de transponder voor het starten worden geprogrammeerd. Voor een reserve met knoppen kan ook de afstandsbediening programmeerwerk vragen. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+          "Leg bij je aanvraag uit hoe je de Saab nu gebruikt. Start je met een sleutelblad en bedien je de centrale vergrendeling met knoppen op de sleutel of met een losse afstandsbediening? Vermeld bij een mechanische sleutel ook of je dezelfde sleutel gebruikt voor het ontgrendelen en starten. Die informatie helpt om te bepalen welke functies de reserve moet overnemen.",
+          "Het model en bouwjaar geven richting aan die beoordeling. Afhankelijk van de uitvoering moet het sleutelblad worden geslepen of gefreesd en moet de transponder voor het starten worden geprogrammeerd. Voor een reserve met knoppen kan ook de afstandsbediening programmeerwerk vragen. Wij helpen bij de meeste modellen. Geef merk, model en bouwjaar door via het formulier."
         ]
       },
       {
         "id": "prijsopgave",
         "h2": "Een prijsopgave voor je oudere Saab",
         "paragraphs": [
-          "Geef aan hoeveel sleutels je hebt waarmee je de Saab nu kunt starten, en hoeveel reserves je wilt. Is er maar één werkend exemplaar, vermeld dan ook welke functies je daarmee nog gebruikt. Zo is duidelijk welke sleutel als uitgangspunt kan dienen en welke functies je op de reserve wilt kunnen gebruiken.",
-          "Stuur het kenteken of VIN mee en vermeld waar de auto staat. Zeg erbij of je naar Bussum wilt komen of een afspraak bij de auto in het werkgebied wilt. De prijs is op aanvraag en hangt af van de auto, de benodigde sleutel en de locatie. Leg vóór het bijmaken je kentekenbewijs en een geldig identiteitsbewijs klaar."
+          "Vraag een prijsopgave aan via het formulier. Geef aan hoeveel sleutels je hebt waarmee je de Saab nu kunt starten, en hoeveel reserves je wilt. Is er maar één werkend exemplaar, vermeld dan ook welke functies je daarmee nog gebruikt. Zo is duidelijk welke sleutel als uitgangspunt kan dienen en welke functies je op de reserve wilt kunnen gebruiken.",
+          "Vermeld het kenteken of VIN en de standplaats in het formulier. Binnen het werkgebied kunnen we bij de auto afspreken. De prijs is op aanvraag en hangt af van de auto, de benodigde sleutel en de locatie. Leg vóór het bijmaken je kentekenbewijs en een geldig identiteitsbewijs klaar."
         ]
       }
     ],
@@ -66,16 +66,16 @@
         "id": "current-key",
         "h2": "Work out which functions you want",
         "paragraphs": [
-          "Start with the way you drive the car. If you put a key into the ignition, say whether that same key also works in the door. If a separate remote handles locking, describe it alongside the key itself. This is particularly helpful when you are dealing with an older Saab and are unsure how to describe what came with the car.",
-          "The model and year help identify the work involved. A blade may need cutting, and a transponder may need programming before a duplicate can start the engine. If you want remote locking on the spare, include that in your enquiry. We help with most models; send us the make, model and year for a quick check."
+          "Start with the way you drive the car. If you use a key blade to start the car, say whether that same key also works in the door. If a separate remote handles locking, describe it alongside the key itself. This is particularly helpful when you are dealing with an older Saab and are unsure how to describe what came with the car.",
+          "The model and year help identify the work involved. A blade may need cutting, and a transponder may need programming before a duplicate can start the engine. If you want remote locking on the spare, include that in your enquiry. We help with most models. Include the make, model and year in the quote form."
         ]
       },
       {
         "id": "request-a-quote",
         "h2": "Ask for a quote with the car details",
         "paragraphs": [
-          "Count the keys that currently start your Saab and tell us how many copies you want. If only one works, describe what it can do and whether you want the spare to handle the same tasks. The available working key or the vehicle can form the basis for the job, depending on the setup.",
-          "Give us the registration number or VIN and the location of the vehicle. You can enquire about a visit within the service area or bring the car to Bussum. Prices are on request and depend on the vehicle, key type and location. Have your Dutch vehicle registration certificate and valid ID ready for the ownership check before the key is made."
+          "Request a quote via the form. Count the keys that currently start your Saab and tell us how many copies you want. If only one works, describe what it can do and whether you want the spare to handle the same tasks. The available working key or the vehicle can form the basis for the job, depending on the setup.",
+          "Give us the registration number or VIN and the location of the vehicle. If the car is within our service area, use the quote form to request a visit. Prices are on request and depend on the vehicle, key type and location. Have your Dutch vehicle registration certificate and valid ID ready for the ownership check before the key is made."
         ]
       }
     ],
@@ -98,7 +98,7 @@
     ],
     "faq": [
       {
-        "q": "Can I ask about a Saab spare if I only use the ignition key?",
+        "q": "Can I ask about a Saab spare if I only use a key blade to start the car?",
         "a": "Yes. Include the year and describe any separate remote you have so we can assess the requested copy."
       },
       {

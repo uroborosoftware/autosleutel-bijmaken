@@ -27,7 +27,7 @@
         "h2": "Vraag een prijsopgave aan met de locatie erbij",
         "paragraphs": [
           "Noteer het merk, model en bouwjaar van je auto en voeg het kenteken of VIN toe. Zet in hetzelfde bericht welk sleuteltype je nu gebruikt, hoeveel werkende exemplaren je hebt en hoeveel je er wilt laten bijmaken. De auto, uitvoering van de sleutel en locatie spelen mee bij de prijsopgave.",
-          "Geef aan of je een bezoek bij je auto in Wageningen wilt of dat je met de auto naar Kapelstraat 9c in Bussum komt. Voor we de sleutel maken controleren we het eigendom aan de hand van het kentekenbewijs en een geldig identiteitsbewijs. Neem beide mee als je de afspraak op de campus plant."
+          "Vermeld in het formulier waar de auto in Wageningen zal staan. Voor we de sleutel maken controleren we het eigendom aan de hand van het kentekenbewijs en een geldig identiteitsbewijs. Neem beide mee als je de afspraak op de campus plant."
         ]
       }
     ],
@@ -65,7 +65,7 @@
         "id": "wageningen-household-spare",
         "h2": "Choose which functions the spare needs",
         "paragraphs": [
-          "If you are arranging the spare for a housemate or family member, check how you both use the car. Mention if you routinely unlock it by touching the handle with the fob nearby, press a button to unlock the doors, or turn a blade in the ignition. These details help describe the key alongside the make and model.",
+          "If you are arranging the spare for a housemate or family member, check how you both use the car. Mention if you routinely unlock it by touching the handle with the fob nearby, press a button to unlock the doors, or use a traditional metal key. These details help describe the key alongside the make and model.",
           "An extra key can require a cut blade and programmed electronics, depending on the vehicle and key type. Let us know how many keys start the vehicle today, and count how many additional keys the household needs. You can use a working key or the vehicle as the basis for making a spare."
         ]
       },
@@ -73,7 +73,7 @@
         "id": "wageningen-quote-details",
         "h2": "Choose the address for the appointment",
         "paragraphs": [
-          "You can arrange a visit to the car in Wageningen or bring it to Kapelstraat 9c in Bussum. For a quote, send your car’s make, model and year, plus its number plate or VIN. Include the parking location along with the description of the working key and the number of extras you want. The quote takes into account the vehicle, the kind of key and where the work is arranged.",
+          "We can visit the car where it is parked in Wageningen. For a quote, send your car’s make, model and year, plus its number plate or VIN. Include the parking location along with the description of the working key and the number of extras you want. The quote takes into account the vehicle, the kind of key and where the work is arranged.",
           "We use valid identification and the Dutch vehicle registration certificate to check ownership before making the extra key. Arrange ahead of time to have both available if you also share the vehicle paperwork."
         ]
       }

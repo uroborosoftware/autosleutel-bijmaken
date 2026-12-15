@@ -4,7 +4,7 @@
     "seoTitle": "Nissan sleutel bijmaken | Vraag een prijsopgave aan",
     "metaDescription": "Een extra Nissan-sleutel voor thuis of voor een tweede bestuurder? Beschrijf je huidige sleutel en vraag een prijsopgave aan voor jouw model en bouwjaar.",
     "h1": "Nissan sleutel bijmaken",
-    "intro": "Heb je bij de aankoop van je Nissan \u00e9\u00e9n werkende sleutel meegekregen? Geef bij je aanvraag voor een reserve aan hoe je de portieren opent en of je de sleutel nodig hebt in het contact.",
+    "intro": "Heb je bij de aankoop van je Nissan één werkende sleutel meegekregen? Geef bij je aanvraag voor een reserve aan hoe je de portieren opent en hoe je de auto start.",
     "sections": [
       {
         "id": "ontgrendelen-en-starten",
@@ -18,8 +18,8 @@
         "id": "nissan-prijsopgave",
         "h2": "Welke gegevens bepalen de prijsopgave?",
         "paragraphs": [
-          "Vraag een prijsopgave aan met het model, bouwjaar en kenteken of VIN van jouw Nissan. Omschrijf het sleuteltype en vermeld hoeveel sleutels de auto op dit moment kunnen starten. Zet erbij hoeveel extra exemplaren je wilt, bijvoorbeeld \u00e9\u00e9n voor thuis of een tweede exemplaar voor iemand die de auto regelmatig leent. De auto, het benodigde sleuteltype en de locatie bepalen samen de prijs. Geef de plaats van de auto door voor een afspraak op locatie in het werkgebied, of vermeld dat je met de Nissan naar Bussum kunt komen. Vooraf controleren we je kentekenbewijs en je geldige identiteitsbewijs.",
-          "Voor de meeste Nissan-modellen kunnen we helpen. Met het merk, model en bouwjaar kunnen we snel nagaan wat voor jouw Nissan van toepassing is."
+          "Vermeld in het formulier het model, bouwjaar en kenteken of VIN van jouw Nissan. Omschrijf het sleuteltype en vermeld hoeveel sleutels de auto op dit moment kunnen starten. Zet erbij hoeveel extra exemplaren je wilt, bijvoorbeeld één voor thuis of een tweede exemplaar voor iemand die de auto regelmatig leent. De auto, het benodigde sleuteltype en de locatie bepalen samen de prijs. Binnen het werkgebied kun je via het formulier een bezoek bij de auto aanvragen. Vooraf controleren we je kentekenbewijs en je geldige identiteitsbewijs.",
+          "Voor de meeste Nissan-modellen kunnen we helpen. Met het merk, model en bouwjaar kunnen we nagaan wat voor jouw Nissan van toepassing is."
         ]
       }
     ],
@@ -79,8 +79,8 @@
         "id": "used-nissan-quote",
         "h2": "Get a quote after buying a one-key Nissan",
         "paragraphs": [
-          "The information from your purchase paperwork can help you fill in the model year and the registration number or VIN. Add the type of key supplied with the car, your count of working keys and your preferred number of duplicates. If the car is parked within our service area, you can request a visit and tell us where it is kept. Bussum is also an option if you can bring the Nissan to us. Quotes depend on the car, key type and location. We check your Dutch vehicle registration certificate and valid identification before making the key.",
-          "We can help with most Nissan models, and the make, model and year let us carry out a quick check for yours."
+          "Request a quote via the form. The information from your purchase paperwork can help you fill in the model year and the registration number or VIN. Add the type of key supplied with the car, your count of working keys and your preferred number of duplicates. If the car is parked within our service area, you can request a visit and tell us where it is kept. Quotes depend on the car, key type and location. We check your Dutch vehicle registration certificate and valid identification before making the key.",
+          "We can help with most Nissan models, and the make, model and year let us assess your Nissan."
         ]
       }
     ],
@@ -88,7 +88,7 @@
       {
         "id": "qashqai",
         "name": "Qashqai",
-        "text": "When asking about a Qashqai spare, include both entry and ignition details. Let us know whether you press a button on the key or use hands-free access."
+        "text": "When asking about a Qashqai spare, include both entry and starting details. Let us know whether you press a button on the key or use hands-free access."
       },
       {
         "id": "juke",

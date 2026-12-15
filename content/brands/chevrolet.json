@@ -11,7 +11,7 @@
         "h2": "Controleer de sleutel van je Chevrolet occasion",
         "paragraphs": [
           "Probeer na de aankoop hoe de Chevrolet met de meegeleverde sleutel start en hoe je de portieren normaal bedient. Noteer bij een Spark, Aveo of Cruze de precieze modelnaam en het bouwjaar. Bij oudere exemplaren is het zinvol om te beschrijven of er een vaste metalen sleutel, een klapsleutel of een losse afstandsbediening bij de auto zit.",
-          "Vertel ook of je met een sleutel in het contact start of een startknop gebruikt. Uiterlijk en uitvoering kunnen uiteenlopen. Met jouw beschrijving en het kenteken of VIN kunnen we gerichter beoordelen welke onderdelen voor een extra exemplaar in aanmerking komen."
+          "Vertel ook of je met het sleutelblad start of een startknop gebruikt. Uiterlijk en uitvoering kunnen uiteenlopen. Met jouw beschrijving en het kenteken of VIN kunnen we gerichter beoordelen welke onderdelen voor een extra exemplaar in aanmerking komen."
         ]
       },
       {
@@ -19,8 +19,8 @@
         "h2": "Welke werkzaamheden bepalen de prijs?",
         "paragraphs": [
           "Bij een sleutel met een metalen deel kan slijpen of frezen nodig zijn. Een transponder moet, als jouw Chevrolet die gebruikt, worden geprogrammeerd zodat de auto de extra sleutel herkent. Wil je ook de portieren met knoppen bedienen, geef die wens apart door. Heb je bij aankoop twee sleutels gekregen maar werkt er maar één, vermeld dan welke functies op elk exemplaar werken.",
-          "Het aantal bruikbare sleutels helpt bij de voorbereiding van het programmeerwerk. Geef daarnaast aan hoeveel reserves je wilt en waar de Chevrolet staat. De prijs van het bijmaken is op aanvraag en hangt af van de auto, het type sleutel en de locatie. Als je naar Bussum komt, neem dan de werkende sleutel en de autopapieren mee.",
-          "Voor de meeste Chevrolet-modellen kunnen we helpen. Stuur merk, model en bouwjaar om je uitvoering te laten beoordelen."
+          "Het aantal bruikbare sleutels helpt bij de voorbereiding van het programmeerwerk. Geef daarnaast aan hoeveel reserves je wilt en waar de Chevrolet staat. De prijs van het bijmaken is op aanvraag en hangt af van de auto, het type sleutel en de locatie. Houd bij een bezoek aan de auto de werkende sleutel en de autopapieren bij de hand.",
+          "Voor de meeste Chevrolet-modellen kunnen we helpen. Stuur merk, model en bouwjaar om je uitvoering te laten beoordelen. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -76,8 +76,8 @@
         "h2": "Tell us what you expect the spare to do",
         "paragraphs": [
           "You may want a spare that works the same way as the key you use now. List the functions you use on your Chevrolet, such as remote locking and starting. Depending on the car, making a spare can involve cutting a blade, programming the transponder that the car checks when you start it, or setting up remote functions.",
-          "The make and year help identify the setup, and the count of working keys helps us assess how to approach the job. We quote on request based on the car, the key type and its location. Include how many extras you want and where the vehicle is kept, or tell us if you prefer to bring it to our address in Bussum.",
-          "For most Chevrolet models we can help. Send the make, model and year so we can check your particular car."
+          "The make and year help identify the setup, and the count of working keys helps us assess how to approach the job. We quote on request based on the car, the key type and its location. Include how many extras you want and where the vehicle is kept.",
+          "For most Chevrolet models we can help. Send the make, model and year so we can check your particular car. Request a quote via the form."
         ]
       }
     ],
@@ -90,7 +90,7 @@
       {
         "id": "aveo",
         "name": "Aveo",
-        "text": "A used Aveo may come with a folding key or a different key arrangement depending on the car. For a spare, describe the one you have and how you use it in the ignition."
+        "text": "A used Aveo may come with a folding key or a different key arrangement depending on the car. For a spare, describe the one you have and how you start the car with it."
       },
       {
         "id": "cruze",
@@ -100,7 +100,7 @@
     ],
     "faq": [
       {
-        "q": "How do I describe a Chevrolet key if the buttons and ignition work differently?",
+        "q": "What should I say about the remote and starting functions when I request a Chevrolet spare?",
         "a": "Tell us which buttons respond and whether the same key starts your Chevrolet, so we can assess a spare for the functions you use."
       },
       {

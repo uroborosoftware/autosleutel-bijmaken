@@ -4,7 +4,7 @@
     "seoTitle": "Reservesleutel voor je auto in Purmerend",
     "metaDescription": "Laat een extra autosleutel maken in Purmerend, van de Koemarkt tot Weidevenne. Geef door waar je auto staat en vraag een prijsopgave aan voor jouw sleutel.",
     "h1": "Autosleutel bijmaken in Purmerend",
-    "intro": "Heb je in Purmerend een auto gekocht waar maar één sleutel bij zat? Autosleutel Bijmaken maakt een extra exemplaar bij de auto, of je komt met de auto naar Bussum.",
+    "intro": "Heb je in Purmerend een auto gekocht waar maar één sleutel bij zat? Autosleutel Bijmaken kan bij de auto een extra exemplaar maken.",
     "sections": [
       {
         "id": "koemarkt",
@@ -24,7 +24,7 @@
         "id": "offerte",
         "h2": "Van sleutelgegevens naar een afspraak",
         "paragraphs": [
-          "Voor een prijsopgave geef je merk, model en bouwjaar op, met het kenteken of chassisnummer (VIN). Vermeld het sleuteltype, hoeveel werkende sleutels je hebt, hoeveel je erbij wilt en waar in Purmerend de auto staat. De prijs hangt af van de auto, de sleutel en de locatie. Bij het bijmaken kunnen we de sleutel slijpen of frezen en, afhankelijk van de uitvoering, de transponder, afstandsbediening of keyless functies programmeren. Houd vóór het maken van de sleutel je kentekencard en een geldig identiteitsbewijs bij de hand voor de eigendomscontrole. Wil je naar Bussum komen met de auto? Geef die voorkeur aan via telefoon, WhatsApp of het formulier."
+          "Voor een prijsopgave geef je merk, model en bouwjaar op, met het kenteken of chassisnummer (VIN). Vermeld het sleuteltype, hoeveel werkende sleutels je hebt, hoeveel je erbij wilt en waar in Purmerend de auto staat. De prijs hangt af van de auto, de sleutel en de locatie. Bij het bijmaken kunnen we de sleutel slijpen of frezen en, afhankelijk van de uitvoering, de transponder, afstandsbediening of keyless functies programmeren. Houd vóór het maken van de sleutel je kentekencard en een geldig identiteitsbewijs bij de hand voor de eigendomscontrole. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -38,8 +38,8 @@
         "a": "Schrijf de volledige stationsnaam, bijvoorbeeld Purmerend Weidevenne of Purmerend Overwhere, en vermeld het parkeerterrein of de aangrenzende straat."
       },
       {
-        "q": "Kan ik vanuit Weidevenne met de auto naar jullie toe?",
-        "a": "Ja, je kunt met de auto en de werkende sleutel naar Kapelstraat 9c in Bussum komen. Geef bij je aanvraag aan dat je die optie kiest."
+        "q": "Kan ik bij mijn auto in Weidevenne afspreken?",
+        "a": "Vermeld in het formulier waar de auto in Weidevenne staat en zorg dat de werkende sleutel bij de auto beschikbaar is."
       }
     ],
     "imageAlt": "Autosleutel met knoppen en metalen baard"
@@ -48,7 +48,7 @@
     "seoTitle": "Duplicate car key in Purmerend",
     "metaDescription": "Need a spare car key in Purmerend? From Overwhere to the town centre, tell us where the car is parked and request a quote for a duplicate key.",
     "h1": "Spare car key in Purmerend",
-    "intro": "A car that came with just one key can make it awkward to share driving. If you keep your car in Purmerend, arrange a duplicate where it is parked or bring it to our address in Bussum.",
+    "intro": "A car that came with just one key can make it awkward to share driving. If you keep your car in Purmerend, you can arrange to have a spare made where it is parked.",
     "sections": [
       {
         "id": "overwhere",
@@ -82,8 +82,8 @@
         "a": "Enter the actual street or garage and use the Koemarkt as a landmark if it helps explain where the car is."
       },
       {
-        "q": "Where do I take the car if I prefer to drive from Overwhere?",
-        "a": "Bring it to Kapelstraat 9c, 1404 HT Bussum, with your working key. Let us know that you plan to come to us when you request the quote."
+        "q": "Can we meet at my usual parking spot in Overwhere?",
+        "a": "Enter the parking address in the form and have the working key with you at the car."
       }
     ],
     "imageAlt": "Car remote with a metal key blade"

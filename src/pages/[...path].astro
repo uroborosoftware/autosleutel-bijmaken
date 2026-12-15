@@ -21,7 +21,6 @@ const r = Astro.props;
 const { kind, key, lang, path, alt, rec } = r;
 const s = t[lang];
 const nl = lang === 'nl';
-const wa = `${biz.whatsapp}?text=${encodeURIComponent(nl ? 'Hallo, ik wil een extra autosleutel laten maken. Merk/model/bouwjaar: ' : 'Hi, I\'d like a spare car key made. Make/model/year: ')}`;
 const P = pages[key]?.[lang] ?? {};
 const c = rec?.content?.[lang];
 let title = P.seoTitle, desc = P.meta;
@@ -57,15 +56,15 @@ const L = nl ? {
   howTitle: 'Van aanvraag naar extra sleutel', how: 'Na je aanvraag krijg je een prijsopgave. Bij de afspraak bekijken we het kentekenbewijs en je ID. Daarna slijpen en programmeren we de extra sleutel waar nodig.',
   more: 'Bekijk de sleuteltypes', costs: 'Wat kost een extra sleutel?', models: 'Veelgezochte modellen', modelsNote: 'Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check.',
   allBrands: 'Bekijk alle merken', allAreas: 'Bekijk alle plaatsen', quick: 'Een reservesleutel aanvragen?', idNote: 'Neem het kentekenbewijs en een geldig identiteitsbewijs mee voor de controle bij je afspraak.',
-  commercial: 'Bedrijfswagen', costsShort: 'Sleuteltype, programmeerwerk, aantal exemplaren en locatie tellen mee in de prijsopgave.', address: 'Bezoekadres',
-  statement: ['Eén autosleutel in gebruik? ', 'Laat een reserve bijmaken.'], brandArea: n => `Een extra sleutel voor je ${n} laten maken? We werken bij de auto in 67 plaatsen en ontvangen je ook in Bussum.`,
+  commercial: 'Bedrijfswagen', costsShort: 'Sleuteltype, programmeerwerk, aantal exemplaren en locatie tellen mee in de prijsopgave.',
+  statement: ['Eén autosleutel in gebruik? ', 'Laat een reserve bijmaken.'], brandArea: n => `Een extra sleutel voor je ${n} laten maken? We werken bij de auto in 67 plaatsen.`,
 } : {
   related: 'Spare keys in nearby towns', need: 'Details for your spare key enquiry', needList: ['Vehicle make, model and year', 'Number plate or VIN', 'Key type and number of working keys', 'Number of spares you want', 'Where the car is parked'],
   howTitle: 'How to get a spare made', how: 'Send the vehicle details for a quote. At the appointment we check your registration certificate and ID, then cut and program the spare as needed.',
   more: 'Explore car key types', costs: 'What will a spare key cost?', models: 'Commonly searched models', modelsNote: 'We help with most models; send us the make, model and year for a quick check.',
   allBrands: 'Browse all makes', allAreas: 'See all locations', quick: 'Need a spare key quote?', idNote: 'Bring the Dutch vehicle registration certificate (kentekenbewijs) and a valid ID so we can check them at the appointment.',
-  commercial: 'Commercial vehicle', costsShort: 'Your quote reflects the key type, programming, number of copies and location.', address: 'Visit us at',
-  statement: ['Only one key for your car? ', 'Get a spare cut.'], brandArea: n => `For a spare ${n} key, book a mobile visit in one of the 67 places we cover or bring your vehicle to Bussum.`,
+  commercial: 'Commercial vehicle', costsShort: 'Your quote reflects the key type, programming, number of copies and location.',
+  statement: ['Only one key for your car? ', 'Get a spare cut.'], brandArea: n => `For a spare ${n} key, book a mobile visit in one of the 67 places we cover.`,
 };
 const H = pages.home[lang];
 const heroImg = { diensten: 'svc-programmeren', kosten: 'kosten', over: 'over-werkplaats', contact: 'contact-nacht', werkgebied: 'gal-garage', merken: 'gal-keyless', bedankt: 'cta' };
@@ -82,7 +81,6 @@ const quoteHref = url('contact', lang) + '#formulier';
         <p class="lead">{P.lead}</p>
         <div class="btns">
           <a class="btn" href={quoteHref}>{s.quote}<span class="arr" aria-hidden="true">→</span></a>
-          <a class="btn ghost" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.call} · {biz.phone}</a>
         </div>
         <div class="hero-stats">
           {P.stats.map(x => <div><b data-count={x.n} data-suffix={x.suffix}>{x.text ?? `${x.n}${x.suffix ?? ''}`}</b><span>{x.label}</span></div>)}
@@ -221,7 +219,6 @@ const quoteHref = url('contact', lang) + '#formulier';
       <Pic name="contact-nacht" alt="" class="bg" />
       <div class="wrap">
         <Faq items={P.faq} title={s.faqTitle} />
-        {P.sisterNote && <p>{P.sisterNote.text} <a href={P.sisterNote.href}>{P.sisterNote.label}</a></p>}
       </div>
     </section>
   </div>
@@ -234,7 +231,6 @@ const quoteHref = url('contact', lang) + '#formulier';
       <Crumbs items={crumbs} />
       <h1>{kind === 'legal' ? legal[key][lang].title : P.h1}</h1>
       {P.lead && <p class="lead">{P.lead}</p>}
-      {kind === 'bedankt' && <div class="btns" style="margin-top:28px"><a class="btn" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.call} · {biz.phone}</a><a class="btn wa" href={wa} data-ev="wa" rel="noopener">WhatsApp</a></div>}
     </div>
   </section>
 )}
@@ -261,7 +257,7 @@ const quoteHref = url('contact', lang) + '#formulier';
       <div class="cards">{P.factors.map((x, i) => <div class="card hov" data-reveal data-d={(i % 4) + 1}><span class="num">0{i + 1}</span><h3>{x.title}</h3><p>{x.text}</p></div>)}</div>
       <div class="split" style="margin-top:clamp(48px,7vw,96px)">
         <h2 data-letters aria-label={P.quoteTitle} set:html={letters(P.quoteTitle)} />
-        <div><p class="lead">{P.quoteText}</p><div class="btns"><a class="btn dark-btn" href={quoteHref}>{s.quote}<span class="arr" aria-hidden="true">→</span></a><a class="btn wa" href={wa} data-ev="wa" rel="noopener">WhatsApp</a></div></div>
+        <div><p class="lead">{P.quoteText}</p><div class="btns"><a class="btn dark-btn" href={quoteHref}>{s.quote}<span class="arr" aria-hidden="true">→</span></a></div></div>
       </div>
     </div>
   </section>
@@ -278,12 +274,7 @@ const quoteHref = url('contact', lang) + '#formulier';
 
 {kind === 'contact' && (
   <section class="dark" style="padding-top:0">
-    <div class="wrap split">
-      <div class="channels">
-        <a class="channel" href={`tel:${biz.phoneIntl}`} data-ev="tel"><span><small>{s.call} · {s.available}</small><b>{biz.phone}</b></span></a>
-        <a class="channel" href={wa} data-ev="wa" rel="noopener"><span><small>WhatsApp</small><b>+31 6 11 75 12 31</b></span></a>
-        <div class="channel"><span><small>{L.address}</small><b>{biz.street}, {biz.postal} {biz.city}</b></span></div>
-      </div>
+    <div class="wrap contact-form">
       <div class="box" style="color:var(--text)"><h2>{s.quote}</h2><QuoteForm lang={lang} /></div>
     </div>
   </section>
@@ -325,7 +316,6 @@ const quoteHref = url('contact', lang) + '#formulier';
         <p class="lead">{c.intro}</p>
         <div class="btns" style="margin-top:28px">
           <a class="btn" href={quoteHref}>{s.quote}<span class="arr" aria-hidden="true">→</span></a>
-          <a class="btn ghost" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.call}</a>
         </div>
       </div>
       <div class="page-hero-art"><span class="ai-tag">{nl ? 'AI-beeld' : 'AI image'}</span>
@@ -353,8 +343,8 @@ const quoteHref = url('contact', lang) + '#formulier';
       </div>
       <aside class="aside">
         <div class="box dark">
-          <h2>{L.quick}</h2><p class="muted">{s.available}</p>
-          <div class="btns"><a class="btn" href={`tel:${biz.phoneIntl}`} data-ev="tel">{biz.phone}</a><a class="btn wa" href={wa} data-ev="wa" rel="noopener">WhatsApp</a></div>
+          <h2>{L.quick}</h2>
+          <div class="btns"><a class="btn" href={quoteHref}>{s.quote}</a></div>
         </div>
         <div class="box"><h2>{L.need}</h2><ul>{L.needList.map(x => <li>{x}</li>)}</ul><p class="muted" style="font-size:.92rem;margin:0">{L.idNote}</p></div>
         {related.length > 0 && <div class="box">

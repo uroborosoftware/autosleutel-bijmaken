@@ -19,7 +19,7 @@
         "h2": "Geef door hoeveel sleutels je wilt bijmaken",
         "paragraphs": [
           "Tel de sleutels waarmee je Hyundai op dit moment start. Beschrijf ieder afwijkend exemplaar kort en zet het gewenste aantal extra sleutels in je aanvraag. Zo is duidelijk of je \u00e9\u00e9n sleutel bij een gebruikte i20 wilt, of meerdere voor bestuurders die dezelfde auto gebruiken.",
-          "Vermeld ook waar je Hyundai staat, samen met het kenteken of VIN. Je kunt bij ons in Bussum terecht of een locatie in ons werkgebied doorgeven. De prijs is op aanvraag en hangt samen met de auto, het sleuteltype en de locatie. We helpen met reservesleutels voor de meeste Hyundai-modellen. Vermeld merk, model en bouwjaar om snel te laten nagaan wat er voor jouw auto mogelijk is."
+          "Vermeld ook waar je Hyundai staat, samen met het kenteken of VIN. Binnen ons werkgebied kunnen we naar de auto komen. De prijs is op aanvraag en hangt samen met de auto, het sleuteltype en de locatie. We helpen met reservesleutels voor de meeste Hyundai-modellen. Vermeld merk, model en bouwjaar om te laten nagaan wat er voor jouw auto mogelijk is. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -55,8 +55,8 @@
         "a": "Vermeld dat je \u00e9\u00e9n werkende startsleutel hebt en omschrijf het andere exemplaar apart. Schrijf erbij welke functies je van de reserve verwacht."
       },
       {
-        "q": "Welke papieren neem ik mee als ik met mijn Tucson naar Bussum kom?",
-        "a": "Houd je kentekencard en een geldig identiteitsbewijs klaar voor de eigendomscontrole. Je vindt ons aan Kapelstraat 9c in Bussum."
+        "q": "Welke papieren heb ik nodig voor een reservesleutel voor mijn Tucson?",
+        "a": "Houd je kentekencard en een geldig identiteitsbewijs klaar voor de eigendomscontrole."
       }
     ],
     "imageAlt": "Autosleutel op de voorgrond bij een auto zonder logo"
@@ -79,8 +79,8 @@
         "id": "planning-your-visit",
         "h2": "Plan where to have the spare made",
         "paragraphs": [
-          "A quote takes into account which Hyundai you drive, what key it uses and where the car will be. You can provide the location of the vehicle in our service area or come to Kapelstraat 9c in Bussum. Include the registration number or VIN, the tally of keys that currently start the car and the number of spares you would like.",
-          "We can make extra keys for most Hyundai models. To get a quick check for your vehicle, include the make, full model name and year. We check your Dutch vehicle registration certificate (kentekenbewijs) and a valid ID before making a key."
+          "A quote takes into account which Hyundai you drive, what key it uses and where the car will be. Give the location of the Hyundai in our service area. Include the registration number or VIN, the tally of keys that currently start the car and the number of spares you would like.",
+          "We can make extra keys for most Hyundai models. To help us assess your vehicle, include the make, full model name and year. We check your Dutch vehicle registration certificate (kentekenbewijs) and a valid ID before making a key. Request a quote via the form."
         ]
       }
     ],
@@ -93,7 +93,7 @@
       {
         "id": "i20",
         "name": "i20",
-        "text": "For an i20 that you lend to another driver, consider how they use the remote and ignition. That helps you explain what you need the second key to do."
+        "text": "For an i20 that you lend to another driver, consider how they use the remote and how they start the car. That helps you explain what you need the second key to do."
       },
       {
         "id": "kona",

@@ -10,7 +10,7 @@
         "id": "auto-bij-het-station",
         "h2": "Afspreken bij station Baarn",
         "paragraphs": [
-          "Gebruik het station als herkenningspunt als je de auto daar parkeert. Geef daarnaast de straat of de naam van het parkeerterrein door en beschrijf waar op het terrein de auto staat. Bedenk vooraf wanneer je zelf met de werkende sleutel bij de auto kunt zijn. Als de auto tijdens je treinreis geparkeerd staat, kan het praktischer zijn om thuis af te spreken. Je kunt ook met de auto en de sleutel naar Kapelstraat 9c in Bussum komen. Vermeld bij je aanvraag welke afspraak je voorkeur heeft, zodat de locatie in de prijsopgave kan worden meegenomen.",
+          "Gebruik het station als herkenningspunt als je de auto daar parkeert. Geef daarnaast de straat of de naam van het parkeerterrein door en beschrijf waar op het terrein de auto staat. Bedenk vooraf wanneer je zelf met de werkende sleutel bij de auto kunt zijn. Als de auto tijdens je treinreis geparkeerd staat, kan het praktischer zijn om thuis af te spreken. Vermeld bij je aanvraag welke parkeerplek je kiest, zodat de locatie in de prijsopgave kan worden meegenomen. Vraag een prijsopgave aan via het formulier.",
           "Als je wisselt tussen een plek bij het station en een plek thuis, spreek de locatie dan af voordat je je treinreis plant."
         ]
       },
@@ -26,7 +26,7 @@
         "id": "gegevens-voor-afspraak",
         "h2": "Wat je klaarlegt voor de afspraak",
         "paragraphs": [
-          "Stuur bij je verzoek het merk, model en bouwjaar van de auto mee, samen met het kenteken of VIN. Zet erbij hoeveel sleutels nu werken en hoeveel je wilt laten bijmaken. Als je bij het centrum afspreekt, noem dan het adres bij de parkeerplek, ook als dat verschilt van je woonadres. Voor de eigendomscontrole hebben we vóór het bijmaken je kentekenbewijs en een geldig identiteitsbewijs nodig. Leg beide alvast bij de werkende sleutel. Zo heb je alles bij elkaar wanneer je naar de auto loopt of naar Bussum vertrekt."
+          "Stuur bij je verzoek het merk, model en bouwjaar van de auto mee, samen met het kenteken of VIN. Zet erbij hoeveel sleutels nu werken en hoeveel je wilt laten bijmaken. Als je bij het centrum afspreekt, noem dan het adres bij de parkeerplek, ook als dat verschilt van je woonadres. Voor de eigendomscontrole hebben we vóór het bijmaken je kentekenbewijs en een geldig identiteitsbewijs nodig. Leg beide alvast bij de werkende sleutel. Zo heb je alles bij elkaar wanneer je naar de auto loopt voor de afspraak."
         ]
       }
     ],
@@ -40,30 +40,30 @@
         "a": "Gebruik het adres dat het dichtst bij de geparkeerde auto ligt en voeg zo nodig een herkenningspunt toe."
       },
       {
-        "q": "Kan ik vanuit Baarn ook zelf naar Bussum rijden?",
-        "a": "Ja, je kunt voor een afspraak naar Kapelstraat 9c rijden met de auto en de sleutel die je gebruikt."
+        "q": "Kan ik thuis in Baarn afspreken als ik bij het station parkeer?",
+        "a": "Ja. Geef je woonadres in Baarn op als de auto en de werkende sleutel daar bij de afspraak beschikbaar zijn."
       }
     ],
     "imageAlt": "Autosleutel met uitklapbaar metalen blad"
   },
   "en": {
     "seoTitle": "Spare car key in Baarn | Request a quote",
-    "metaDescription": "Need a second key for a car in Baarn? Choose a visit where the car is parked or bring it to Bussum. Send your vehicle details to request a quote.",
+    "metaDescription": "Need a second key for a car in Baarn? Choose a visit where the car is parked and include your vehicle details when you request a quote via the form.",
     "h1": "Spare car key in Baarn",
-    "intro": "If a single key came with your car, you can arrange a spare at your address in Baarn. When you park by Baarn station during the week, you can choose a time when you are back with the vehicle.",
+    "intro": "When you park by Baarn station during the week, you can choose a time when you are back with the vehicle.",
     "sections": [
       {
         "id": "choose-a-meeting-point",
         "h2": "Pick a meeting point in Baarn",
         "paragraphs": [
-          "Think about which part of your day gives you access to both the car and the original key. For example, you might leave the car near Baarn station and carry the key with you on the train. In that case, a visit at your home address after the car is back may suit you better. For a meeting near the station, tell us which street or parking area to use and how to identify your part of it. If you prefer to drive to us, the address for an appointment is Kapelstraat 9c in Bussum."
+          "Think about which part of your day gives you access to both the car and the original key. For example, you might leave the car near Baarn station and carry the key with you on the train. In that case, a visit at your home address after the car is back may suit you better. For a meeting near the station, tell us which street or parking area to use and how to identify your part of it."
         ]
       },
       {
         "id": "check-the-key-functions",
         "h2": "Decide what the spare needs to do",
         "paragraphs": [
-          "If you bought the vehicle with one key, try its everyday functions before describing it in your enquiry. Note whether you press a button to unlock the doors or unlock them by carrying the key close to the car. Also tell us whether you turn a blade in the ignition or use a start button. A blade may need to be cut to fit the lock, while an electronic chip may need to be programmed for the vehicle to recognise it. Tell us which functions you use so we can consider those when assessing your request.",
+          "If you bought the vehicle with one key, try its everyday functions before describing it in your enquiry. Note whether you press a button to unlock the doors or unlock them by carrying the key close to the car. Also tell us whether you start the car with a metal key or use a start button. A blade may need to be cut to fit the lock, while an electronic chip may need to be programmed for the vehicle to recognise it. Tell us which functions you use so we can consider those when assessing your request.",
           "If a seller handed over more than one similar key, check which ones actually start your car before counting them. Keep the one you use at the appointment so it is available with the vehicle."
         ]
       },
@@ -71,7 +71,7 @@
         "id": "identify-the-car",
         "h2": "Find the details for your quote",
         "paragraphs": [
-          "Start with the car’s make, model and year. Include the Dutch registration number or the vehicle identification number, commonly called the VIN. Specify the current key type, the number of keys that work and how many spares you want. The price is quoted for your vehicle, key type and chosen location, so give us the actual place you plan to park in Baarn. At the appointment, have the kentekenbewijs, the Dutch vehicle registration certificate, ready alongside valid ID for the ownership check before we make your spare."
+          "Start with the car’s make, model and year. Include the Dutch registration number or the vehicle identification number, commonly called the VIN. Specify the current key type, the number of keys that work and how many spares you want. The price is quoted for your vehicle, key type and chosen location, so give us the actual place you plan to park in Baarn. At the appointment, have the kentekenbewijs, the Dutch vehicle registration certificate, ready alongside valid ID for the ownership check before we make your spare. Request a quote via the form."
         ]
       }
     ],
@@ -85,8 +85,8 @@
         "a": "Submit the car’s street or car park in the enquiry and add a nearby building number if it makes the spot easier to identify."
       },
       {
-        "q": "Where should I go if I drive from Baarn for the appointment?",
-        "a": "Bring the vehicle and its working key to Kapelstraat 9c in Bussum at the agreed appointment."
+        "q": "Can I meet you at home in Baarn after parking near the station?",
+        "a": "Yes. Give your home address in the form if you can have the car and its working key there for the visit."
       }
     ],
     "imageAlt": "Folding key with an exposed metal blade"

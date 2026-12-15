@@ -7,14 +7,14 @@ Datum: 2026-11-26. Build: `dist/` via `astro preview` (poort 4322; 4321 was beze
 | Pagina | Perf | A11y | BP | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
 | / | 87 | 96 | 100 | 100 | 3.4 s | 0.114 | 0 ms |
-| /werkgebied/amsterdam | 97 | 96 | 100 | 100 | 2.5 s | 0.003 | 0 ms |
-| /merken/volkswagen | 97 | 96 | 100 | 100 | 2.5 s | 0 | 0 ms |
+| /amsterdam | 97 | 96 | 100 | 100 | 2.5 s | 0.003 | 0 ms |
+| /volkswagen | 97 | 96 | 100 | 100 | 2.5 s | 0 | 0 ms |
 | /en | 91 | 96 | 100 | 100 | 3.4 s | 0 | 0 ms |
 
 ## Functionele checks (375px)
 
 - PASS mobiel menu opent/sluit (aria-expanded, Escape sluit), links werken (/contact)
-- PASS taalwissel NL<->EN naar equivalente pagina (amsterdam -> /en/service-areas/amsterdam, vw -> /en/brands/volkswagen, contact, home; alle 200)
+- PASS taalwissel NL<->EN naar equivalente pagina (amsterdam -> /en/amsterdam, vw -> /en/volkswagen, contact, home; alle 200)
 - PASS FAQ (details/summary): Tab bereikt summary, Enter opent, Space sluit
 - PASS contactformulier leeg: inline fouten per veld, samenvatting (role=alert), focus op eerste foutveld
 - PASS ongeldig e-mail/telefoon/postcode (bv. `1`, `12345`) geeft foutmelding; er is niets verzonden (/api/quote niet aangeroepen)

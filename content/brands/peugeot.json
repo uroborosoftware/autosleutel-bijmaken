@@ -10,7 +10,7 @@
         "id": "functies-van-de-reserve",
         "h2": "Welke functies wil je op de Peugeot-reserve?",
         "paragraphs": [
-          "Loop na welke knoppen je op je huidige sleutel gebruikt. Als je de achterklep met een aparte knop bedient, zet dat bij je aanvraag. Beschrijf vervolgens of je een sleutelblad in het contact steekt of de auto met een startknop bedient. De 208 en 308 zijn voorbeelden van modelnamen waarbij we ook het bouwjaar en de uitvoering nodig hebben om het sleuteltype te beoordelen. Een beschrijving van de sleutel maakt duidelijker welke werkzaamheden we moeten bekijken. Afhankelijk van de auto kan het gaan om het frezen van het blad en het programmeren van de transponder, afstandsbediening of keyless functies.",
+          "Loop na welke knoppen je op je huidige sleutel gebruikt. Als je de achterklep met een aparte knop bedient, zet dat bij je aanvraag. Beschrijf vervolgens of je de auto met het sleutelblad of met een startknop start. De 208 en 308 zijn voorbeelden van modelnamen waarbij we ook het bouwjaar en de uitvoering nodig hebben om het sleuteltype te beoordelen. Een beschrijving van de sleutel maakt duidelijker welke werkzaamheden we moeten bekijken. Afhankelijk van de auto kan het gaan om het frezen van het blad en het programmeren van de transponder, afstandsbediening of keyless functies.",
           "Als je voor de reserve dezelfde bediening wilt als voor de dagelijkse sleutel, geef dat aan bij je beschrijving van de functies."
         ]
       },
@@ -18,8 +18,8 @@
         "id": "peugeot-prijs-aanvragen",
         "h2": "Een prijsopgave voor \u00e9\u00e9n of meer extra sleutels",
         "paragraphs": [
-          "Geef voor een offerte het Peugeot-model, het bouwjaar, het kenteken of VIN en het type sleutel door. Vermeld hoeveel sleutels op dit moment werken en hoeveel nieuwe exemplaren je wilt laten maken. Zo kunnen we rekening houden met de huidige set en je aanvraag voor een extra sleutel om dagelijks te delen of thuis te bewaren. De prijs voor het bijmaken hangt af van je auto, het sleuteltype en de locatie. Je kunt met de auto naar Kapelstraat 9c in Bussum komen of je locatie in ons werkgebied doorgeven. Zorg dat je v\u00f3\u00f3r het bijmaken je kentekenbewijs en een geldig identiteitsbewijs kunt laten zien.",
-          "Voor de meeste modellen van Peugeot kunnen we je helpen met een reserve. Geef merk, model en bouwjaar door om je Peugeot snel te laten beoordelen."
+          "Geef voor een offerte het Peugeot-model, het bouwjaar, het kenteken of VIN en het type sleutel door. Vermeld hoeveel sleutels op dit moment werken en hoeveel nieuwe exemplaren je wilt laten maken. Zo kunnen we rekening houden met de huidige set en je aanvraag voor een extra sleutel om dagelijks te delen of thuis te bewaren. De prijs voor het bijmaken hangt af van je auto, het sleuteltype en de locatie. Binnen het werkgebied kun je via het formulier een bezoek bij de auto aanvragen. Zorg dat je vóór het bijmaken je kentekenbewijs en een geldig identiteitsbewijs kunt laten zien.",
+          "Voor de meeste modellen van Peugeot kunnen we je helpen met een reserve. Geef merk, model en bouwjaar door zodat we je Peugeot kunnen beoordelen."
         ]
       }
     ],
@@ -79,8 +79,8 @@
         "id": "prepare-your-quote",
         "h2": "Prepare the quote with your vehicle details and key count",
         "paragraphs": [
-          "When you enquire, send the Peugeot model, model year, registration number or VIN and key type. State how many working keys you have now and how many extra copies you would like. If you want to keep a spare at home and give another to a regular driver, say so in the request. Include where the Peugeot is kept for a visit in our service area, or tell us if you can bring it to our address in Bussum. The quote reflects the vehicle, key type and location. We verify the Dutch vehicle registration certificate and valid ID before making an additional key.",
-          "We help with spares for most Peugeot models. Share your car's make, model and year for a quick check of the options."
+          "Request a quote via the form. When you enquire, send the Peugeot model, model year, registration number or VIN and key type. State how many working keys you have now and how many extra copies you would like. If you want to keep a spare at home and give another to a regular driver, say so in the request. If the car is within our service area, use the quote form to request a visit. The quote reflects the vehicle, key type and location. We verify the Dutch vehicle registration certificate and valid ID before making an additional key.",
+          "We help with spares for most Peugeot models. Share your car's make, model and year so we can assess the options."
         ]
       }
     ],
@@ -93,7 +93,7 @@
       {
         "id": "308",
         "name": "308",
-        "text": "For a 308 spare, check whether you open the boot using a separate button on the key. Include that detail with the model year and ignition type."
+        "text": "For a 308 spare, check whether you open the boot using a separate button on the key. Include that detail with the model year and the way you start the car."
       },
       {
         "id": "2008",

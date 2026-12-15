@@ -19,8 +19,8 @@
         "h2": "Hoeveel werkende sleutels zijn er thuis?",
         "paragraphs": [
           "Tel de werkende sleutels en kaarten voordat je een aanvraag verstuurt. Met het huidige aantal kunnen we rekening houden bij het beoordelen van het benodigde programmeerwerk. Geef apart aan hoeveel extra exemplaren je wilt laten maken. Voor een sleutelblad kan slijpen of frezen nodig zijn.",
-          "Bij een uitvoering met een transponder, afstandsbediening of handsfree kaart kunnen we aan de hand van je gegevens beoordelen welke functies geprogrammeerd moeten worden. De prijsopgave hangt af van jouw Dacia, het type sleutel en de locatie. Vraag die aan met het model, bouwjaar, kenteken of VIN en de plek waar de auto staat. Je kunt kiezen tussen een bezoek aan ons adres in Bussum en een aanvraag op locatie binnen het werkgebied.",
-          "Voor de meeste Dacia-modellen kun je bij ons terecht. Vermeld merk, model en bouwjaar zodat we je sleutel of kaart kunnen beoordelen."
+          "Bij een uitvoering met een transponder, afstandsbediening of handsfree kaart kunnen we aan de hand van je gegevens beoordelen welke functies geprogrammeerd moeten worden. De prijsopgave hangt af van jouw Dacia, het type sleutel en de locatie. Vraag die aan met het model, bouwjaar, kenteken of VIN en de plek waar de auto staat. Binnen ons werkgebied kun je een bezoek bij de auto aanvragen.",
+          "Voor de meeste Dacia-modellen kun je bij ons terecht. Vermeld merk, model en bouwjaar zodat we je sleutel of kaart kunnen beoordelen. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -81,8 +81,8 @@
         "h2": "Decide how many extras your household needs",
         "paragraphs": [
           "Include any working cards or keys kept by other drivers when giving us the current total. That helps us assess the programming work for the spare. Tell us the number of extra sets you want and where the Dacia is parked.",
-          "A blade may need cutting, and where the car uses a transponder or hands-free functions, we assess the programming for those functions too. A quote is available on request and depends on the vehicle, the type of key or card and the location. Let us know if you would like a visit within our coverage area or would prefer to bring the car to us in Bussum.",
-          "We cover most Dacia models. Give us the make, model and year so we can check the spare key or card you need."
+          "A blade may need cutting, and where the car uses a transponder or hands-free functions, we assess the programming for those functions too. A quote is available on request and depends on the vehicle, the type of key or card and the location. You can request a visit to the vehicle within our service area.",
+          "We cover most Dacia models. Give us the make, model and year so we can check the spare key or card you need. Request a quote via the form."
         ]
       }
     ],
@@ -90,7 +90,7 @@
       {
         "id": "sandero",
         "name": "Sandero",
-        "text": "For a second Sandero key, tell us how you normally lock the car when parking. Mention whether you also use that key in the ignition."
+        "text": "For a second Sandero key, tell us how you normally lock the car when parking. Mention whether you also use that key to start the car."
       },
       {
         "id": "duster",

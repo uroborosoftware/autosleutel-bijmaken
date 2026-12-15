@@ -29,3 +29,8 @@ Bu proje autosleutel-kwijt'in kopyasıdır; yukarıdaki kararlar aksi yazılmad�
 - **Görseller.** Aydınlık/gün ışığı tonları + turuncu vurgu, bijmaken sahneleri (iki anahtar, kesim makinesi, programlama). Şehir prompt'u: landmark yalnız gerçekten o yere aitse. Dosya adları kaynakla aynı (şablon uyumu), içerik yeni.
 - **keywords.csv.** Hacim sütunu boş: hacim verisi yok, uydurulmadı.
 - **Kaynaktan kalan dokümanlar.** docs/brief-v2.md ve docs/rakip-analizi.md kaynak projeye (kwijt) aittir, yalnız arka plan için tutuldu; bu sitenin olgu kaynağı bedrijfsgegevens.md.
+
+## Revizyon 3 (2026-11-27, kullanıcı isteği)
+- **Tek hizmet:** yalnız autosleutel bijmaken. Kwijt, reparatie, auto openen vb. hiçbir yerde hizmet olarak geçmez; kardeş siteye link kaldırıldı (önceki "tek link" kararı iptal).
+- **Şirket ve iletişim bilgileri şimdilik gizli:** telefon, WhatsApp, adres, KvK, CarKey24, e-posta ve "24/7 bereikbaar" sayfalardan ve JSON-LD'den kaldırıldı. Tek iletişim yolu prijsopgave formu. Değerler src/data/site.js'te duruyor (render edilmiyor), geri açmak kolay. "20+ jaar ervaring" iletişim bilgisi sayılmadı, kaldı. Hukuki sayfalar (privacy/voorwaarden) yasal zorunluluk nedeniyle ayrı karar.
+- **URL yapısı:** yer ve marka sayfaları kökte: /amsterdam, /bmw, /en/amsterdam, /en/bmw (önceden /werkgebied/…, /merken/…). Liste sayfaları /werkgebied ve /merken kalır. Slug çakışması kontrol edildi (yok). Site henüz domainde yayında olmadığı için yönlendirme gerekmedi.

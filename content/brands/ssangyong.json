@@ -11,14 +11,14 @@
         "h2": "Welke sleutel gebruik je voor je SsangYong?",
         "paragraphs": [
           "Beschrijf hoe je de deuren ontgrendelt en hoe je de motor start. Bij een uitvoering met een sleutelblad kan het slijpen of frezen van dat blad onderdeel zijn van het bijmaken. Een transponder in de behuizing kan daarnaast geprogrammeerd moeten worden voor de startonderbreker. Bij een afstandsbediening zijn de knoppen weer een aparte functie om mee te nemen. Start je met een knop terwijl de sleutel in je zak blijft, geef dan aan dat het om keyless gebruik gaat. Met het model en bouwjaar kunnen we nagaan welk type bij jouw SsangYong hoort.",
-          "Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+          "Wij helpen bij de meeste modellen. Geef merk, model en bouwjaar door via het formulier."
         ]
       },
       {
         "id": "van-n-sleutel-naar-een-reserve",
         "h2": "Van één sleutel naar een reserve",
         "paragraphs": [
-          "Als je een gebruikte SsangYong hebt gekocht, tel dan de sleutels waarmee je daadwerkelijk kunt starten. Geef ook aan of een sleutel wel start maar niet meer op de knoppen reageert. Daarmee is duidelijk welke werkende functies je al hebt en hoeveel extra sleutels je wilt laten maken. Vermeld voor je prijsopgave het kenteken of VIN en waar de auto staat. De prijs hangt af van de auto, het sleuteltype en de locatie. In het werkgebied kunnen we naar de auto komen, of je kunt zelf naar Kapelstraat 9c in Bussum. Voor het bijmaken controleren we je kentekenbewijs en geldig identiteitsbewijs."
+          "Als je een gebruikte SsangYong hebt gekocht, tel dan de sleutels waarmee je daadwerkelijk kunt starten. Geef ook aan of een sleutel wel start maar niet meer op de knoppen reageert. Daarmee is duidelijk welke werkende functies je al hebt en hoeveel extra sleutels je wilt laten maken. Vermeld het kenteken of VIN en de standplaats in het formulier. De prijsopgave hangt af van de auto, het sleuteltype en de locatie. Binnen het werkgebied kunnen we bij je SsangYong langskomen. Voor het bijmaken controleren we je kentekenbewijs en geldig identiteitsbewijs."
         ]
       }
     ],
@@ -65,14 +65,14 @@
         "id": "describe-both-unlocking-and-starting",
         "h2": "Describe both unlocking and starting",
         "paragraphs": [
-          "A button on the casing tells us how you open the doors. How you start your SsangYong gives us a separate clue about the key you need. If you turn a blade in the ignition, a spare may involve cutting the blade and programming a transponder for the immobiliser. If you start the car while the key stays in your pocket, mention that you use a smart key. Model and year help us identify the system, particularly when two keys for the same model name look different. We help with most models; send us the make, model and year for a quick check."
+          "A button on the casing tells us how you open the doors. How you start your SsangYong gives us a separate clue about the key you need. If you use the blade to start the car, a spare may involve cutting the blade and programming a transponder for the immobiliser. If you start the car while the key stays in your pocket, mention that you use a smart key. Model and year help us identify the system, particularly when two keys for the same model name look different. We help with most models. Include the make, model and year in the quote form."
         ]
       },
       {
         "id": "what-we-need-to-quote-for-the-spare",
         "h2": "What we need to quote for the spare",
         "paragraphs": [
-          "Write down the number of keys that currently start the car and how many you want to add. If you have two keys and one only operates the door locks, explain which functions each one still performs. Include the registration number or VIN, the type of key and where the SsangYong is parked. The quote depends on the vehicle, the key system and the location. You can visit us at Kapelstraat 9c in Bussum or arrange a visit within our service area. We check your Dutch vehicle registration certificate (kentekenbewijs) and valid ID before making the spare."
+          "Request a quote via the form. Write down the number of keys that currently start the car and how many you want to add. If you have two keys and one only operates the door locks, explain which functions each one still performs. Include the registration number or VIN, the type of key and where the SsangYong is parked. The quote depends on the vehicle, the key system and the location. If the car is within our service area, use the quote form to request a visit. We check your Dutch vehicle registration certificate (kentekenbewijs) and valid ID before making the spare."
         ]
       }
     ],
@@ -80,7 +80,7 @@
       {
         "id": "tivoli",
         "name": "Tivoli",
-        "text": "For a Tivoli spare, tell us whether you press a start button or turn the key in the ignition. That detail helps us review the type of key to quote for."
+        "text": "For a Tivoli spare, tell us whether you press a start button or use the key blade to start the car. That detail helps us review the type of key to quote for."
       },
       {
         "id": "korando",

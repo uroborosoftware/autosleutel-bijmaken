@@ -116,10 +116,12 @@ for (const p of pages.values()) {
   if (!inbound.has(p.url)) err(`[orphan] ${p.url}`);
 }
 // counts
-const count = (re) => [...pages.keys()].filter((u) => re.test(u)).length;
+const slugs = (f) => new Set(JSON.parse(readFileSync(f, 'utf8')).map((x) => x.slug));
+const P = slugs('src/data/places.json'), B = slugs('src/data/brands.json');
+const count = (re, set) => [...pages.keys()].filter((u) => { const m = u.match(re); return m && set.has(m[1]); }).length;
 const counts = {
-  'nl places': count(/^\/werkgebied\/[^/]+$/), 'en places': count(/^\/en\/service-areas\/[^/]+$/),
-  'nl brands': count(/^\/merken\/[^/]+$/), 'en brands': count(/^\/en\/brands\/[^/]+$/),
+  'nl places': count(/^\/([^/]+)$/, P), 'en places': count(/^\/en\/([^/]+)$/, P),
+  'nl brands': count(/^\/([^/]+)$/, B), 'en brands': count(/^\/en\/([^/]+)$/, B),
 };
 for (const [k, v] of Object.entries(counts)) {
   const want = k.endsWith('places') ? 67 : 47;

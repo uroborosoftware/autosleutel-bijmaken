@@ -4,14 +4,14 @@
     "seoTitle": "Reservesleutel voor je auto in Diemen",
     "metaDescription": "Laat in Diemen een tweede autosleutel maken voor je huishouden of bedrijfsauto. Stuur het sleuteltype en de parkeerlocatie door en vraag een prijsopgave aan.",
     "h1": "Autosleutel bijmaken in Diemen",
-    "intro": "Deel je een auto tussen Diemen-Zuid en je werk, dan kan een eigen sleutel voor elke bestuurder handig zijn. Autosleutel Bijmaken kan afspreken bij de auto in Diemen. Je kunt ook met de auto naar ons adres in Bussum komen.",
+    "intro": "Deel je een auto tussen Diemen-Zuid en je werk, dan kan een eigen sleutel voor elke bestuurder handig zijn. Autosleutel Bijmaken kan afspreken bij de auto in Diemen.",
     "sections": [
       {
         "id": "diemen-zuid",
         "h2": "Afspreken in Diemen-Zuid",
         "paragraphs": [
           "Staat je auto in Diemen-Zuid bij een appartementencomplex, geef dan het adres van de ingang voor auto’s als die aan een andere straat ligt dan de voordeur. Bij een afspraak in de buurt van station Diemen Zuid is de naam van het station een goed oriëntatiepunt. Voeg de straat of de naam van het parkeerterrein toe om de precieze plek aan te wijzen.",
-          "Heb je de auto tijdens een werkdag nodig, kies dan voor je aanvraag een locatie waar je de auto én de werkende sleutel bij elkaar kunt hebben. Laat het weten als je de auto eerst naar een andere plek wilt rijden. Dat adres is relevant voor de prijsopgave."
+          "Heb je de auto tijdens een werkdag nodig, kies dan voor je aanvraag een locatie waar je de auto én de werkende sleutel bij elkaar kunt hebben. Laat het weten als je de auto eerst naar een andere plek wilt rijden. Dat adres is relevant voor de prijsopgave. Vraag een prijsopgave aan via het formulier."
         ]
       },
       {
@@ -27,7 +27,7 @@
         "h2": "De sleutel beschrijven voor je aanvraag",
         "paragraphs": [
           "Bekijk hoe de huidige sleutel werkt. Klapt er een metalen blad uit om de auto te starten, of blijft de sleutel in je jas als je wegrijdt? Geef ook door als je de portieren met knoppen op de sleutel bedient. Afhankelijk van de auto bestaat het bijmaken uit het slijpen of frezen van het blad en het programmeren van de elektronica.",
-          "Vermeld bij je aanvraag uit Diemen het merk, model, bouwjaar, kenteken of VIN en het soort sleutel dat je gebruikt. Schrijf erbij hoeveel sleutels nu werken en hoeveel extra exemplaren je nodig hebt. Geef de parkeerlocatie op of vermeld dat je de afspraak in Bussum wilt maken."
+          "Vermeld bij je aanvraag uit Diemen het merk, model, bouwjaar, kenteken of VIN en het soort sleutel dat je gebruikt. Schrijf erbij hoeveel sleutels nu werken en hoeveel extra exemplaren je nodig hebt. Geef de parkeerlocatie op."
         ]
       }
     ],
@@ -41,17 +41,17 @@
         "a": "Stuur het adres waar de auto staat en voeg zo nodig de gebouwnaam en de toegang tot het terrein toe. Spreek af wie de werkende sleutel bij de auto heeft."
       },
       {
-        "q": "Kan ik vanuit Diemen met mijn auto naar jullie toe komen?",
-        "a": "Dat kan op ons adres aan Kapelstraat 9c in Bussum. Vermeld die voorkeur wanneer je contact opneemt over het bijmaken."
+        "q": "Kan ik afspreken bij mijn auto in Diemen-Zuid?",
+        "a": "Ja. Geef in het formulier het parkeeradres in Diemen-Zuid op en zorg dat je de werkende sleutel bij de auto hebt."
       }
     ],
     "imageAlt": "Autosleutel met knoppen voor de afstandsbediening"
   },
   "en": {
     "seoTitle": "Duplicate car key in Diemen",
-    "metaDescription": "Arrange a spare car key at your parking spot in Diemen or bring the car to Bussum. Tell us what you drive and where it is parked to request a quote.",
+    "metaDescription": "Arrange a spare car key where you park in Diemen. Tell us what you drive and where the car will be parked when you request a quote via the form.",
     "h1": "Spare car key in Diemen",
-    "intro": "A second key can make it easier for two drivers to use the same car in Diemen, especially if one sets off before the other gets home. Choose a place to meet at the car, or bring it to our address in Bussum.",
+    "intro": "A second key can make it easier for two drivers to use the same car in Diemen, especially if one sets off before the other gets home. Choose a parking spot where we can meet you at the car.",
     "sections": [
       {
         "id": "diemen-parking",
@@ -73,8 +73,8 @@
         "id": "match-existing-key",
         "h2": "What to tell us about your current key",
         "paragraphs": [
-          "Describe what you do when you get in and start the car. You might press a button on the remote and turn a blade in the ignition, or you might leave a fob in your bag. Those details help us understand whether the new key needs a cut blade, transponder programming, remote pairing or keyless programming.",
-          "For a quote, include the make, model and year, the registration number or VIN, and the type of key you have. Add the number of keys that work and how many copies you want. You can also ask to bring the car to Kapelstraat 9c in Bussum if that fits around your journeys."
+          "Describe what you do when you get in and start the car. You might unlock the car with remote buttons and start it with a metal key, or you might leave a fob in your bag. Those details help us understand whether the new key needs a cut blade, transponder programming, remote pairing or keyless programming.",
+          "For a quote, include the make, model and year, the registration number or VIN, and the type of key you have. Add the number of keys that work and how many copies you want. Request a quote via the form."
         ]
       }
     ],
@@ -88,8 +88,8 @@
         "a": "Yes. Give us the building address and say who will meet us at the car with the working key."
       },
       {
-        "q": "Can I bring the car from Diemen to you for the spare?",
-        "a": "You can arrange an appointment at Kapelstraat 9c in Bussum. State that preference in your enquiry so the quote reflects it."
+        "q": "Can we meet where I park in Diemen-Zuid?",
+        "a": "Yes. Include the parking address in the form and have the working key with you at the car."
       }
     ],
     "imageAlt": "Remote car key with lock buttons"

@@ -18,8 +18,8 @@
         "id": "volvo-reserve-plannen",
         "h2": "Een extra Volvo-sleutel plannen",
         "paragraphs": [
-          "Als meerdere mensen de Volvo gebruiken, verzamel dan eerst de sleutels en tel hoeveel er nog werken. Vermeld bij een sleutel met beperkte functies afzonderlijk of je er nog mee kunt starten. Geef door hoeveel nieuwe exemplaren je wilt, zodat de prijsopgave aansluit op je situatie.",
-          "De kosten hangen af van de Volvo, het sleuteltype en de locatie van de auto. Vraag een prijsopgave aan met het merk, model, bouwjaar, kenteken of VIN, sleuteltype en locatie. Voor het bijmaken kun je naar Bussum komen of een bezoek in ons werkgebied bespreken. We kunnen helpen bij de meeste Volvo-modellen. Geef merk, model en bouwjaar door, dan kunnen we snel beoordelen wat bij jouw Volvo past."
+          "Vraag een prijsopgave aan via het formulier. Als meerdere mensen de Volvo gebruiken, verzamel dan eerst de sleutels en tel hoeveel er nog werken. Vermeld bij een sleutel met beperkte functies afzonderlijk of je er nog mee kunt starten. Geef door hoeveel nieuwe exemplaren je wilt, zodat de prijsopgave aansluit op je situatie.",
+          "De kosten hangen af van de Volvo, het sleuteltype en de locatie van de auto. Vraag een prijsopgave aan met het merk, model, bouwjaar, kenteken of VIN, sleuteltype en locatie. We kunnen binnen ons werkgebied bij de auto langskomen. We kunnen helpen bij de meeste Volvo-modellen. Geef merk, model en bouwjaar door, dan kunnen we beoordelen wat bij jouw Volvo past."
         ]
       }
     ],
@@ -85,7 +85,7 @@
         "h2": "What to have ready before contacting us",
         "paragraphs": [
           "Check the number of working keys you have and decide how many extra ones you want. When you ask about a spare, include Volvo as the make, the full model name, the year, the registration number or VIN and the type of key. If one of your keys has fewer working functions than the others, describe those differences.",
-          "We assess most Volvo models. Send the make, model and year for a quick check. The car, key type and service location determine the price, which we provide on request. Include the location in your enquiry so we can discuss a visit within our service area or arrange for you to bring the car to Bussum."
+          "We assess most Volvo models. Send the make, model and year so we can assess the options. The car, key type and service location determine the price, which we provide on request. Include the location in the quote form so we can discuss a visit within our service area."
         ]
       }
     ],
@@ -113,7 +113,7 @@
       {
         "id": "v70",
         "name": "V70",
-        "text": "Before requesting an extra V70 key, check whether the one you have still works in both the door and the ignition, if you use it in both. Describe any wear you see on the metal blade."
+        "text": "Before requesting an extra V70 key, say whether you use your current key to unlock the door, start the car or both. Describe any wear you see on the metal blade."
       }
     ],
     "faq": [
@@ -126,7 +126,7 @@
         "a": "Tell us how many keys still start the Volvo and flag the fob with faulty buttons separately. Include any other functions that still respond."
       },
       {
-        "q": "What ownership documents do I need for a spare Volvo key in Bussum?",
+        "q": "What ownership documents do I need for a spare Volvo key?",
         "a": "Bring valid identification and the kentekenbewijs, your Dutch vehicle registration certificate. We check them before making the extra key."
       }
     ],

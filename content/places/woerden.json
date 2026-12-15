@@ -28,7 +28,7 @@
         "h2": "De eerste afspraak na de aankoop voorbereiden",
         "paragraphs": [
           "Houd je kentekenbewijs en een geldig identiteitsbewijs klaar voor de eigendomscontrole. Bij een recente aankoop is het handig dit al te controleren voordat je een afspraak maakt. Leg ook de werkende sleutel klaar, zeker als iemand anders in je huishouden die meestal bij zich draagt.",
-          "Je kunt bij de auto in Woerden afspreken of naar Kapelstraat 9c in Bussum komen. Kom je vanuit Woerden naar Bussum, neem dan de auto en de huidige sleutel mee. Geef bij het aanvragen van de prijsopgave aan welke afspraak je voorkeur heeft."
+          "We kunnen bij de auto in Woerden afspreken. Zorg dat je werkende sleutel bij de auto is. Vermeld de parkeerlocatie in het formulier voor je prijsopgave."
         ]
       }
     ],
@@ -42,8 +42,8 @@
         "a": "Noem de garage, de inrit en het niveau waarop de auto staat. Voeg het parkeervak toe als je dat weet."
       },
       {
-        "q": "Ik woon in Woerden en werk in Bussum. Kan ik de auto meenemen naar jullie adres?",
-        "a": "Je kunt met de auto en de bestaande sleutel afspreken aan Kapelstraat 9c in Bussum."
+        "q": "Kan ik in Woerden afspreken op mijn werkadres?",
+        "a": "Vermeld het werkadres en de ingang van het parkeerterrein in het formulier. Zorg dat je werkende sleutel bij de auto is."
       }
     ],
     "imageAlt": "Autosleutel met knoppen voor de portieren"
@@ -58,7 +58,7 @@
         "id": "occasion-met-een-sleutel",
         "h2": "Check what came with the used car",
         "paragraphs": [
-          "Before requesting a spare, count the keys that actually start your car. If the seller gave you an extra remote or a loose metal blade, describe it alongside the working key so we know what you have. Mention whether you use a key in the ignition, push a start button or rely on remote buttons to unlock the doors.",
+          "Before requesting a spare, count the keys that actually start your car. If the seller gave you an extra remote or a loose metal blade, describe it alongside the working key so we know what you have. Mention whether you use a traditional metal key, push a start button or rely on remote buttons to unlock the doors.",
           "Include the registration number or VIN, make, model and year. Tell us how many copies you need. The type of key determines what work is involved, from cutting a blade to programming a chip, remote or keyless functions.",
           "Once the car is registered in your name, put the registration papers somewhere you can easily find them before the appointment."
         ]
@@ -76,7 +76,7 @@
         "h2": "Have the paperwork ready after the purchase",
         "paragraphs": [
           "If you have recently taken ownership of the car, check that you have the Dutch vehicle registration certificate, called the kentekenbewijs, and valid ID. We check ownership before making the additional key. Keep your working key with the vehicle so both are available when we meet.",
-          "We can visit your vehicle in Woerden or arrange to see you at Kapelstraat 9c in Bussum. If you regularly drive to Bussum for work, that may suit your schedule. When requesting a quote, say which location you would prefer."
+          "We can visit your vehicle in Woerden. Include the address where it will be parked when you request a quote via the form."
         ]
       }
     ],
@@ -90,8 +90,8 @@
         "a": "Name the entrance on the route to your parking space and include the level and bay if available."
       },
       {
-        "q": "Could I bring the car from Woerden to Bussum on a weekday I already drive there?",
-        "a": "You can request an appointment at our Bussum address and bring the working key with the car."
+        "q": "Can I arrange a visit while the car is parked at work in Woerden?",
+        "a": "Include the work address and car park entrance in the quote form, and have the working key with the car for the visit."
       }
     ],
     "imageAlt": "Remote car key with door buttons"

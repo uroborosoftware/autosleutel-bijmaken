@@ -28,7 +28,7 @@
         "h2": "Leg sleutel en papieren samen klaar",
         "paragraphs": [
           "Stem af wie de auto en de werkende sleutel beschikbaar heeft. Als de auto tijdens je werkdag op dezelfde plek blijft maar je collega de enige sleutel meeneemt, verplaats de afspraak dan naar een moment waarop je beide bij de hand hebt.",
-          "Vooraf controleren we de eigendom met je kentekenbewijs en een geldig identiteitsbewijs. Wil je liever zelf langskomen, vermeld dan dat je naar Kapelstraat 9c in Bussum wilt rijden. Bij een bezoek in Zeist geef je in plaats daarvan het parkeeradres en je gewenste aantal extra sleutels door."
+          "Vooraf controleren we de eigendom met je kentekenbewijs en een geldig identiteitsbewijs. Voor een afspraak in Zeist geef je via het formulier het parkeeradres en je gewenste aantal extra sleutels door."
         ]
       }
     ],
@@ -58,7 +58,7 @@
         "id": "werkende-sleutel",
         "h2": "Tell us how you use your current key",
         "paragraphs": [
-          "Some drivers notice wear when a blade becomes awkward to turn, while others first have trouble with the remote buttons. When you ask for a spare, describe which functions still work and which you use every day. Mention whether the key goes into the ignition or stays in your pocket when you start the engine.",
+          "Some drivers notice wear when a blade becomes awkward to turn, while others first have trouble with the remote buttons. When you ask for a spare, describe which functions still work and which you use every day. Mention whether you start the car with a traditional metal key or keep a keyless fob in your pocket.",
           "That information helps us discuss the extra key you need. Depending on your vehicle, making it can involve cutting the metal blade and programming the transponder, the chip the car reads when you start it. Remote and keyless functions may need programming too.",
           "If you carry the key in a cover, take a look underneath before describing the buttons and blade on the form."
         ]
@@ -75,7 +75,7 @@
         "id": "sleutel-en-documenten",
         "h2": "Keep a working key with the vehicle",
         "paragraphs": [
-          "If someone borrows the car or takes the key with them, choose a time when you can have both available. You can also bring the car to Kapelstraat 9c in Bussum. We check your valid ID and Dutch vehicle registration certificate, or kentekenbewijs, before making the spare.",
+          "If someone borrows the car or takes the key with them, choose a time when you can have both available. We check your valid ID and Dutch vehicle registration certificate, or kentekenbewijs, before making the spare.",
           "When enquiring about an appointment, include the vehicle make, model and year, its registration number or VIN, the type of key and the number of spare keys you want. Say how many working keys you have and where the car will be."
         ]
       }

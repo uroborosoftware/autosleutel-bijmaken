@@ -22,9 +22,9 @@
                                 },
                                 {
                                     "id":  "naarden-of-bussum",
-                                    "h2":  "Kies tussen de parkeerplek en een bezoek aan Bussum",
+                                    "h2":  "Geef de parkeerplek in Naarden door",
                                     "paragraphs":  [
-                                                       "Naarden ligt in de gemeente Gooise Meren, net als Bussum. Als je vanuit Naarden toch met de auto naar Bussum rijdt, kun je een bezoek aan Kapelstraat 9c afspreken. Wil je dat we naar je toe komen, geef dan de plek door waar de auto in Naarden staat. Zet bij die keuze ook merk, model, bouwjaar en het kenteken of VIN in je aanvraag, samen met sleuteltype en aantallen. Voor de prijsopgave tellen auto, sleutel en locatie mee. Zorg op de afgesproken plek dat je het kentekenbewijs en een geldig identiteitsbewijs kunt tonen voordat we aan het bijmaken beginnen."
+                                                       "Naarden ligt in de gemeente Gooise Meren, net als Bussum. Wil je dat we naar je toe komen, geef dan de plek door waar de auto in Naarden staat. Zet bij die keuze ook merk, model, bouwjaar en het kenteken of VIN in je aanvraag, samen met sleuteltype en aantallen. Voor de prijsopgave tellen auto, sleutel en locatie mee. Zorg op de afgesproken plek dat je het kentekenbewijs en een geldig identiteitsbewijs kunt tonen voordat we aan het bijmaken beginnen. Vraag een prijsopgave aan via het formulier."
                                                    ]
                                 }
                             ],
@@ -38,7 +38,7 @@
                                "a":  "Vermeld aan welke kant van het station je parkeert en waar op die locatie de auto staat."
                            },
                            {
-                               "q":  "Wat neem ik mee als ik vanuit Naarden naar Kapelstraat 9c rijd?",
+                               "q":  "Wat leg ik klaar voor de afspraak bij mijn auto in Naarden?",
                                "a":  "Zorg dat je de bestaande sleutel, je kentekenbewijs en een geldig identiteitsbewijs bij de auto hebt."
                            }
                        ],
@@ -61,14 +61,14 @@
                                     "id":  "finding-the-car-naarden",
                                     "h2":  "Identify the parking spot near the old town",
                                     "paragraphs":  [
-                                                       "Naarden-Vesting is the fortified part of Naarden. If your home is inside the walls and you leave the car outside them, give the address or entrance nearest the parking spot. For a car parked on a street inside the walls, include a house number or junction close to the vehicle. If it will be parked by Naarden-Bussum station, describe the approach to the parking area you use. The municipality is Gooise Meren, so include the town or station name when you send the location. There is also the option of bringing the car and working key to Kapelstraat 9c in Bussum."
+                                                       "Naarden-Vesting is the fortified part of Naarden. If your home is inside the walls and you leave the car outside them, give the address or entrance nearest the parking spot. For a car parked on a street inside the walls, include a house number or junction close to the vehicle. If it will be parked by Naarden-Bussum station, describe the approach to the parking area you use. The municipality is Gooise Meren, so include the town or station name when you send the location."
                                                    ]
                                 },
                                 {
                                     "id":  "quote-for-shared-car",
                                     "h2":  "Put the vehicle and key details in one enquiry",
                                     "paragraphs":  [
-                                                       "Send us the make, model, year and registration number or VIN. Add the current key type and count the keys that still start the car. Specify how many more you want and say where the car will be for the appointment. The price is quoted for your vehicle, key type and location. Before the work, we check valid ID and the Dutch vehicle registration certificate, known as the kentekenbewijs. When two people use the car, agree who will meet us and who will bring the working key and documents."
+                                                       "Send us the make, model, year and registration number or VIN. Add the current key type and count the keys that still start the car. Specify how many more you want and say where the car will be for the appointment. The price is quoted for your vehicle, key type and location. Before the work, we check valid ID and the Dutch vehicle registration certificate, known as the kentekenbewijs. When two people use the car, agree who will meet us and who will bring the working key and documents. Request a quote via the form."
                                                    ]
                                 }
                             ],
@@ -82,8 +82,8 @@
                                "a":  "Include the side of the station, the entrance to the parking area and a bay number if there is one."
                            },
                            {
-                               "q":  "Can the other driver take the car from Naarden to the Bussum address?",
-                               "a":  "Contact us to arrange the visit and confirm who will have the working key, vehicle registration certificate and valid ID with the car."
+                               "q":  "What if the other driver parks the car in Naarden before the appointment?",
+                               "a":  "Agree who will be at the parking spot with the working key, the vehicle registration certificate and valid ID."
                            }
                        ],
                "imageAlt":  "Illustration of a car key with a fixed blade"

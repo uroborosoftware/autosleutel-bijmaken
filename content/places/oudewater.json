@@ -24,7 +24,7 @@
         "id": "aanvraag-vanuit-hekendorp",
         "h2": "Een aanvraag vanuit Hekendorp doorgeven",
         "paragraphs": [
-          "Staat de auto in Hekendorp, vul dan Hekendorp en de postcode van de parkeerplek in, ook als je bij de gemeente Oudewater woont. Staat hij op een erf, geef aan bij welke inrit je afspreekt. Stuur voor de prijsopgave het merk, model, bouwjaar, kenteken of VIN en het type sleutel. Zet erbij hoeveel werkende sleutels je hebt en hoeveel extra exemplaren je wilt. Je kunt contact opnemen via het formulier, bellen of WhatsApp gebruiken. Houd voor het bijmaken je kentekencard en een geldig identiteitsbewijs bij de hand. Je kunt ook met de auto naar ons adres in Bussum komen."
+          "Staat de auto in Hekendorp, vul dan Hekendorp en de postcode van de parkeerplek in, ook als je bij de gemeente Oudewater woont. Staat hij op een erf, geef aan bij welke inrit je afspreekt. Stuur voor de prijsopgave het merk, model, bouwjaar, kenteken of VIN en het type sleutel. Zet erbij hoeveel werkende sleutels je hebt en hoeveel extra exemplaren je wilt. Vraag een prijsopgave aan via het formulier. Houd voor het bijmaken je kentekencard en een geldig identiteitsbewijs bij de hand."
         ]
       }
     ],
@@ -39,7 +39,7 @@
       },
       {
         "q": "Ik haal een auto met \u00e9\u00e9n sleutel op in Oudewater. Waar plan ik het bijmaken?",
-        "a": "Geef door waar de auto na de overdracht zal staan. Als je liever langskomt, kun je bij ons in Bussum afspreken."
+        "a": "Geef door waar de auto na de overdracht zal staan."
       }
     ],
     "imageAlt": "Autosleutel met uitklapbaar metalen blad"
@@ -68,7 +68,7 @@
         "id": "send-vehicle-details",
         "h2": "Have the details ready for your quote",
         "paragraphs": [
-          "Send the make, model, year, key type and Dutch registration number or vehicle identification number along with the car\u2019s location. The quote depends on the vehicle, the key and where the work will take place. You can use the form if you want to put the details in one message, or contact us by phone or WhatsApp. Before making the spare, we check your Dutch vehicle registration certificate, known as the kentekencard, and valid identification. If having the car available at home is awkward, you can bring it to our address in Bussum instead."
+          "Send the make, model, year, key type and Dutch registration number or vehicle identification number along with the car’s location. The quote depends on the vehicle, the key and where the work will take place. Request a quote via the form. Before making the spare, we check your Dutch vehicle registration certificate, known as the kentekencard, and valid identification."
         ]
       }
     ],

@@ -2,7 +2,6 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import { biz, t, url } from '../data/site.js';
-import places from '../data/places.json';
 
 // path: own path without leading slash ('' = home); alt: { nl, en } paths (null = no counterpart)
 const { lang, title, desc, path, alt = null, crumbs = null, noindex = false, page = '', navKey = '' } = Astro.props;
@@ -11,23 +10,25 @@ const abs = p => biz.site + '/' + p;
 const canonical = abs(path);
 const other = lang === 'nl' ? 'en' : 'nl';
 const otherHref = '/' + (alt?.[other] ?? (other === 'en' ? 'en' : ''));
+const serviceDescription = lang === 'nl'
+  ? 'Reservesleutels en extra autosleutels slijpen en programmeren.'
+  : 'Cutting and programming spare and extra car keys.';
 
-const business = {
-  '@context': 'https://schema.org', '@type': 'Locksmith', '@id': biz.site + '/#business',
-  name: biz.brand, legalName: biz.legalName, url: biz.site + '/', telephone: biz.phoneIntl,
-  logo: biz.site + '/logo.svg', image: biz.site + '/og.png',
-  address: { '@type': 'PostalAddress', streetAddress: biz.street, postalCode: biz.postal, addressLocality: biz.city, addressCountry: biz.country },
-  openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' },
-  areaServed: places.filter(p => !p.parent && p.type !== 'gemeente').map(p => ({ '@type': 'City', name: p.name })),
-  knowsLanguage: ['nl', 'en'],
+const organization = {
+  '@context': 'https://schema.org', '@type': 'Organization', '@id': abs('#organization'),
+  name: biz.brand, url: abs(''), logo: abs('logo.svg'), image: abs('og.png'), description: serviceDescription,
 };
-const ld = [business];
+const service = {
+  '@context': 'https://schema.org', '@type': 'Service',
+  name: biz.brand, url: abs(''), image: abs('og.png'), description: serviceDescription,
+  serviceType: 'Autosleutel bijmaken', provider: { '@id': organization['@id'] },
+};
+const ld = [organization, service];
 if (crumbs) ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: biz.site + c.href })) });
 
 const navItems = ['diensten', 'over', 'werkgebied', 'merken', 'contact'];
 const legalLinks = ['privacy', 'cookies', 'terms'];
 const legalNames = { nl: { privacy: 'Privacyverklaring', cookies: 'Cookieverklaring', terms: 'Algemene voorwaarden' }, en: { privacy: 'Privacy policy', cookies: 'Cookie policy', terms: 'Terms and conditions' } };
-const waText = encodeURIComponent(lang === 'nl' ? 'Hallo, ik wil een extra autosleutel laten maken. Merk/model/bouwjaar: ' : 'Hi, I\'d like a spare car key made. Make/model/year: ');
 ---
 <!doctype html>
 <html lang={s.htmlLang} data-ga={biz.ga4}>
@@ -72,7 +73,6 @@ const waText = encodeURIComponent(lang === 'nl' ? 'Hallo, ik wil een extra autos
       <nav id="nav" class="nav" aria-label={lang === 'nl' ? 'Hoofdmenu' : 'Main menu'}>
         {navItems.map(k => <a href={url(k, lang)} aria-current={navKey === k ? 'page' : undefined}>{s.nav[k]}</a>)}
       </nav>
-      <a class="hdr-tel" href={`tel:${biz.phoneIntl}`} data-ev="tel"><small>{s.available}</small>{biz.phone}</a>
       <div class="lang" role="group" aria-label={lang === 'nl' ? 'Taal' : 'Language'}>
         <a href={lang === 'nl' ? '/' + path : otherHref} lang="nl" hreflang="nl-NL" aria-current={lang === 'nl' ? 'true' : undefined} data-ev={lang === 'nl' ? undefined : 'lang'}><span aria-hidden="true">NL</span><span class="sr-only">Nederlands</span></a>
         <a href={lang === 'en' ? '/' + path : otherHref} lang="en" hreflang="en" aria-current={lang === 'en' ? 'true' : undefined} data-ev={lang === 'en' ? undefined : 'lang'}><span aria-hidden="true">EN</span><span class="sr-only">English</span></a>
@@ -104,27 +104,16 @@ const waText = encodeURIComponent(lang === 'nl' ? 'Hallo, ik wil een extra autos
             <li><button type="button" data-cookie-settings style="background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:left">{s.footer.cookieSettings}</button></li>
           </ul>
         </div>
-        <div>
-          <h2>{s.footer.contact}</h2>
-          <ul>
-            <li><a href={`tel:${biz.phoneIntl}`} data-ev="tel">{biz.phone}</a></li>
-            <li><a href={`${biz.whatsapp}?text=${waText}`} data-ev="wa" rel="noopener">WhatsApp</a></li>
-            <li>{biz.street}<br />{biz.postal} {biz.city}</li>
-            <li>{s.available}</li>
-          </ul>
-        </div>
       </div>
       <p class="ftr-big" aria-hidden="true">Autosleutel Bijmaken</p>
       <div class="ftr-bottom">
-        <span>© {new Date().getFullYear()} {s.footer.legal} · {s.footer.kvk} {biz.kvk}</span>
-        <span style="max-width:70ch">{s.footer.disclaimer}</span>
+        <span>? {new Date().getFullYear()} {biz.brand}</span>
       </div>
     </div>
   </footer>
 
   <div class="mbar">
-    <a class="btn" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.callShort}</a>
-    <a class="btn wa" href={`${biz.whatsapp}?text=${waText}`} data-ev="wa" rel="noopener">WhatsApp</a>
+    <a class="btn" href={url('contact', lang) + '#formulier'}>{s.quote}</a>
   </div>
 
   <div class="cookie" role="dialog" aria-labelledby="ck-t" aria-describedby="ck-d" hidden>

@@ -10,14 +10,14 @@
         "id": "key-type",
         "h2": "Van instappen tot wegrijden",
         "paragraphs": [
-          "Loop na hoe je je Daihatsu gebruikt vanaf het moment dat je naar de auto loopt. Draai je een sleutel in het portier, druk je op een knop, of kan de sleutel in je zak blijven? Beschrijf ook of je een blad in het contact steekt of de auto anders start. Die antwoorden helpen bij het onderscheiden van een mechanische sleutel, een sleutel met afstandsbediening en een eventuele keyless uitvoering. Model en bouwjaar bepalen welke onderdelen en programmering in aanmerking komen. Ook een sleutel zonder knoppen kan een startchip bevatten. Probeer eventuele extra exemplaren in de auto en vermeld welke nog starten, zodat je aanvraag het juiste aantal werkende sleutels bevat."
+          "Loop na hoe je je Daihatsu gebruikt vanaf het moment dat je naar de auto loopt. Draai je een sleutel in het portier, druk je op een knop, of kan de sleutel in je zak blijven? Beschrijf ook of je het sleutelblad gebruikt om de auto te starten. Die antwoorden helpen bij het onderscheiden van een mechanische sleutel, een sleutel met afstandsbediening en een eventuele keyless uitvoering. Model en bouwjaar bepalen welke onderdelen en programmering in aanmerking komen. Ook een sleutel zonder knoppen kan een startchip bevatten. Probeer eventuele extra exemplaren in de auto en vermeld welke nog starten, zodat je aanvraag het juiste aantal werkende sleutels bevat."
         ]
       },
       {
         "id": "quote",
         "h2": "Bepaal wat de tweede bestuurder nodig heeft",
         "paragraphs": [
-          "Bespreek met de tweede bestuurder welke bediening jullie dagelijks willen gebruiken. Als je nu op afstand ontgrendelt en die bediening ook op de reserve wilt, vermeld dat bij je aanvraag. De prijs van het bijmaken hangt af van je Daihatsu, het gekozen sleuteltype en de locatie. Geef merk, model, bouwjaar, kenteken of VIN en sleuteltype op, samen met de aantallen werkende en gewenste sleutels en de locatie van de auto. We kunnen voor de meeste Daihatsu-modellen helpen en kijken snel mee zodra je merk, model en bouwjaar doorgeeft. Met de kentekencard en een geldig identiteitsbewijs kunnen we het eigendom controleren voordat de sleutel wordt gemaakt."
+          "Bespreek met de tweede bestuurder welke bediening jullie dagelijks willen gebruiken. Als je nu op afstand ontgrendelt en die bediening ook op de reserve wilt, vermeld dat bij je aanvraag. De prijs van het bijmaken hangt af van je Daihatsu, het gekozen sleuteltype en de locatie. Geef merk, model, bouwjaar, kenteken of VIN en sleuteltype op, samen met de aantallen werkende en gewenste sleutels en de locatie van de auto. Met merk, model en bouwjaar kunnen we de aanvraag voor de meeste Daihatsu-modellen beoordelen. Met de kentekencard en een geldig identiteitsbewijs kunnen we het eigendom controleren voordat de sleutel wordt gemaakt. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -61,7 +61,7 @@
   },
   "en": {
     "seoTitle": "Spare Daihatsu car key | Request a quote",
-    "metaDescription": "Share a Daihatsu or want a backup for your own use? Tell us how your current key works and request a quote for a spare at your location or in Bussum.",
+    "metaDescription": "Need a spare Daihatsu key for yourself or another driver? Describe your current key and request a quote via the form for a visit within our service area.",
     "h1": "Spare Daihatsu car key",
     "intro": "When two people use the same Daihatsu, a spare gives each driver a key to carry. Check how the current key works before deciding what you want from the extra one.",
     "sections": [
@@ -76,7 +76,7 @@
         "id": "quote",
         "h2": "Choose where to have a spare made",
         "paragraphs": [
-          "You can arrange key work at an address within our service area or bring the Daihatsu to Kapelstraat 9c in Bussum. The price depends on the type of key, the car and the location you choose. For a quote, send your make, model and year, plate or VIN, key type and car location. Say how many working keys you have and how many extra copies you need. Send the make, model and year for a quick assessment of your Daihatsu. We can help with most models. Before we cut or programme a spare, bring your Dutch vehicle registration certificate and a valid form of identification for the ownership check."
+          "You can request a visit to the vehicle within our service area. The price depends on the type of key, the car and the location you choose. For a quote, send your make, model and year, plate or VIN, key type and car location. Say how many working keys you have and how many extra copies you need. Send the make, model and year for an assessment of your Daihatsu. We can help with most models. Before we cut or programme a spare, bring your Dutch vehicle registration certificate and a valid form of identification for the ownership check. Request a quote via the form."
         ]
       }
     ],
@@ -94,7 +94,7 @@
       {
         "id": "terios",
         "name": "Terios",
-        "text": "When requesting a Terios spare, describe what you do at the door and at the ignition. That helps us assess the key and its electronics for your vehicle."
+        "text": "When requesting a Terios spare, describe what you do to unlock and start the car. That helps us assess the key and its electronics for your vehicle."
       },
       {
         "id": "copen",
@@ -113,7 +113,7 @@
       },
       {
         "q": "What if two Daihatsu keys look the same but only one starts the car?",
-        "a": "Report one working ignition key and describe what the other key can still do. This helps us assess what is available for making the spare."
+        "a": "Report one working key and describe what the other key can still do. This helps us assess what is available for making the spare."
       }
     ],
     "imageAlt": "Car key beside a compact vehicle without a badge"

@@ -2,6 +2,8 @@
 
 Kaynak: autosleutel-kwijt projesi. Kullanıcı 2026-11-26 onayladı: işletme bilgileri aynı, domain auto-sleutelbijmaken.nl, aynı 67 yer + 47 marka, altbilgide "handelsnaam van CarKey24". Kardeş site: auto-sleutelkwijt.nl (kwijt niyeti); yalnız tek doğal link.
 
+**Revizyon 3 (2026-11-27):** Kullanıcı isteğiyle şirket ve iletişim bilgileri (telefon, WhatsApp, adres, KvK, CarKey24, e-posta, 24/7) şimdilik sitede GÖSTERİLMEZ; tek iletişim yolu form. Hizmet yalnız bijmaken; kwijt/reparatie/openen yok, kardeş siteye link yok. Aşağıdaki değerler kayıt için duruyor.
+
 Bu dosya `brief-v2.md` ile çelişirse bu dosya geçerlidir. Brief'teki 1.1 tablosunun doldurulmuş hâlidir.
 
 ## Doğrulanmış bilgiler (kullanıcı onayladı)

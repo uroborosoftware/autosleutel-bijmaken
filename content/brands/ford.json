@@ -19,7 +19,7 @@
         "h2": "Van werkende sleutel naar prijsopgave",
         "paragraphs": [
           "Controleer hoeveel exemplaren je Ford daadwerkelijk starten. Een oude sleutel in de keukenla telt alleen mee als werkende sleutel als je hem nog kunt gebruiken om te starten. Vermeld eventuele verschillen tussen de sleutels en geef aan hoeveel nieuwe exemplaren je nodig hebt. Zet in dezelfde aanvraag de modelnaam, het bouwjaar en het kenteken of VIN, zodat duidelijk is om welke auto het gaat.",
-          "Voor een prijsopgave op aanvraag hebben we ook het sleuteltype en de locatie van je Ford nodig. De auto, het type sleutel en de plek van de afspraak be\u00efnvloeden het bedrag. Bij de meeste Ford-modellen kunnen we je helpen. Met merk, model en bouwjaar kunnen we snel beoordelen welke opties je hebt."
+          "Voor de prijsopgave hebben we ook het sleuteltype en de locatie van je Ford nodig. De prijsopgave hangt af van de auto, het type sleutel en de locatie. Bij de meeste Ford-modellen kunnen we je helpen. Met merk, model en bouwjaar kunnen we beoordelen welke opties je hebt. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -55,8 +55,8 @@
         "a": "Ja, geef aan dat je een startknop gebruikt en vertel hoe je de deuren ontgrendelt. Daarmee beschrijf je het gebruik van je huidige sleutel concreter."
       },
       {
-        "q": "Kan ik mijn extra Focus sleutel in Bussum laten maken?",
-        "a": "Je kunt met je Focus naar Kapelstraat 9c in Bussum komen. Neem de werkende sleutel, kentekencard en een geldig identiteitsbewijs mee."
+        "q": "Kan ik mijn extra Focus-sleutel bij de auto laten maken?",
+        "a": "Binnen ons werkgebied kun je via het formulier een bezoek bij je Focus aanvragen. Houd de werkende sleutel, kentekencard en een geldig identiteitsbewijs bij de hand."
       }
     ],
     "imageAlt": "Autosleutel met knoppen naast een auto zonder merklogo"
@@ -71,7 +71,7 @@
         "id": "driver-handover",
         "h2": "Choose the features your second driver needs",
         "paragraphs": [
-          "Start with a description of what happens when you leave home in your Ford. You might press a button on the key to unlock the doors, then turn a blade in the ignition. If you leave the key in your pocket to start the car, mention that instead. This is especially helpful if your household has driven several Fords and the keys look similar from the outside.",
+          "Start with a description of what happens when you leave home in your Ford. You might press a button on the key to unlock the doors, then use the blade to start the car. If you leave the key in your pocket to start the car, mention that instead. This is especially helpful if your household has driven several Fords and the keys look similar from the outside.",
           "The model and year help identify the system in your particular car. Cutting a blade is one part of making some Ford keys. Programming can be needed for the immobiliser chip, remote buttons or keyless functions, depending on the car and the type of spare you request. Tell us how many keys can start your Ford now and how many extra ones you want to use."
         ]
       },
@@ -79,8 +79,8 @@
         "id": "ford-quote",
         "h2": "Include the car\u2019s location in your quote request",
         "paragraphs": [
-          "Tell us where your Ford is normally parked during the part of the day when it is available. We can come to the vehicle within our service area, or you can bring the car to Kapelstraat 9c in Bussum. The quote takes account of the Ford itself, the key type and the location you choose.",
-          "We can assist with most Ford models and can quickly check yours with the make, model and year. Add the registration number or VIN and a description of the working key. For the ownership check, have valid ID and your Dutch vehicle registration certificate, called a kentekenbewijs, available before we make the spare."
+          "Tell us where your Ford is normally parked during the part of the day when it is available. We can come to the vehicle within our service area. The quote takes account of the Ford itself, the key type and the location you choose.",
+          "We can assist with most Ford models and can check yours with the make, model and year. Add the registration number or VIN and a description of the working key. For the ownership check, have valid ID and your Dutch vehicle registration certificate, called a kentekenbewijs, available before we make the spare. Request a quote via the form."
         ]
       }
     ],

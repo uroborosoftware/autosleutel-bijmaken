@@ -24,7 +24,7 @@
                                     "id":  "offerte-hilversum",
                                     "h2":  "De gegevens voor een prijsopgave",
                                     "paragraphs":  [
-                                                       "Stuur merk, model, bouwjaar en kenteken of VIN mee. Vermeld welk sleuteltype je gebruikt, hoeveel werkende exemplaren je hebt en hoeveel extra sleutels je wilt. Zet de locatie van de auto erbij, bijvoorbeeld bij je woning of op het werk. De prijs hangt af van de auto, de sleutel en de locatie. Wil je de afspraak combineren met een rit naar Bussum, dan kun je ook naar Kapelstraat 9c, 1404 HT Bussum komen. Houd voor beide opties je kentekencard en een geldig identiteitsbewijs bij de hand. We controleren die voordat we de reservesleutel maken."
+                                                       "Stuur merk, model, bouwjaar en kenteken of VIN mee. Vermeld welk sleuteltype je gebruikt, hoeveel werkende exemplaren je hebt en hoeveel extra sleutels je wilt. Zet de locatie van de auto erbij, bijvoorbeeld bij je woning of op het werk. De prijs hangt af van de auto, de sleutel en de locatie. Houd voor de afspraak je kentekencard en een geldig identiteitsbewijs bij de hand. We controleren die voordat we de reservesleutel maken. Vraag een prijsopgave aan via het formulier."
                                                    ]
                                 }
                             ],
@@ -38,8 +38,8 @@
                                "a":  "Noem de kant van het station en vermeld zo mogelijk de garage of het terrein en je parkeerplek."
                            },
                            {
-                               "q":  "Kan ik vanuit Hilversum de werkende sleutel meenemen naar Bussum?",
-                               "a":  "Je kunt een bezoek aan Kapelstraat 9c afspreken. Stem vooraf af hoe je de auto bij de afspraak beschikbaar maakt."
+                               "q":  "Wat moet ik bij de auto hebben voor een afspraak in Hilversum?",
+                               "a":  "Zorg dat de werkende sleutel, je kentekenbewijs en een geldig identiteitsbewijs bij de auto beschikbaar zijn."
                            }
                        ],
                "imageAlt":  "Autosleutel met uitklapbaar sleutelblad"
@@ -54,14 +54,14 @@
                                     "id":  "used-car-key",
                                     "h2":  "Check what came with the car",
                                     "paragraphs":  [
-                                                       "Before you request a spare for a car you bought with one key, check which functions the working key has. Try the remote buttons during normal use and note whether you start the car with an ignition key or a start button. If the seller included another fob, report whether it actually starts the car. A spare can involve cutting a blade and programming the transponder, which is the chip the car recognises when starting. Remote or keyless programming can also be part of the job, depending on the vehicle. Tell us which functions you use so we can assess the type of key you need. List missing functions separately when you count the working keys."
+                                                       "Before you request a spare for a car you bought with one key, check which functions the working key has. Try the remote buttons during normal use and note whether you start the car with a metal key blade or a start button. If the seller included another fob, report whether it actually starts the car. A spare can involve cutting a blade and programming the transponder, which is the chip the car recognises when starting. Remote or keyless programming can also be part of the job, depending on the vehicle. Tell us which functions you use so we can assess the type of key you need. List missing functions separately when you count the working keys."
                                                    ]
                                 },
                                 {
                                     "id":  "hilversum-meeting-point",
                                     "h2":  "Pick a meeting point in Hilversum",
                                     "paragraphs":  [
-                                                       "Think about where the car is usually parked during your working day. If you commute through Hilversum station and leave it in a car park, give the car park name and the entrance you normally use. A level or bay number helps once the car is parked. At an office near Media Park, give the street address and mention any gate or reception that controls vehicle access. If the car moves between those locations, choose where you can have both the car and working key on hand. You can also arrange to bring the vehicle to Kapelstraat 9c in Bussum."
+                                                       "Think about where the car is usually parked during your working day. If you commute through Hilversum station and leave it in a car park, give the car park name and the entrance you normally use. A level or bay number helps once the car is parked. At an office near Media Park, give the street address and mention any gate or reception that controls vehicle access. If the car moves between those locations, choose where you can have both the car and working key on hand."
                                                    ]
                                 },
                                 {
@@ -82,8 +82,8 @@
                                "a":  "Enter the actual car park and add the entrance or level if you know it."
                            },
                            {
-                               "q":  "Can I bring the car to Bussum after collecting it in Hilversum?",
-                               "a":  "Contact us to arrange a visit to Kapelstraat 9c and bring the working key along with the vehicle."
+                               "q":  "Which address should I use after collecting a car in Hilversum?",
+                               "a":  "Use the address where the car will be parked after collection, and have the working key with you at the visit."
                            }
                        ],
                "imageAlt":  "Illustration of a car key with a folding blade"

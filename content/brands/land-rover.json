@@ -11,15 +11,15 @@
         "h2": "Welke bediening wil je meenemen op reis?",
         "paragraphs": [
           "Bedenk voor je vertrek wie de Land Rover gebruikt en welke functies beide bestuurders nodig hebben. Misschien druk je bij het instappen op een knop van de afstandsbediening, of houd je de sleutel gewoon bij je. Geef ook aan hoe je de auto start. Model, bouwjaar en uitvoering helpen bij het bepalen van het sleuteltype, ook als de behuizing op die van een andere Land Rover lijkt.",
-          "Afhankelijk van je uitvoering kan het maken van een reserve bestaan uit het slijpen van een sleutelblad en het programmeren van de transponder, afstandsbediening of keyless functies. Heeft je sleutel een verborgen metalen blad, vermeld dat dan bij de aanvraag. Tel hoeveel van de bestaande sleutels de auto nog starten en omschrijf welke wel of geen afstandsbediening hebben. Wij helpen bij de meeste modellen; stuur merk, model en bouwjaar voor een snelle check."
+          "Afhankelijk van je uitvoering kan het maken van een reserve bestaan uit het slijpen van een sleutelblad en het programmeren van de transponder, afstandsbediening of keyless functies. Heeft je sleutel een verborgen metalen blad, vermeld dat dan bij de aanvraag. Tel hoeveel van de bestaande sleutels de auto nog starten en omschrijf welke wel of geen afstandsbediening hebben. Wij helpen bij de meeste modellen. Geef merk, model en bouwjaar door via het formulier."
         ]
       },
       {
         "id": "prijsopgave",
         "h2": "Laat de prijs afstemmen op de auto en de locatie",
         "paragraphs": [
-          "Stuur het kenteken of VIN en geef door welk type sleutel je gebruikt en hoeveel extra sleutels je nodig hebt. Zet erbij waar de Land Rover staat. De prijs is op aanvraag en hangt af van de auto, het type sleutel en de locatie waar de sleutel wordt gemaakt.",
-          "Staat de auto in ons werkgebied, dan kun je een bezoek op die locatie aanvragen. Je kunt ook langskomen in Bussum. Vóór het bijmaken controleren we je kentekencard en een geldig identiteitsbewijs."
+          "Vraag een prijsopgave aan via het formulier. Stuur het kenteken of VIN en geef door welk type sleutel je gebruikt en hoeveel extra sleutels je nodig hebt. Zet erbij waar de Land Rover staat. De prijs is op aanvraag en hangt af van de auto, het type sleutel en de locatie waar de sleutel wordt gemaakt.",
+          "Staat de auto in ons werkgebied, dan kun je een bezoek op die locatie aanvragen. Vóór het bijmaken controleren we je kentekencard en een geldig identiteitsbewijs."
         ]
       }
     ],
@@ -77,15 +77,15 @@
         "h2": "Check the fob and blade before you pack",
         "paragraphs": [
           "On a shared trip, both drivers may need to lock and start the Land Rover independently. Check whether your current key has a blade and whether you need to press a button on the fob to unlock the doors. If your car senses the key nearby, tell us what happens when you reach for the handle and what you do to start the engine. The model and year help identify which setup your car uses.",
-          "A spare may require blade cutting and programming, depending on whether your Land Rover uses a transponder, remote buttons or keyless operation. Include how many usable keys you have and describe any differences between them. If a key only works for certain functions, say which ones you can still use. We help with most models; send us the make, model and year for a quick check."
+          "A spare may require blade cutting and programming, depending on whether your Land Rover uses a transponder, remote buttons or keyless operation. Include how many usable keys you have and describe any differences between them. If a key only works for certain functions, say which ones you can still use. We help with most models. Include the make, model and year in the quote form."
         ]
       },
       {
         "id": "quote",
         "h2": "Arrange the spare at a location that suits your plans",
         "paragraphs": [
-          "When you ask for a quote, include the plate number or VIN, key type and the number of extras you need. Specify where you would like the vehicle to be when the key is made. The quote depends on the car, key type and location.",
-          "You can bring your Land Rover to Bussum or request an appointment at the vehicle within our service area. Before we make the spare, we check your Dutch vehicle registration certificate and valid ID to verify ownership."
+          "Request a quote via the form. In the quote form, include the plate number or VIN, key type and the number of extras you need. Specify where you would like the vehicle to be when the key is made. The quote depends on the car, key type and location.",
+          "If the car is within our service area, use the quote form to request a visit. Before we make the spare, we check your Dutch vehicle registration certificate and valid ID to verify ownership."
         ]
       }
     ],
@@ -127,7 +127,7 @@
       },
       {
         "q": "What if one of my Land Rover keys starts the engine but its buttons do not work?",
-        "a": "List that key separately in your enquiry and explain what happens at the locks and ignition. We can then assess the requested spare with a clearer picture of the existing keys."
+        "a": "List that key separately in your enquiry and explain what happens when unlocking and starting the car. We can then assess the requested spare with a clearer picture of the existing keys."
       }
     ],
     "imageAlt": "Illustration of a remote key alongside a car without a badge"

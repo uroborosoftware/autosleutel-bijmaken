@@ -10,7 +10,7 @@
         "id": "huidige-sleutel",
         "h2": "Wat werkt nog op je Citroën-sleutel?",
         "paragraphs": [
-          "Kijk welke handelingen met je huidige sleutel goed werken: ontgrendelen, vergrendelen en starten. Als een knop op je Citroën-sleutel soms hapert, vermeld dan welke knop het is en of de auto nog normaal start. Bij de ene uitvoering gebruik je een sleutel in het contact, terwijl een andere uitvoering afhankelijk van model en bouwjaar met een startknop kan werken.",
+          "Kijk welke handelingen met je huidige sleutel goed werken: ontgrendelen, vergrendelen en starten. Vermeld welke knoppen je op de extra Citroën-sleutel wilt gebruiken. Bij de ene uitvoering gebruik je het sleutelblad om te starten, terwijl een andere uitvoering afhankelijk van model en bouwjaar met een startknop kan werken.",
           "Noem bij het aanvragen de exacte modelnaam en beschrijf ook of de sleutel zelf kan inklappen. Zeker bij namen die op elkaar lijken, zoals C3 en C3 Aircross, helpt die informatie om je aanvraag aan de juiste uitvoering te koppelen."
         ]
       },
@@ -19,8 +19,8 @@
         "h2": "Van werkende sleutel naar bruikbare reserve",
         "paragraphs": [
           "Voor een Citroën-reserve beoordelen we welke onderdelen en handelingen nodig zijn. Een metalen sleutelblad kan worden geslepen of gefreesd. Een transponder, afstandsbediening of keyless sleutel vraagt afhankelijk van het systeem om programmering. Geef ook door of je nog een tweede werkende sleutel hebt die zelden wordt gebruikt.",
-          "Het totaal helpt bij het beoordelen van de werkzaamheden aan jouw uitvoering. De prijs is op aanvraag en hangt af van de Citroën, het sleuteltype en de plek waar de auto staat. Zet voor de prijsopgave het kenteken of VIN, het bouwjaar, het gewenste aantal extra sleutels en de locatie bij elkaar. Je kunt ook aangeven dat je de auto liever naar Bussum brengt.",
-          "We helpen bij de meeste Citroën-modellen. Geef merk, model en bouwjaar door om de mogelijkheden voor jouw auto te laten nakijken."
+          "Het totaal helpt bij het beoordelen van de werkzaamheden aan jouw uitvoering. De prijs is op aanvraag en hangt af van de Citroën, het sleuteltype en de plek waar de auto staat. Zet voor de prijsopgave het kenteken of VIN, het bouwjaar, het gewenste aantal extra sleutels en de locatie bij elkaar.",
+          "We helpen bij de meeste Citroën-modellen. Geef merk, model en bouwjaar door om de mogelijkheden voor jouw auto te laten nakijken. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -28,7 +28,7 @@
       {
         "id": "c3",
         "name": "C3",
-        "text": "Gebruik je een C3-sleutel waarvan de knoppen soms haperen? Vermeld welke functies nog beschikbaar zijn als je een extra exemplaar aanvraagt."
+        "text": "Wil je een extra sleutel voor je C3? Geef aan welke knoppen je dagelijks gebruikt en hoe je de auto start."
       },
       {
         "id": "c3-aircross",
@@ -48,15 +48,15 @@
     ],
     "faq": [
       {
-        "q": "Welke slijtage meld ik als mijn Citroën nog start?",
-        "a": "Geef door welke knop hapert en of je de auto nog op de gebruikelijke manier kunt starten."
+        "q": "Welke functies geef ik door voor een extra Citroën-sleutel?",
+        "a": "Beschrijf welke knoppen je op de reserve wilt gebruiken en hoe je de auto met je huidige sleutel start."
       },
       {
         "q": "Hoe beschrijf ik de sleutel van mijn C4 als die in mijn tas blijft?",
         "a": "Leg uit of je de portieren zonder druk op de sleutel bedient en of je met dezelfde sleutel op zak kunt starten."
       },
       {
-        "q": "Wat neem ik mee als ik mijn Citroën naar Bussum breng?",
+        "q": "Welke documenten heb ik nodig voor een extra Citroën-sleutel?",
         "a": "Zorg dat je voor de eigendomscontrole het kentekenbewijs en je geldige legitimatie bij je hebt."
       }
     ],
@@ -72,7 +72,7 @@
         "id": "current-key",
         "h2": "List the controls you use every day",
         "paragraphs": [
-          "Start with the functions you use on a typical trip. Can you unlock the Citroën with the remote, or do you turn a key in the door? Note whether the key goes into the ignition or the car starts at the push of a button. If only some functions work reliably, describe what happens for each.",
+          "Start with the functions you use on a typical trip. Can you unlock the Citroën with the remote, or do you turn a key in the door? Note whether you use a key blade to start the car or the car starts at the push of a button. Describe the functions you want the spare to have.",
           "When filling in the make and model, use the full name, especially for similarly named cars such as the C3 and C3 Aircross. The model and year matter because the key arrangement depends on the particular car. Add your Dutch registration number or VIN so we can identify it."
         ]
       },
@@ -81,8 +81,8 @@
         "h2": "Request a spare for the functions you need",
         "paragraphs": [
           "A spare for a Citroën may involve cutting a blade and programming a transponder, depending on the car. Remote locking and hands-free entry can also require programming. Tell us which features you expect from the spare and whether there is another fully working key at home. The number of working keys is relevant when we assess what programming is needed.",
-          "Let us know how many extras you want and give us the location of the vehicle. Those details, the car itself and the key type help us prepare a quote on request. You can enquire about an appointment within our service area or ask to bring your Citroën to Kapelstraat 9c in Bussum.",
-          "We can help with most Citroën models. Include the make, full model name and year so we can review your options."
+          "Let us know how many extras you want and give us the location of the vehicle. Those details, the car itself and the key type help us prepare a quote on request. You can request a visit to the vehicle within our service area.",
+          "We can help with most Citroën models. Include the make, full model name and year so we can review your options. Request a quote via the form."
         ]
       }
     ],
@@ -105,7 +105,7 @@
       {
         "id": "berlingo",
         "name": "Berlingo",
-        "text": "For a passenger Berlingo, identify it as the passenger version when you contact us. Tell us if the spare is for someone who needs the same locking functions."
+        "text": "For a passenger Berlingo, identify it as the passenger version in the quote form. Tell us if the spare is for someone who needs the same locking functions."
       }
     ],
     "faq": [
@@ -114,8 +114,8 @@
         "a": "Include any other working key in your count and mention any difference in how the two keys operate."
       },
       {
-        "q": "What should I say if my Citroën remote takes several presses?",
-        "a": "Report the intermittent response and say whether starting works normally, so we can review the extra key you need."
+        "q": "Which remote functions should I list for my Citroën spare?",
+        "a": "List the remote buttons you want to use on the spare and explain how you start the car with the current key."
       },
       {
         "q": "Which documents do I show at my Citroën spare key appointment?",

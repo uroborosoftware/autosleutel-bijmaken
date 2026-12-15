@@ -27,7 +27,7 @@
         "h2": "Regel de aanvraag voor het juiste voertuig",
         "paragraphs": [
           "Zijn er meerdere auto’s op het terrein, geef dan per auto het merk, model, bouwjaar en kenteken of VIN op. Zet het sleuteltype en het gewenste aantal reserves bij de juiste auto. De prijsopgave hangt af van de auto, de sleutel en de locatie waar we afspreken.",
-          "We kunnen naar het parkeeradres in Tiel komen. Wil je met de auto naar ons toe, dan maken we de afspraak aan de Kapelstraat 9c in Bussum. Voor de eigendomscontrole moeten het kentekenbewijs en een geldig identiteitsbewijs beschikbaar zijn voordat we de sleutel maken. Spreek bij gedeeld gebruik af wie deze documenten bij zich heeft."
+          "We kunnen naar het parkeeradres in Tiel komen. Voor de eigendomscontrole moeten het kentekenbewijs en een geldig identiteitsbewijs beschikbaar zijn voordat we de sleutel maken. Spreek bij gedeeld gebruik af wie deze documenten bij zich heeft."
         ]
       }
     ],
@@ -73,7 +73,7 @@
         "id": "tiel-vehicle-details",
         "h2": "Put the quote details together",
         "paragraphs": [
-          "Send the make, model, year and registration number or VIN with your key description. Tell us how many working keys you have and how many new ones you want. The cost is quoted on request and takes account of the car, key type and location. We can come to your chosen address in Tiel, or you can come to Kapelstraat 9c in Bussum with the vehicle.",
+          "Send the make, model, year and registration number or VIN with your key description. Tell us how many working keys you have and how many new ones you want. The cost is quoted on request and takes account of the car, key type and location. We can come to the address you give us in Tiel.",
           "For the ownership check before the spare is made, bring valid ID and the Dutch vehicle registration certificate. If you usually leave the certificate at home, have it with you when meeting us at a car park."
         ]
       }

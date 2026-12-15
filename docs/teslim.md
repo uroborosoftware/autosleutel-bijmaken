@@ -34,7 +34,7 @@
 ### Yayından sonra
 
 1. NL ve EN formlarından birer test gönder. Sırasıyla `/bedankt` ve `/en/thank-you` açıldığını ve iki e-postanın da `info@auto-sleutelbijmaken.nl` kutusuna ulaştığını doğrula. Gerekirse spam klasörünü kontrol et.
-2. Search Console'da Domain mülkünü DNS TXT ile doğrula ve Sitemaps bölümüne `https://auto-sleutelbijmaken.nl/sitemap.xml` adresini gönder. URL Inspection ile `/`, `/en`, `/werkgebied/amsterdam` ve `/merken/volkswagen` adreslerini kontrol et.
+2. Search Console'da Domain mülkünü DNS TXT ile doğrula ve Sitemaps bölümüne `https://auto-sleutelbijmaken.nl/sitemap.xml` adresini gönder. URL Inspection ile `/`, `/en`, `/amsterdam` ve `/volkswagen` adreslerini kontrol et.
 3. GA4'te Web veri akışının `G-...` ölçüm kimliğini `src/data/site.js` dosyasındaki `ga4` alanına yaz. Değişikliği commit edip GitHub'a gönder ve Pages deployment'ının tamamlandığını kontrol et. `generate_lead` etkinliğini GA4'te anahtar etkinlik olarak işaretle.
 
 
@@ -50,11 +50,11 @@
 
 ## SEO notu: iki site, bir işletme
 - Bu site yalnız "bijmaken" niyetini hedefler, auto-sleutelkwijt.nl ise "kwijt" niyetini. Metinler sıfırdan yazıldı. Kaynak siteyle cümle çakışması yalnız kısa olgu cümlelerinde (fiyat "op aanvraag", adres, zorunlu model cümlesi) ve hukuki kalıplarda.
-- Kardeş siteye tek link var: ana sayfadaki "Alle sleutels kwijt?" notu (NL ve EN). Kwijt sitesinden buraya da en fazla tek link ver, link ağı kurma.
+- Kardeş siteye link yok (revizyon 3). Bu site yalnız bijmaken anlatır.
 - Search Console'da iki domaini ayrı mülk olarak ekle. Google Business Profile'da tek profil olsun (aynı adres). Web sitesi alanına birini yaz (önerim kwijt veya ana marka), ikinci profil açma.
 
 ## Senin yapacakların
-1. **KvK**: "Autosleutel Bijmaken" adını CarKey24 (42155437) için handelsnaam olarak ekle. Altbilgide bu ifade yazılı.
+1. **KvK**: "Autosleutel Bijmaken" adını CarKey24 (42155437) için handelsnaam olarak ekle. (Şu an sitede şirket bilgisi gösterilmiyor; geri açılınca altbilgide yazılacak.)
 2. **E-posta**: `info@auto-sleutelbijmaken.nl` kutusunu aç.
 3. **GitHub**: private depo aç ve push et (yukarıdaki komutlar). Ben push etmedim.
 4. **Cloudflare Pages + Resend + DNS + www yönlendirmesi**: yukarıdaki adımlar.

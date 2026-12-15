@@ -19,7 +19,7 @@
         "h2": "Vermeld welke Honda sleutels nog werken",
         "paragraphs": [
           "Heb je eerder een tweede sleutel bij de Honda gekregen? Kijk of die de auto nog start en meld ook welke knoppen erop zitten. Geef door hoeveel werkende sleutels er nu zijn en hoeveel extra je wilt. We maken een prijsopgave op aanvraag op basis van de auto, het sleuteltype en de locatie. Stuur daarom het model, het bouwjaar, je kenteken of VIN en de plek waar je Honda staat mee.",
-          "We kunnen bij de meeste Honda-modellen helpen. Stuur het merk, het model en het bouwjaar, zodat we jouw uitvoering snel kunnen bekijken. Voor het maken van de reserve controleren we het kentekenbewijs en een geldig identiteitsbewijs."
+          "We kunnen bij de meeste Honda-modellen helpen. Stuur het merk, het model en het bouwjaar, zodat we jouw uitvoering kunnen beoordelen. Voor het maken van de reserve controleren we het kentekenbewijs en een geldig identiteitsbewijs. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -47,8 +47,8 @@
     ],
     "faq": [
       {
-        "q": "Kan ik een extra Jazz sleutel aanvragen als het metaal van mijn huidige sleutel slijt?",
-        "a": "Zeg bij de aanvraag dat je sleutel zichtbare slijtage heeft en vermeld of hij je Jazz nog start. Beschrijf ook hoe je de deuren ontgrendelt."
+        "q": "Welke informatie over het sleutelblad geef ik door voor een extra Jazz-sleutel?",
+        "a": "Geef aan of het sleutelblad vastzit of uitklapt en vertel of je het gebruikt om de motor te starten. Beschrijf ook hoe je de deuren ontgrendelt."
       },
       {
         "q": "Wat vermeld ik over de achterklepknop op mijn Honda sleutel?",
@@ -79,8 +79,8 @@
         "id": "booking-details",
         "h2": "Tell us what you have and what you need",
         "paragraphs": [
-          "In your enquiry, list the number of keys that currently start your Honda and the number of additional ones you want made. Give the car\u2019s location along with the key type, registration number or VIN. If you prefer to bring the car to Bussum, mention that when asking for a quote. The vehicle, key type and location all affect the quote.",
-          "For most Honda models, we can help with an extra key. To check your Honda quickly, send its make, model and year. Before we make the key, we check valid ID and the kentekenbewijs, which is the Dutch vehicle registration certificate."
+          "In your enquiry, list the number of keys that currently start your Honda and the number of additional ones you want made. Give the car’s location along with the key type, registration number or VIN. The vehicle, key type and location all affect the quote.",
+          "For most Honda models, we can help with an extra key. To check your Honda, send its make, model and year. Before we make the key, we check valid ID and the kentekenbewijs, which is the Dutch vehicle registration certificate. Request a quote via the form."
         ]
       }
     ],
@@ -116,8 +116,8 @@
         "a": "Put the number of additional copies in your quote request. Let us know which locking and starting functions the other driver will need."
       },
       {
-        "q": "Where can I bring my Honda if I prefer to come to you?",
-        "a": "Our address is Kapelstraat 9c in Bussum. Bring your Honda, its working key and the documents for the ownership check."
+        "q": "Can I have a spare made where my Honda is parked?",
+        "a": "If your Honda is in our service area, use the quote form to request a visit. Have the working key and the documents for the ownership check ready."
       }
     ],
     "imageAlt": "Car key in front of a vehicle without a badge"

@@ -2,7 +2,7 @@
   "slug": "montfoort",
   "nl": {
     "seoTitle": "Reservesleutel voor je auto in Montfoort",
-    "metaDescription": "Een auto met één sleutel gekocht in Montfoort? Laat een reserve maken bij je auto of kom naar Bussum. Vraag via het formulier een prijsopgave aan.",
+    "metaDescription": "Een auto met één sleutel gekocht in Montfoort? Geef door waar je de auto parkeert. Vraag via het formulier een prijsopgave aan.",
     "h1": "Autosleutel bijmaken in Montfoort",
     "intro": "Heb je in Montfoort een auto in gebruik genomen met één werkende sleutel? Je kunt een reserve laten maken op een afgesproken plek in Montfoort, bijvoorbeeld waar je de auto gewoonlijk parkeert rond de historische binnenstad.",
     "sections": [
@@ -24,7 +24,7 @@
         "id": "montfoort-aan-de-ijssel",
         "h2": "De afspraak aan de juiste kant van de IJssel",
         "paragraphs": [
-          "Gebruik je de Hollandsche IJssel als oriëntatiepunt, beschrijf dan ook de kant van het water waar de auto staat. Een straatnaam met het dichtstbijzijnde huisnummer is praktischer dan alleen een verwijzing naar de IJsselbrug. Als de auto thuis op een eigen oprit staat, kun je gewoon dat adres opgeven en aangeven welke toegang je gebruikt. Neem de meegeleverde sleutel mee naar de auto en houd je kentekenbewijs en geldige identiteitsbewijs bij de hand voor de eigendomscontrole. Liever zelf rijden? Je bent welkom aan de Kapelstraat 9c in Bussum.",
+          "Gebruik je de Hollandsche IJssel als oriëntatiepunt, beschrijf dan ook de kant van het water waar de auto staat. Een straatnaam met het dichtstbijzijnde huisnummer is praktischer dan alleen een verwijzing naar de IJsselbrug. Als de auto thuis op een eigen oprit staat, kun je gewoon dat adres opgeven en aangeven welke toegang je gebruikt. Neem de meegeleverde sleutel mee naar de auto en houd je kentekenbewijs en geldige identiteitsbewijs bij de hand voor de eigendomscontrole.",
           "Controleer bij de overdracht van de auto ook of alle functies van de meegeleverde sleutel werken, zoals de knoppen voor de portieren. Als iets afwijkt, beschrijf dan wat je merkt, zodat duidelijk is welk type reserve je zoekt."
         ]
       }
@@ -39,15 +39,15 @@
         "a": "Noem aan welke kant van de Hollandsche IJssel je staat en geef de exacte straat of een herkenbaar punt bij de auto."
       },
       {
-        "q": "Kan ik vanuit de binnenstad van Montfoort met mijn pas gekochte auto naar Bussum komen?",
-        "a": "Ja, je kunt met de auto en de werkende sleutel naar Kapelstraat 9c in Bussum komen."
+        "q": "Welk adres geef ik door als ik mijn auto in Montfoort net heb opgehaald?",
+        "a": "Geef de parkeerplek door waar de auto na de overdracht staat en waar je de werkende sleutel bij de hand hebt."
       }
     ],
-    "imageAlt": "Metalen sleutelbaard naast een losse sleutelbehuizing"
+    "imageAlt": "Autosleutel met metalen sleutelbaard"
   },
   "en": {
     "seoTitle": "A second key for your car in Montfoort",
-    "metaDescription": "Buying a used car with one key in Montfoort? Request a quote for a spare and choose a meeting point by the vehicle or bring it to us in Bussum.",
+    "metaDescription": "Buying a used car with one key in Montfoort? Request a quote for a spare via the form and tell us where the car will be parked for the visit.",
     "h1": "Spare car key in Montfoort",
     "intro": "A used car sometimes comes with a single key, even when two people will be driving it. If your new car is parked in Montfoort, you can arrange to have a second key made there and give each driver their own copy.",
     "sections": [
@@ -55,7 +55,7 @@
         "id": "used-car-check",
         "h2": "Check what came with the car",
         "paragraphs": [
-          "Before booking, spend a moment with the key that came with your car. Note whether a metal blade goes into the ignition, whether you press a button on the fob to open the doors, and whether the car starts with the fob in your pocket. Those observations help describe the type of spare you want. Send the vehicle's make, model and year, then give its plate number or VIN and the number of working keys you have. Include the number of spares you want if more than two people will drive the car."
+          "Before booking, spend a moment with the key that came with your car. Note whether you use a metal blade to start the car, whether you press a button on the fob to open the doors, and whether the car starts with the fob in your pocket. Those observations help describe the type of spare you want. Send the vehicle's make, model and year, then give its plate number or VIN and the number of working keys you have. Include the number of spares you want if more than two people will drive the car."
         ]
       },
       {
@@ -69,7 +69,7 @@
         "id": "ownership-and-appointment",
         "h2": "Get the car and paperwork together",
         "paragraphs": [
-          "Choose a meeting point in Montfoort where the buyer can be with the vehicle and the working key. Keep the kentekenbewijs, your Dutch vehicle registration certificate, handy along with valid identification for the ownership check before key making starts. If another driver is bringing the car back from work, allow time for them to arrive and hand over the key before the appointment. You can also drive to Kapelstraat 9c in Bussum if the car is easier to bring to us than to leave parked in central Montfoort.",
+          "Choose a meeting point in Montfoort where the buyer can be with the vehicle and the working key. Keep the kentekenbewijs, your Dutch vehicle registration certificate, handy along with valid identification for the ownership check before key making starts. If another driver is bringing the car back from work, allow time for them to arrive and hand over the key before the appointment.",
           "If you recently took over the car from another owner, check that you can access the registration certificate before setting a date. Keep it with the documents you plan to bring to the vehicle."
         ]
       }
@@ -84,8 +84,8 @@
         "a": "Yes, use the river as a landmark, then add the bank you are on and the street or closest building number."
       },
       {
-        "q": "Can I bring the used car from Montfoort to you myself?",
-        "a": "You can come to Kapelstraat 9c in Bussum with the working key and your vehicle documents."
+        "q": "Can another driver meet you with my used car in Montfoort?",
+        "a": "Use the form to explain who will be there with the car and the working key. Have the vehicle registration certificate and valid ID ready for the ownership check."
       }
     ],
     "imageAlt": "Metal key blade beside a separate key shell"

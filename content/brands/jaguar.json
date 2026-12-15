@@ -17,7 +17,7 @@
         "id": "van-gedeelde-sleutel-naar-eigen-exemplaar",
         "h2": "Van gedeelde sleutel naar eigen exemplaar",
         "paragraphs": [
-          "Bepaal of de extra Jaguar-sleutel dagelijks meegaat met een tweede bestuurder of thuis als reserve blijft. Controleer welke van je huidige sleutels de auto openen en starten en geef het aantal werkende exemplaren door. Vermeld ook hoeveel extra sleutels je wilt, zodat duidelijk is wat we voor de aanvraag moeten beoordelen. Met merk, model en bouwjaar kunnen we voor de meeste modellen nagaan wat er bij het bijmaken komt kijken. Voeg het kenteken of VIN toe, samen met de locatie van de Jaguar. Je kunt ook naar ons adres in Bussum komen. Een prijsopgave is op aanvraag en hangt af van de auto, het sleuteltype en de locatie."
+          "Bepaal of de extra Jaguar-sleutel dagelijks meegaat met een tweede bestuurder of thuis als reserve blijft. Controleer welke van je huidige sleutels de auto openen en starten en geef het aantal werkende exemplaren door. Vermeld ook hoeveel extra sleutels je wilt, zodat duidelijk is wat we voor de aanvraag moeten beoordelen. Met merk, model en bouwjaar kunnen we voor de meeste modellen nagaan wat er bij het bijmaken komt kijken. Voeg het kenteken of VIN toe, samen met de locatie van de Jaguar. Een prijsopgave is op aanvraag en hangt af van de auto, het sleuteltype en de locatie. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -76,7 +76,7 @@
         "id": "request-a-key-for-the-driver-who-needs-it",
         "h2": "Request a key for the driver who needs it",
         "paragraphs": [
-          "Check how many keys are in regular use and whether any stored spares still operate the Jaguar. Give us the working key count, how many new keys you want, and the license plate number or VIN. That tells us both what is available to work from and how many keys the household needs. For most Jaguar models we can check the request using the make, model and year. Tell us where the car will be available in our service area, or ask about bringing it to Bussum. The price is available on request and reflects the vehicle, key type and location. Include a postcode when requesting a visit."
+          "Check how many keys are in regular use and whether any stored spares still operate the Jaguar. Give us the working key count, how many new keys you want, and the license plate number or VIN. That tells us both what is available to work from and how many keys the household needs. For most Jaguar models we can check the request using the make, model and year. Tell us where the car will be available in our service area. The price is available on request and reflects the vehicle, key type and location. Include a postcode when requesting a visit. Request a quote via the form."
         ]
       }
     ],
@@ -89,7 +89,7 @@
       {
         "id": "xf",
         "name": "XF",
-        "text": "Planning to keep an XF spare at home? Say whether you start the car from a dashboard button or use a blade in the ignition."
+        "text": "Planning to keep an XF spare at home? Say whether you start the car from a dashboard button or use a key blade to start the car."
       },
       {
         "id": "f-pace",
@@ -112,8 +112,8 @@
         "a": "Describe it separately from the keys that can also start the car. Include both counts so we know what each fob can do."
       },
       {
-        "q": "What should we bring if we share the Jaguar and visit Bussum?",
-        "a": "Make sure the Dutch vehicle registration certificate and a valid ID are available for the ownership check. Bring the working key you use to drive there."
+        "q": "What should we have ready if we share the Jaguar?",
+        "a": "Make sure the Dutch vehicle registration certificate and a valid ID are available for the ownership check. Have a working key for the Jaguar ready too."
       }
     ],
     "imageAlt": "Drawing of a key next to an unbadged passenger car"

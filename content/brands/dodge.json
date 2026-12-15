@@ -17,7 +17,7 @@
         "id": "quote",
         "h2": "Geef de gewenste bediening op bij de offerte",
         "paragraphs": [
-          "Bedenk wat iemand met de tweede Dodge-sleutel moet kunnen doen, bijvoorbeeld op afstand ontgrendelen en de auto starten. Stuur je aanvraag met merk, model, bouwjaar, kenteken of VIN, type sleutel, het aantal werkende sleutels, het gewenste aantal extra exemplaren en de locatie van de auto. De prijs is op aanvraag en verschilt met de auto, de sleutel en de plaats waar we de afspraak uitvoeren. Voor een snelle beoordeling van je Dodge ontvangen we graag merk, model en bouwjaar. We helpen bij de meeste modellen. Vóór het bijmaken controleren we het kentekenbewijs en een geldig identiteitsbewijs, dus zorg dat je die bij de auto kunt tonen."
+          "Bedenk wat iemand met de tweede Dodge-sleutel moet kunnen doen, bijvoorbeeld op afstand ontgrendelen en de auto starten. Stuur je aanvraag met merk, model, bouwjaar, kenteken of VIN, type sleutel, het aantal werkende sleutels, het gewenste aantal extra exemplaren en de locatie van de auto. De prijs is op aanvraag en verschilt met de auto, de sleutel en de plaats waar we de afspraak uitvoeren. Voor de beoordeling van je Dodge ontvangen we graag merk, model en bouwjaar. We helpen bij de meeste modellen. Vóór het bijmaken controleren we het kentekenbewijs en een geldig identiteitsbewijs, dus zorg dat je die bij de auto kunt tonen. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -30,7 +30,7 @@
       {
         "id": "journey",
         "name": "Journey",
-        "text": "Voor een reservesleutel bij een Journey is de startmethode nuttige informatie. Vermeld of je een sleutel in het contact gebruikt of met een startknop wegrijdt."
+        "text": "Voor een reservesleutel bij een Journey is de startmethode nuttige informatie. Vermeld of je met het sleutelblad start of met een startknop wegrijdt."
       },
       {
         "id": "nitro",
@@ -40,7 +40,7 @@
       {
         "id": "challenger",
         "name": "Challenger",
-        "text": "Heb je een Challenger waarvan de uitvoering lastig te omschrijven is, voeg dan het VIN toe. Vertel hoe je de portieren en het contact bedient om je aanvraag voor een reserve te verduidelijken."
+        "text": "Heb je een Challenger waarvan de uitvoering lastig te omschrijven is, voeg dan het VIN toe. Vertel hoe je de portieren ontgrendelt en de motor start om je aanvraag voor een reserve te verduidelijken."
       }
     ],
     "faq": [
@@ -63,7 +63,7 @@
     "seoTitle": "Spare Dodge car key | Get a quote",
     "metaDescription": "Looking for an extra Dodge key in the Netherlands? Share the model and how the car starts, then ask for a quote for a spare with the functions you use.",
     "h1": "Spare Dodge car key",
-    "intro": "If you bought a Dodge with one working key, use that key to identify what your backup should do. The ignition and door controls are both useful clues, especially if the car was imported.",
+    "intro": "If you bought a Dodge with one working key, use that key to identify what your backup should do. How you start and unlock the car are both useful clues, especially if the car was imported.",
     "sections": [
       {
         "id": "key-type",
@@ -76,7 +76,7 @@
         "id": "quote",
         "h2": "Include the car details in your request",
         "paragraphs": [
-          "For a Dodge imported into the Netherlands, use the plate or VIN from the paperwork and include the make, model and year. Add the key type, the number of working keys, how many spare keys you want and where the car will be for the appointment. For most Dodge models we can assist, and those make, model and year details let us review the request quickly. The quote depends on the vehicle, key type and work location. When arranging the appointment, mention if one person keeps the key and another has the paperwork. We need to see the Dutch vehicle registration certificate and a valid ID before making the spare."
+          "For a Dodge imported into the Netherlands, use the plate or VIN from the paperwork and include the make, model and year. Add the key type, the number of working keys, how many spare keys you want and where the car will be for the appointment. For most Dodge models we can assist, and those make, model and year details let us review the request. The quote depends on the vehicle, key type and work location. When arranging the appointment, mention if one person keeps the key and another has the paperwork. We need to see the Dutch vehicle registration certificate and a valid ID before making the spare. Request a quote via the form."
         ]
       }
     ],
@@ -112,8 +112,8 @@
         "a": "Describe both fobs, including which ones start the Dodge and whether the spare you want needs a physical blade. That makes the request clear even when the current fobs are different."
       },
       {
-        "q": "Where can I have a spare made for my Dodge?",
-        "a": "You can bring the car to our address in Bussum or arrange a visit within our service area. Provide the location when you request a quote."
+        "q": "Can I have a spare made where my Dodge is parked?",
+        "a": "You can request a visit to the car within our service area. Provide the location when you request a quote."
       }
     ],
     "imageAlt": "Electronic car key beside an unbranded vehicle"

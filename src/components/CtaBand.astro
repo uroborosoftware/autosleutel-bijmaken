@@ -1,5 +1,5 @@
 ---
-import { biz, t, url } from '../data/site.js';
+import { t, url } from '../data/site.js';
 import { letters } from '../lib/util.js';
 import Pic from './Pic.astro';
 const { lang, title, text } = Astro.props;
@@ -12,8 +12,7 @@ const s = t[lang];
       <h2 data-letters aria-label={title} set:html={letters(title)} />
       <p class="lead">{text}</p>
       <div class="btns">
-        <a class="btn dark-btn" href={`tel:${biz.phoneIntl}`} data-ev="tel">{s.call} · {biz.phone}<span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn ghost" href={url('contact', lang) + '#formulier'}>{s.quote}</a>
+        <a class="btn dark-btn" href={url('contact', lang) + '#formulier'}>{s.quote}</a>
       </div>
       <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><circle cx="60" cy="100" r="40" fill="none" stroke="#0b0d10" stroke-width="16"/><path d="M100 100h90M160 100v30M180 100v22" stroke="#0b0d10" stroke-width="16" fill="none"/></svg>
     </div>

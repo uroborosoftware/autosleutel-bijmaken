@@ -17,7 +17,7 @@
         "id": "quote",
         "h2": "Stem de aanvraag af op de standplaats",
         "paragraphs": [
-          "Vraag per DAF een prijsopgave aan met merk, serie, bouwjaar en kenteken of VIN. Voeg het huidige sleuteltype toe, het aantal werkende sleutels, hoeveel exemplaren je wilt bijmaken en de plaats waar de truck staat. De prijs hangt af van het voertuig, de sleutel en de werklocatie. Als de truck tussen ritten op het eigen terrein staat, geef dan aan waar hij te vinden is en wie de werkende sleutel beheert. Voor een snelle beoordeling van de meeste DAF-modellen ontvangen we graag merk, model en bouwjaar. Zorg dat het kentekenbewijs en een geldig identiteitsbewijs beschikbaar zijn voordat we een sleutel maken."
+          "Vraag per DAF een prijsopgave aan met merk, serie, bouwjaar en kenteken of VIN. Voeg het huidige sleuteltype toe, het aantal werkende sleutels, hoeveel exemplaren je wilt bijmaken en de plaats waar de truck staat. De prijs hangt af van het voertuig, de sleutel en de werklocatie. Als de truck tussen ritten op het eigen terrein staat, geef dan aan waar hij te vinden is en wie de werkende sleutel beheert. Voor de beoordeling van de meeste DAF-modellen ontvangen we graag merk, model en bouwjaar. Zorg dat het kentekenbewijs en een geldig identiteitsbewijs beschikbaar zijn voordat we een sleutel maken. Vraag een prijsopgave aan via het formulier."
         ]
       }
     ],
@@ -57,7 +57,7 @@
         "a": "Geef aan dat die sleutel alleen voor de cabine wordt gebruikt. Vermeld welke andere sleutel de truck start en welke functies je voor de reserve nodig hebt."
       }
     ],
-    "imageAlt": "Contactsleutel naast een vrachtwagen zonder embleem"
+    "imageAlt": "Sleutel naast een vrachtwagen zonder embleem"
   },
   "en": {
     "seoTitle": "Spare DAF truck key | Request a quote",
@@ -76,7 +76,7 @@
         "id": "quote",
         "h2": "Request a quote for the depot or vehicle location",
         "paragraphs": [
-          "Send the make, series, model year, plate or VIN, key type and current number of working keys. Add the number of extras you need for each truck and where the vehicle will be parked. The quote depends on the vehicle, the type of key and the work location. If the DAF returns to your depot between jobs, include the yard address and the parking bay or other agreed location on site. For a quick check, give us the make, model and year so we can assess your enquiry. We help with most DAF models. Have the Dutch vehicle registration certificate and a valid ID available for the ownership check before a spare is made."
+          "Send the make, series, model year, plate or VIN, key type and current number of working keys. Add the number of extras you need for each truck and where the vehicle will be parked. The quote depends on the vehicle, the type of key and the work location. If the DAF returns to your depot between jobs, include the yard address and the parking bay or other agreed location on site. Include the make, model and year so we can assess your enquiry. We help with most DAF models. Have the Dutch vehicle registration certificate and a valid ID available for the ownership check before a spare is made. Request a quote via the form."
         ]
       }
     ],
@@ -99,7 +99,7 @@
       {
         "id": "xg",
         "name": "XG",
-        "text": "Describe how the existing XG key operates the locks and ignition when you request a second one. Include the model year so the vehicle can be assessed individually."
+        "text": "Describe how the existing XG key locks and starts the truck when you request a second one. Include the model year so the vehicle can be assessed individually."
       }
     ],
     "faq": [
@@ -116,6 +116,6 @@
         "a": "List each DAF separately and give its own work location. This allows us to assess the vehicle, key requirements and location for each quote."
       }
     ],
-    "imageAlt": "Truck ignition key beside an unbranded lorry"
+    "imageAlt": "Truck key beside an unbranded lorry"
   }
 }

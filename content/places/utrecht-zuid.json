@@ -4,7 +4,7 @@
     "seoTitle": "Autosleutel bijmaken Utrecht Zuid",
     "metaDescription": "Laat een extra autosleutel maken in Utrecht Zuid, bijvoorbeeld bij je auto in Hoograven of Tolsteeg. Vraag een prijsopgave aan voor jouw sleuteltype.",
     "h1": "Autosleutel bijmaken in Utrecht Zuid",
-    "intro": "Wie in Hoograven of Tolsteeg één auto deelt, hoeft met een reservesleutel geen overdracht rond school of werk te plannen. Laat een extra autosleutel bijmaken op de plek waar de auto in Utrecht Zuid staat, of kom ermee naar Bussum.",
+    "intro": "Wie in Hoograven of Tolsteeg één auto deelt, hoeft met een reservesleutel geen overdracht rond school of werk te plannen. Laat een extra autosleutel bijmaken op de plek waar de auto in Utrecht Zuid staat.",
     "sections": [
       {
         "id": "delen-in-hoograven",
@@ -21,10 +21,10 @@
         ]
       },
       {
-        "id": "wijk-of-bussum",
-        "h2": "Bij de auto in Utrecht Zuid of in Bussum",
+        "id": "bij-de-auto-in-de-wijk",
+        "h2": "Bij de auto in Utrecht Zuid",
         "paragraphs": [
-          "Voor wie overdag vanuit huis werkt, kan bijmaken bij de parkeerplek in de wijk passen. Heb je de auto juist bij je op het werk, vermeld dan waar hij staat wanneer je de afspraak wilt plannen. Je kunt ook naar Kapelstraat 9c in Bussum komen. Houd je kentekenbewijs en een geldig identiteitsbewijs bij de hand voor de eigendomscontrole voordat we de sleutel maken. Zet in je aanvraag ook het merk, model, bouwjaar en kenteken of VIN. Vermeld hoeveel werkende sleutels je nu hebt en hoeveel exemplaren je erbij wilt, zodat de prijsopgave aansluit bij de verdeling tussen de bestuurders."
+          "Voor wie overdag vanuit huis werkt, kan bijmaken bij de parkeerplek in de wijk passen. Heb je de auto juist bij je op het werk, vermeld dan waar hij staat wanneer je de afspraak wilt plannen. Houd je kentekenbewijs en een geldig identiteitsbewijs bij de hand voor de eigendomscontrole voordat we de sleutel maken. Zet in je aanvraag ook het merk, model, bouwjaar en kenteken of VIN. Vermeld hoeveel werkende sleutels je nu hebt en hoeveel exemplaren je erbij wilt, zodat de prijsopgave aansluit bij de verdeling tussen de bestuurders."
         ]
       }
     ],
@@ -48,7 +48,7 @@
     "seoTitle": "Spare car key in Utrecht Zuid",
     "metaDescription": "Need a spare car key in Utrecht Zuid? Request a quote and tell us where the car is parked, whether that's near your flat in Tolsteeg or at work in Hoograven.",
     "h1": "Spare car key in Utrecht Zuid",
-    "intro": "One key can make a shared car awkward to use when you and your partner leave home at different hours. If you live in Utrecht Zuid, you can arrange to have a spare made where you park in the district or bring the car to Bussum.",
+    "intro": "One key can make a shared car awkward to use when you and your partner leave home at different hours. If you live in Utrecht Zuid, you can arrange to have a spare made where you park in the district.",
     "sections": [
       {
         "id": "shared-car-in-tolsteeg",
@@ -68,7 +68,7 @@
         "id": "choosing-a-visit",
         "h2": "Planning a visit around two drivers",
         "paragraphs": [
-          "Think about who will have both the vehicle and the working key when you book. You can arrange a visit at the car in Utrecht Zuid or bring it to Kapelstraat 9c in Bussum. Before we make the spare, we check your kentekencard, the Dutch vehicle registration card, together with valid ID. For your quote, give the make, model, year, registration number or VIN, and the kind of key you use. Say how many keys currently work and how many more you want. If two drivers are coordinating the handover, agree between yourselves who will meet us and have the documents ready."
+          "Think about who will have both the vehicle and the working key when you book. You can arrange a visit at the car in Utrecht Zuid. Before we make the spare, we check your kentekencard, the Dutch vehicle registration card, together with valid ID. For your quote, give the make, model, year, registration number or VIN, and the kind of key you use. Say how many keys currently work and how many more you want. If two drivers are coordinating the handover, agree between yourselves who will meet us and have the documents ready."
         ]
       }
     ],
@@ -82,8 +82,8 @@
         "a": "Use the street where you expect to leave the car for the appointment and update us if that changes."
       },
       {
-        "q": "Can we take the car from Utrecht Zuid to your address ourselves?",
-        "a": "Arrange a visit to Kapelstraat 9c in Bussum with the car and your working key."
+        "q": "Can you visit if the car is parked at work?",
+        "a": "If the parking address is in our service area, include it in the quote form and have your working key with the car for the visit."
       }
     ],
     "imageAlt": "Illustration of a car key with remote buttons"
